@@ -18,7 +18,7 @@
 // automatisch flach & ohne Support auf Z = 0 gelegt.
 // ============================================================================
 
-// Auswahl: "open_assembly" | "open_backplate" | "assembly" | "front" | "back" | "skadis_parallel" | "skadis_side"
+// Auswahl: "open_assembly" | "open_assembly_60deg" | "open_backplate" | "assembly" | "front" | "back" | "skadis_parallel" | "skadis_side" | "skadis_60deg"
 part = "open_assembly";
 
 $fn = 36;
@@ -56,7 +56,7 @@ nfc_tol          = 0.6;
 nfc_hole_inset   = 7.7;     // Lochmitte von Kante (unten links & oben rechts von vorne gesehen)
 nfc_standoff_h   = 2.6;     // Abstand zur Frontwand (Platz für DIP-Schalter & Quarz)
 nfc_front_wall   = 1.6;     // Dünne Kunststoffwand für volle 13.56-MHz-Reichweite
-nfc_gap_to_disp  = 8.0;     // Etwas Luft zwischen Display-Unterkante & NFC für USB-C-Stecker
+nfc_gap_to_disp  = 18.0;    // Luft zwischen Display-Unterkante & NFC für USB-C-Stecker (+10 mm nach unten)
 
 // 30x30 mm Lüfter (Rückdeckel, exakt mittig im 49x58-mm-Pi-Bohrbild!)
 fan_size         = 30.0;
@@ -403,6 +403,64 @@ module skadis_mount_side_upright() {
     }
 }
 
+// Variante C: Skådis-Wand im 60°-Winkel zur Display-Rückseite (60° offen hinter dem Display,
+// Display schaut nach vorne-links/weg von der Wand; druckt flach auf Haken-Unterkante mit 0 Support!)
+skadis_60_angle = 60.0; // Winkel zwischen Display-Rückseite (-X) und Skådis-Wand
+
+module skadis_mount_60deg_upright() {
+    flange_t = 5.0;
+    arm_d    = 18.0;
+    y_bot    = -52.0;
+    y_top    =  52.0;
+    ang      = skadis_60_angle;      // 60° (display back to wall)
+    tilt     = 90.0 - ang;           // 30° rotation from upright (X,Z) into wall frame (u,w)
+
+    // Im Wand-Koordinatensystem (u = in die Wand, v = Y, w = entlang Wand nach vorne-rechts):
+    // Flansch-Kanten (x = 0, dz = ±arm_d/2):
+    u_A =  (arm_d / 2) * sin(tilt);  // +4.50 mm (hintere Flanschkante)
+    w_A = -(arm_d / 2) * cos(tilt);  // -7.794 mm (Druckbett-Auflagefläche!)
+    u_B = -(arm_d / 2) * sin(tilt);  // -4.50 mm (vordere Flanschkante)
+    w_B = +(arm_d / 2) * cos(tilt);  // +7.794 mm
+
+    // Wand-Abstand so gewählt, dass die hintere rechte Ecke der open_backplate
+    // exakt `skadis_standoff` (16 mm) Abstand zur Skådis-Wand hat (geschlossenes Gehäuse ~11 mm).
+    open_z_back_offset = open_plate_t + open_flange_h / 2; // 14.6 mm
+    u_wall = open_z_back_offset * sin(tilt) + skadis_standoff; // 23.3 mm
+
+    difference() {
+        translate([0, 0, shell_d / 2])
+            rotate([0, tilt, 0]) {
+                // Keil-Körper (Trapez A-D-C-B in u-w, extrudiert entlang Y; 30°-Flanke druckt ohne Support!)
+                translate([0, y_top, 0])
+                    rotate([90, 0, 0])
+                        linear_extrude(height = y_top - y_bot)
+                            polygon([
+                                [u_A,    w_A],
+                                [u_wall, w_A],
+                                [u_wall, w_B],
+                                [u_B,    w_B],
+                            ]);
+
+                // 3x IKEA Skådis-Haken im 40-mm-Raster (-40, 0, +40), bündig mit w = w_A (flach auf Druckbett!)
+                for (hy = skadis_hook_ys) {
+                    translate([u_wall, hy, w_A + skadis_hook_w / 2])
+                        rotate([0, -90, 0])
+                            skadis_hook_back();
+                }
+            }
+
+        // 2x M4-Durchgangslöcher + Ø 8.4 mm Kopfsenkung von +X (frei zugänglich zwischen den Haken!)
+        for (my = mount_ys) {
+            translate([-1, my, shell_d / 2])
+                rotate([0, 90, 0])
+                    cylinder(d = mount_m4_d, h = u_wall / cos(tilt) + 12);
+            translate([flange_t, my, shell_d / 2])
+                rotate([0, 90, 0])
+                    cylinder(d = 8.4, h = u_wall / cos(tilt) + 12);
+        }
+    }
+}
+
 // ============================================================================
 // TEIL 0: OFFENE RÜCKPLATTE ("open_backplate") — MATERIALSPARENDE PILOT-VARIANTE
 // - Hält Display + Pi 5 über 4x M2.5-Stutzen (49x58 mm, 0 Druck aufs Glas)
@@ -413,7 +471,7 @@ module skadis_mount_side_upright() {
 // ============================================================================
 module open_backplate_upright() {
     bp_w      = 82.0;    // Genug Luft rechts zur Pi-5-Platine (+28 mm) + stabiler 5-mm-Winkel
-    bp_h      = 186.0;
+    bp_h      = inner_h + 1.0; // Wächst automatisch mit nfc_gap_to_disp mit (196.1 mm bei 18 mm Abstand)
     bp_r      = 5.0;
     pi_boss_h = extra_clearance; // 10.4 mm -> 30x30x10-mm-Lüfter passt direkt zwischen Platte & Pi 5!
     cbore_d   = max(1.5, (open_plate_t + pi_boss_h) - 5.0);
@@ -511,9 +569,9 @@ module open_backplate_upright() {
                     cylinder(d = mount_m4_nut_af / cos(30), h = 2.6, $fn = 6);
         }
 
-        // Kabelbinder-Schlitze unten (saubere Zugentlastung für USB-C-Kabel!)
-        for (sx = [-10, 10]) {
-            translate([sx, nfc_center_y - 30, -0.5])
+        // Kabelbinder-Schlitze unten (saubere Zugentlastung für USB-C-Kabel, frei vom linken NFC-Pylon!)
+        for (sx = [0, 14]) {
+            translate([sx, nfc_center_y - 16, -0.5])
                 rbox(4.0, 9.0, open_plate_t + 2, 1.5);
         }
     }
@@ -529,6 +587,11 @@ if (part == "open_backplate") {
     color("DarkOrange")
         translate([82.0 / 2 + 1.5, 0, (open_plate_t + open_flange_h / 2) - shell_d / 2])
             skadis_mount_side_upright();
+} else if (part == "open_assembly_60deg") {
+    color("LightSteelBlue") open_backplate_upright();
+    color("DarkOrange")
+        translate([82.0 / 2 + 1.5, 0, (open_plate_t + open_flange_h / 2) - shell_d / 2])
+            skadis_mount_60deg_upright();
 } else if (part == "front") {
     translate([0, 0, shell_d]) rotate([0, 180, 0]) front_shell_upright();
 } else if (part == "back") {
@@ -537,6 +600,12 @@ if (part == "open_backplate") {
     translate([0, 0, 0]) rotate([0, 90, 0]) skadis_mount_parallel_upright();
 } else if (part == "skadis_side") {
     translate([0, 0, -(shell_d / 2 - 9.0)]) skadis_mount_side_upright();
+} else if (part == "skadis_60deg") {
+    // Flach auf Haken-Unterkante (w = w_A) auf Z = 0 gelegt -> 0 Support, maximale Hakenfestigkeit!
+    translate([0, 0, 9.0 * cos(90.0 - skadis_60_angle)])
+        rotate([0, -(90.0 - skadis_60_angle), 0])
+            translate([0, 0, -shell_d / 2])
+                skadis_mount_60deg_upright();
 } else {
     color("SlateGray") front_shell_upright();
     color("LightSteelBlue") translate([0, 0, -18]) back_lid_upright();

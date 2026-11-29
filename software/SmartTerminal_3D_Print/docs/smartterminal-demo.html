@@ -78,6 +78,7 @@ html, body {
   color: var(--text);
   font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
   user-select: none;
+  touch-action: manipulation;
 }
 
 html.kiosk, html.kiosk * { cursor: none !important; }
@@ -146,15 +147,28 @@ html.kiosk, html.kiosk * { cursor: none !important; }
   border-radius: 999px;
   font-size: 2.7cqw;
 }
-.brand-right { display: inline-flex; align-items: center; gap: 1.8cqw; flex-shrink: 0; }
-.conn-dot {
-  width: 2.3cqw;
-  height: 2.3cqw;
-  border-radius: 50%;
-  background: var(--green);
+.brand-right { display: inline-flex; align-items: center; gap: 2cqw; flex-shrink: 0; }
+.wifi-ind {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 5cqw;
+  height: 5cqw;
+  color: var(--green);
   flex-shrink: 0;
 }
-.conn-dot.offline { background: var(--red); }
+.wifi-ind svg {
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.wifi-ind .wifi-slash { display: none; }
+.wifi-ind.offline { color: var(--red); }
+.wifi-ind.offline .wifi-slash { display: inline; }
 .sb-clock {
   font-size: 3.9cqw;
   font-weight: 900;
@@ -550,6 +564,8 @@ html.kiosk, html.kiosk * { cursor: none !important; }
   gap: 2.2cqw;
   overflow-x: hidden;
   overflow-y: auto;
+  touch-action: pan-y;
+  -webkit-overflow-scrolling: touch;
 }
 .subscreen.no-scroll { overflow: hidden; }
 
@@ -758,6 +774,8 @@ html.kiosk, html.kiosk * { cursor: none !important; }
   min-height: 0;
   overflow-x: hidden;
   overflow-y: auto;
+  touch-action: pan-y;
+  -webkit-overflow-scrolling: touch;
   display: flex;
   flex-direction: column;
   gap: 2cqw;
@@ -1178,7 +1196,15 @@ input[type="range"] {
         <span class="brand-sub" id="brand-sub">3D-Print</span>
       </div>
       <div class="brand-right">
-        <span class="conn-dot" id="conn-dot" title="Backend-Verbindung"></span>
+        <span class="wifi-ind" id="wifi-ind" title="WLAN / Verbindung">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+            <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+            <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+            <circle cx="12" cy="20" r="1.4" fill="currentColor" stroke="none" />
+            <line class="wifi-slash" x1="3" y1="3" x2="21" y2="21" />
+          </svg>
+        </span>
         <span class="sb-clock" id="sb-clock">--:--</span>
       </div>
     </div>
@@ -1485,6 +1511,7 @@ input[type="range"] {
     return {
       terminalId: "3dprint-01",
       terminalIp: "192.168.1.78",
+      networkOnline: true,
       version: "0.4.0-demo",
       serviceName: isCash ? "3D-Print Terminal (Pilot · Kasse)" : "3D-Print Terminal (easyVerwaltung)",
       printers: db.printers.map((p) => ({ ...p, updatedAt: nowSec() })),
@@ -1906,6 +1933,7 @@ input[type="range"] {
     features: { topup: false, approval: false, allowNegativeBalance: true, maxNegativeBalanceCents: 2000 },
     displaySettings: { brightness: 90, dimDelaySeconds: 120, sleepDelaySeconds: 1800, buzzerMode: "all" },
     connected: false,
+    networkOnline: true,
 
     // Screen: queue | rfid_wait | payment_confirm | overdraft_confirm | topup | club_section | pin_entry | printer_busy | account | settings | admin | not_approved | bv_wait | approved_ok
     screen: "queue",
@@ -2155,14 +2183,22 @@ input[type="range"] {
   }
 
   let saveSettingsTimer = null;
-  function persistDisplaySettings() {
+  let lastSettingsSentAt = 0;
+  function _sendDisplaySettings() {
+    lastSettingsSentAt = Date.now();
+    api("/api/display/settings", {
+      method: "POST",
+      body: JSON.stringify(state.displaySettings),
+    }).catch(() => {});
+  }
+  function persistDisplaySettings(immediate = false) {
     clearTimeout(saveSettingsTimer);
-    saveSettingsTimer = setTimeout(() => {
-      api("/api/display/settings", {
-        method: "POST",
-        body: JSON.stringify(state.displaySettings),
-      }).catch(() => {});
-    }, 150);
+    const elapsed = Date.now() - lastSettingsSentAt;
+    if (immediate || elapsed >= 65) {
+      _sendDisplaySettings();
+    } else {
+      saveSettingsTimer = setTimeout(_sendDisplaySettings, 65 - elapsed);
+    }
   }
 
   function selectedJob() {
@@ -2306,6 +2342,7 @@ input[type="range"] {
         state.displaySettings = { ...state.displaySettings, ...data.displaySettings };
       }
       state.connected = true;
+      state.networkOnline = data.networkOnline !== false;
 
       if (
         state.selectedJobId &&
@@ -2718,7 +2755,8 @@ input[type="range"] {
   }
 
   function renderTopbar() {
-    $("conn-dot").classList.toggle("offline", !state.connected);
+    const wifiEl = $("wifi-ind");
+    if (wifiEl) wifiEl.classList.toggle("offline", !(state.connected && state.networkOnline));
     updateBrandLogo();
     const brandSub = $("brand-sub");
     if (brandSub) {
@@ -3945,6 +3983,41 @@ input[type="range"] {
       card.style.transform = "";
     }
     swipeActive = false;
+  });
+
+  // Mouse/VNC drag-to-scroll fallback for scrollable lists (native touch uses pan-y)
+  let dragBox = null;
+  let dragStartY = 0;
+  let dragStartTop = 0;
+  let dragMoved = false;
+
+  $("stage").addEventListener("pointerdown", (ev) => {
+    if (ev.pointerType === "touch") return;
+    if (ev.target.closest("input, select, textarea")) return;
+    const box = ev.target.closest(".list-scroll, .queue-scroll, .subscreen:not(.no-scroll)");
+    if (!box || box.scrollHeight <= box.clientHeight + 2) return;
+    dragBox = box;
+    dragStartY = ev.clientY;
+    dragStartTop = box.scrollTop;
+    dragMoved = false;
+  });
+
+  window.addEventListener("pointermove", (ev) => {
+    if (!dragBox) return;
+    const dy = ev.clientY - dragStartY;
+    if (Math.abs(dy) > 6) dragMoved = true;
+    if (dragMoved) dragBox.scrollTop = dragStartTop - dy;
+  });
+
+  window.addEventListener("pointerup", () => {
+    if (!dragBox) return;
+    dragBox = null;
+    if (dragMoved) {
+      const swallow = (e) => { e.stopPropagation(); e.preventDefault(); };
+      window.addEventListener("click", swallow, { capture: true, once: true });
+      setTimeout(() => window.removeEventListener("click", swallow, { capture: true }), 80);
+    }
+    dragMoved = false;
   });
 
   // Dev Simulator Drawer

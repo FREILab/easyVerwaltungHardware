@@ -45,7 +45,7 @@ async def _poll_and_reconcile_printer(app: FastAPI, printer: PrinterConfig) -> P
     thresh = st.settings.hotend_cooldown_temp_c
     pstate = st.store.get_power_state(printer.id)
 
-    if st.settings.power_mode == "mock" and pstate["powerState"] == "OFF":
+    if st.settings.power_mode == "mock" and st.settings.printer_mode == "mock" and pstate["powerState"] == "OFF":
         new = PrinterStatus(
             state="OFFLINE",
             power_state="OFF",
@@ -69,7 +69,9 @@ async def _poll_and_reconcile_printer(app: FastAPI, printer: PrinterConfig) -> P
     else:
         new.power_state = pstate["powerState"] if pstate["powerState"] in {"OFF", "BOOTING"} else "OFF"
         if new.power_state == "OFF":
-            new.error = "Ausgeschaltet"
+            # Never mask an explicit PrusaLink auth error as "Ausgeschaltet"
+            if not (new.error and "Auth" in new.error):
+                new.error = "Ausgeschaltet"
         elif new.power_state == "BOOTING":
             new.error = "Startet…"
 

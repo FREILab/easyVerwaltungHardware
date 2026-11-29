@@ -8,6 +8,7 @@ Parametrisches 2-teiliges Gehäuse + anschraubbare IKEA-Skådis-Halterung in Ope
 |---|---|---|
 | `00_open_frame_backplate.stl` | **Empfohlen für Pilot (materialsparend, ohne Frontschale):** Rückplatte mit 4× M2.5-Stutzen für Display+Pi 5, 30×30-mm-Lüftergitter, 2× konischen Stelzen fürs HW-147 NFC-Modul, Kabelbinder-Zugentlastung unten und rechtem 90°-M4-Winkel für Skådis | Flach auf Rückseite (0 Support) |
 | `03b_skadis_side.stl` | Skådis-Halterung rechts (Skådis-Wand 90° seitlich rechts, 16 mm Standoff, 3 Haken im 40-mm-Raster, 2× M4) | Seitlich flach auf Druckbett |
+| `03c_skadis_60deg.stl` | Skådis-Halterung rechts im 60°-Winkel (Display-Rückseite zu Skådis-Wand = 60°, 16 mm Wandabstand, 3 Haken im 40-mm-Raster, 2× M4) | Flach auf Haken-Unterkante (0 Support) |
 | `03a_skadis_parallel.stl` | Alternative Skådis-Halterung rechts (Skådis-Wand parallel hinter dem Display) | Seitlich liegend |
 | `01_front_shell.stl` + `02_back_lid.stl` | Optionale geschlossene Gehäuse-Variante für später | Front / Rückseite flach |
 

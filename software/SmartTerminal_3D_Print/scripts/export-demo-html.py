@@ -403,6 +403,7 @@ MOCK_SHIM_JS = r"""
     return {
       terminalId: "3dprint-01",
       terminalIp: "192.168.1.78",
+      networkOnline: true,
       version: "0.4.0-demo",
       serviceName: isCash ? "3D-Print Terminal (Pilot · Kasse)" : "3D-Print Terminal (easyVerwaltung)",
       printers: db.printers.map((p) => ({ ...p, updatedAt: nowSec() })),
