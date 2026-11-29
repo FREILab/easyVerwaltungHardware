@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 7,
+    "active_layer": 0,
     "active_layer_preset": "",
     "auto_track_width": true,
     "hidden_netclasses": [],
@@ -32,7 +32,6 @@
     "visible_items": [
       "vias",
       "footprint_text",
-      "footprint_anchors",
       "ratsnest",
       "grid",
       "footprints_front",
@@ -49,10 +48,9 @@
       "locked_item_shadows",
       "conflict_shadows",
       "shapes",
-      "board_outline_area",
-      "ly_points"
+      "board_outline_area"
     ],
-    "visible_layers": "00000000_00000000_55555557_575555d5",
+    "visible_layers": "ffffffff_ffffffff_ffffffff_77ffffff",
     "zone_display_mode": 0
   },
   "git": {
