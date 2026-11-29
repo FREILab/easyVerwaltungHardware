@@ -2548,7 +2548,7 @@
 			(symbol "Y_27.12MHz_0_1"
 				(polyline
 					(pts
-						(xy -2.54 0) (xy -1.905 0)
+						(xy -2.54 2.286) (xy -2.54 3.556) (xy 2.54 3.556) (xy 2.54 2.286)
 					)
 					(stroke
 						(width 0)
@@ -2560,7 +2560,31 @@
 				)
 				(polyline
 					(pts
-						(xy -1.905 -1.27) (xy -1.905 1.27)
+						(xy -2.54 0) (xy -2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.286) (xy -2.54 -3.556) (xy 2.54 -3.556) (xy 2.54 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -1.27) (xy -2.032 1.27)
 					)
 					(stroke
 						(width 0.508)
@@ -2583,10 +2607,10 @@
 				)
 				(polyline
 					(pts
-						(xy 1.905 -1.27) (xy 1.905 1.27)
+						(xy 0 -3.81) (xy 0 -3.556)
 					)
 					(stroke
-						(width 0.508)
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -2595,10 +2619,22 @@
 				)
 				(polyline
 					(pts
-						(xy 2.54 0) (xy 1.905 0)
+						(xy 2.032 0) (xy 2.54 0)
 					)
 					(stroke
 						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 -1.27) (xy 2.032 1.27)
+					)
+					(stroke
+						(width 0.508)
 						(type default)
 					)
 					(fill
@@ -2625,11 +2661,10 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at -1.27 2.54 0)
+				(pin passive line
+					(at 0 -5.08 90)
 					(length 1.27)
-					(hide yes)
-					(name "2"
+					(name "G"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2662,11 +2697,11 @@
 						)
 					)
 				)
-				(pin no_connect line
-					(at 1.27 2.54 180)
+				(pin passive line
+					(at 0 -5.08 90)
 					(length 1.27)
 					(hide yes)
-					(name "4"
+					(name "G"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2674,6 +2709,269 @@
 						)
 					)
 					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "0_Ferrite:L_Ferrite_742792040"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "FB"
+				(at -3.81 0.635 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "600R@100MHz"
+				(at 3.81 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "aa_MyParts:L_0805_2012Metric"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.we-online.com/components/products/datasheet/742792040.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "FERRITE BEAD 600 OHM 0805 2A 150mR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Würth Elektronik"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part Number" "742792040"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor 1" "Mouser"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor 1 Order Number" "710-742792040"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor 2" "Digi-Key"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor 2 Order Number" "732-1620-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "FootprintSymbol" "0805"
+				(at -1.27 4.064 90)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Current" "2A"
+				(at 1.524 2.54 90)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "DCR" "150mR"
+				(at 1.524 -4.318 90)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "L ferrite bead inductor filter wurth"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "L_Ferrite_742792040_0_1"
+				(polyline
+					(pts
+						(xy -1.8288 0.2794) (xy -1.1176 1.4986) (xy 1.8288 -0.2032) (xy 1.1176 -1.4224) (xy -1.8288 0.2794)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.889) (xy 0 1.2954)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -0.7874)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "L_Ferrite_742792040_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6547,7 +6845,13 @@
 		)
 	)
 	(junction
-		(at 54.61 160.02)
+		(at 153.67 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0d98888a-0859-466a-9977-0e4824f45c79")
+	)
+	(junction
+		(at 46.99 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "16c0c10e-d187-46bb-821c-c4142cf70c94")
@@ -6625,13 +6929,13 @@
 		(uuid "7ee748f5-1862-40a7-8058-83ad8c28c23d")
 	)
 	(junction
-		(at 153.67 162.56)
+		(at 162.56 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7fa93d4c-77ec-482f-9006-15f426d9ec1f")
+		(uuid "95184cd5-cd66-4365-8ef4-54d690f70c2a")
 	)
 	(junction
-		(at 54.61 167.64)
+		(at 46.99 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b985aa7c-e341-44dc-aa15-f0b386e51e22")
@@ -6814,6 +7118,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 134.62) (xy 162.56 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1049aefe-f871-4a16-ad35-475f29d0dde6")
+	)
+	(wire
+		(pts
 			(xy 35.56 78.74) (xy 46.99 78.74)
 		)
 		(stroke
@@ -6824,7 +7138,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 144.78) (xy 149.86 143.51)
+			(xy 149.86 147.32) (xy 149.86 146.05)
 		)
 		(stroke
 			(width 0)
@@ -6864,7 +7178,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 147.32) (xy 54.61 149.86)
+			(xy 46.99 147.32) (xy 46.99 149.86)
 		)
 		(stroke
 			(width 0)
@@ -6924,7 +7238,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 170.18) (xy 54.61 167.64)
+			(xy 46.99 170.18) (xy 46.99 167.64)
 		)
 		(stroke
 			(width 0)
@@ -6944,7 +7258,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 135.89) (xy 149.86 134.62)
+			(xy 149.86 138.43) (xy 149.86 134.62)
 		)
 		(stroke
 			(width 0)
@@ -6964,7 +7278,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 167.64) (xy 71.12 167.64)
+			(xy 46.99 167.64) (xy 71.12 167.64)
 		)
 		(stroke
 			(width 0)
@@ -7094,6 +7408,16 @@
 	)
 	(wire
 		(pts
+			(xy 162.56 162.56) (xy 162.56 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5214ad6f-141c-4864-8e61-adf763358b15")
+	)
+	(wire
+		(pts
 			(xy 119.38 55.88) (xy 134.62 55.88)
 		)
 		(stroke
@@ -7144,7 +7468,17 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 160.02) (xy 71.12 160.02)
+			(xy 162.56 134.62) (xy 170.18 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "588d7a32-cdcd-4e59-96ff-7a2ffa873943")
+	)
+	(wire
+		(pts
+			(xy 46.99 160.02) (xy 71.12 160.02)
 		)
 		(stroke
 			(width 0)
@@ -7244,7 +7578,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 181.61) (xy 54.61 177.8)
+			(xy 46.99 181.61) (xy 46.99 177.8)
 		)
 		(stroke
 			(width 0)
@@ -7464,6 +7798,16 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 109.22) (xy 168.91 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa356fdc-54b9-49ea-9ac9-77f7b711552c")
+	)
+	(wire
+		(pts
 			(xy 180.34 48.26) (xy 180.34 50.8)
 		)
 		(stroke
@@ -7554,16 +7898,6 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 133.35) (xy 149.86 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c744426d-138e-4b86-94a2-35bc76e439f9")
-	)
-	(wire
-		(pts
 			(xy 205.74 59.69) (xy 210.82 59.69)
 		)
 		(stroke
@@ -7584,7 +7918,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 157.48) (xy 54.61 160.02)
+			(xy 46.99 157.48) (xy 46.99 160.02)
 		)
 		(stroke
 			(width 0)
@@ -7601,6 +7935,16 @@
 			(type default)
 		)
 		(uuid "cb2588f0-4f26-46e7-bd23-ed7b1e2187ab")
+	)
+	(wire
+		(pts
+			(xy 163.83 109.22) (xy 149.86 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd0b2deb-d9f4-43ab-a380-a9a2464f1bcc")
 	)
 	(wire
 		(pts
@@ -7634,7 +7978,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 107.95) (xy 149.86 109.22)
+			(xy 177.8 107.95) (xy 177.8 109.22)
 		)
 		(stroke
 			(width 0)
@@ -7661,6 +8005,16 @@
 			(type default)
 		)
 		(uuid "d6677a48-61e7-462b-b1a4-d51cc993462b")
+	)
+	(wire
+		(pts
+			(xy 184.15 134.62) (xy 175.26 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d83514ba-d5a4-4bce-bfd8-785ceb830364")
 	)
 	(wire
 		(pts
@@ -7784,6 +8138,16 @@
 	)
 	(wire
 		(pts
+			(xy 153.67 162.56) (xy 162.56 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5e5b6e6-687a-4f72-b0d2-c511f844e37c")
+	)
+	(wire
+		(pts
 			(xy 134.62 55.88) (xy 134.62 48.26)
 		)
 		(stroke
@@ -7811,6 +8175,16 @@
 			(justify left bottom)
 		)
 		(uuid "0549efc6-4923-4432-9f3d-7fd770f81ab4")
+	)
+	(label "NFC_DVDD"
+		(at 121.92 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1116f467-8e75-4a19-9837-1d69f091fe2f")
 	)
 	(label "SPI_MISO"
 		(at 54.61 50.8 0)
@@ -7842,6 +8216,16 @@
 		)
 		(uuid "22b37449-81cb-4a59-8f62-1bb605ad9e2a")
 	)
+	(label "NFC_AVDD"
+		(at 124.46 160.02 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "31375439-d0bf-4f4e-b256-c235c7b45752")
+	)
 	(label "TX+"
 		(at 120.65 55.88 0)
 		(effects
@@ -7872,6 +8256,16 @@
 		)
 		(uuid "49ae31b3-e310-4116-bcd6-c6e34bc89345")
 	)
+	(label "NFC_X1"
+		(at 63.5 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "526cdfdd-ada2-41e7-8bc5-fb8a029a8856")
+	)
 	(label "IFSEL0"
 		(at 60.96 82.55 0)
 		(effects
@@ -7882,6 +8276,16 @@
 		)
 		(uuid "5a0ccd23-987c-40a7-83d7-1772979fa7b0")
 	)
+	(label "NFC_X2"
+		(at 63.5 167.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5d18005c-1d46-4570-9f01-709c5b744a7a")
+	)
 	(label "NFC_IRQ"
 		(at 55.88 58.42 0)
 		(effects
@@ -7891,6 +8295,36 @@
 			(justify left bottom)
 		)
 		(uuid "7a5cfc2b-0a21-4c20-8239-447943b1d912")
+	)
+	(label "NFC_TVDD"
+		(at 128.27 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7fe1475c-9f61-484f-99c4-c559456521b3")
+	)
+	(label "NFC_VDD"
+		(at 124.46 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "82e106ed-bdf1-42d1-91cf-1da375b58f41")
+	)
+	(label "NFC_VDD"
+		(at 124.46 139.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "98aadbed-7e03-4688-a050-b18306075590")
 	)
 	(label "NFC_PDOWN"
 		(at 54.61 78.74 0)
@@ -8405,7 +8839,184 @@
 		)
 	)
 	(symbol
-		(lib_name "IC_CLRC66303HNY_1")
+		(lib_id "0_Ferrite:L_Ferrite_742792040")
+		(at 166.37 109.22 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "03ff03a9-2b66-421e-bd2a-450a5ded3548")
+		(property "Reference" "FB200"
+			(at 166.3319 102.87 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "600R@100MHz"
+			(at 166.3319 105.41 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "aa_MyParts:L_0805_2012Metric"
+			(at 166.37 110.998 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/742792040.pdf"
+			(at 166.37 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "FERRITE BEAD 600 OHM 0805 2A 150mR"
+			(at 166.37 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 166.37 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "742792040"
+			(at 166.37 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 1" "Mouser"
+			(at 166.37 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 1 Order Number" "710-742792040"
+			(at 166.37 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 2" "Digi-Key"
+			(at 166.37 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 2 Order Number" "732-1620-1-ND"
+			(at 166.37 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FootprintSymbol" "0805"
+			(at 162.306 110.49 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Current" "2A"
+			(at 163.83 107.696 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DCR" "150mR"
+			(at 170.688 107.696 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fb3d095c-e927-441d-a486-2b59ebde8eec")
+		)
+		(pin "1"
+			(uuid "f246860d-e89a-4aa0-b702-d2aa722b7c0a")
+		)
+		(instances
+			(project "RFID_Board"
+				(path "/d506034a-00c4-4f3e-a3e1-9eb1bcd387d5/48e8cd60-8354-42de-961d-2d15417f7563"
+					(reference "FB200")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "0_IC:IC_CLRC66303HNY")
 		(at 71.12 129.54 0)
 		(unit 2)
@@ -8650,6 +9261,7 @@
 		)
 	)
 	(symbol
+		(lib_name "IC_CLRC66303HNY_1")
 		(lib_id "0_IC:IC_CLRC66303HNY")
 		(at 71.12 45.72 0)
 		(unit 1)
@@ -9393,7 +10005,7 @@
 	)
 	(symbol
 		(lib_id "0_Capacitor_C0G:C_15pF_0603_50V")
-		(at 54.61 153.67 0)
+		(at 46.99 153.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9404,7 +10016,7 @@
 		(fields_autoplaced yes)
 		(uuid "16cf118d-5bd2-416e-a14a-ec2c7dd1f50a")
 		(property "Reference" "C200"
-			(at 58.42 152.3999 0)
+			(at 50.8 152.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9415,7 +10027,7 @@
 			)
 		)
 		(property "Value" "15pF"
-			(at 58.42 154.9399 0)
+			(at 50.8 154.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9426,7 +10038,7 @@
 			)
 		)
 		(property "Footprint" "aa_Passives:C_0603_1608Metric"
-			(at 55.5752 157.48 0)
+			(at 47.9552 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9437,7 +10049,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012006052.pdf"
-			(at 54.61 153.67 0)
+			(at 46.99 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9448,7 +10060,7 @@
 			)
 		)
 		(property "Description" "CAP CER 15PF 50V C0G/NP0 0603"
-			(at 54.61 153.67 0)
+			(at 46.99 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9459,7 +10071,7 @@
 			)
 		)
 		(property "Manufacturer" "Würth Elektronik"
-			(at 54.61 153.67 0)
+			(at 46.99 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9470,7 +10082,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "885012006052"
-			(at 54.61 153.67 0)
+			(at 46.99 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9481,7 +10093,7 @@
 			)
 		)
 		(property "Distributor 1" "Mouser"
-			(at 54.61 153.67 0)
+			(at 46.99 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9492,7 +10104,7 @@
 			)
 		)
 		(property "Distributor 1 Order Number" "710-885012006052"
-			(at 54.61 153.67 0)
+			(at 46.99 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9503,7 +10115,7 @@
 			)
 		)
 		(property "Distributor 2" "Digi-Key"
-			(at 54.61 153.67 0)
+			(at 46.99 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9514,7 +10126,7 @@
 			)
 		)
 		(property "Distributor 2 Order Number" "732-7794-1-ND"
-			(at 54.61 153.67 0)
+			(at 46.99 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9525,7 +10137,7 @@
 			)
 		)
 		(property "FootprintSymbol" "0603"
-			(at 55.88 150.114 90)
+			(at 48.26 150.114 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -9535,7 +10147,7 @@
 			)
 		)
 		(property "Dielectric" "C0G"
-			(at 55.88 156.718 90)
+			(at 48.26 156.718 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -9545,7 +10157,7 @@
 			)
 		)
 		(property "Voltage Rating" "50V"
-			(at 53.34 154.94 90)
+			(at 45.72 154.94 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -10395,7 +11007,7 @@
 	)
 	(symbol
 		(lib_id "0_Power:GND")
-		(at 54.61 147.32 270)
+		(at 46.99 147.32 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10406,7 +11018,7 @@
 		(fields_autoplaced yes)
 		(uuid "2c5ae33f-c22d-4bbe-9171-e681cd22e2c5")
 		(property "Reference" "#PWR0204"
-			(at 48.26 147.32 0)
+			(at 40.64 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10417,7 +11029,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 50.8 147.32 0)
+			(at 43.18 147.32 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -10427,7 +11039,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 54.61 147.32 0)
+			(at 46.99 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10438,7 +11050,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 54.61 147.32 0)
+			(at 46.99 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10449,7 +11061,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 54.61 147.32 0)
+			(at 46.99 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10460,7 +11072,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 54.61 147.32 0)
+			(at 46.99 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10471,7 +11083,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 54.61 147.32 0)
+			(at 46.99 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10482,7 +11094,7 @@
 			)
 		)
 		(property "Distributor 1" "Mouser"
-			(at 54.61 147.32 0)
+			(at 46.99 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10493,7 +11105,7 @@
 			)
 		)
 		(property "Distributor 1 Order Number" ""
-			(at 54.61 147.32 0)
+			(at 46.99 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10504,7 +11116,7 @@
 			)
 		)
 		(property "Distributor 2" "Digi-Key"
-			(at 54.61 147.32 0)
+			(at 46.99 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10515,7 +11127,7 @@
 			)
 		)
 		(property "Distributor 2 Order Number" ""
-			(at 54.61 147.32 0)
+			(at 46.99 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10861,7 +11473,7 @@
 	)
 	(symbol
 		(lib_id "0_Capacitor_C0G:C_15pF_0603_50V")
-		(at 54.61 173.99 0)
+		(at 46.99 173.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10872,7 +11484,7 @@
 		(fields_autoplaced yes)
 		(uuid "31a33210-4c9e-4d0c-bd20-cf0528f39ed6")
 		(property "Reference" "C201"
-			(at 58.42 172.7199 0)
+			(at 50.8 172.7199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10883,7 +11495,7 @@
 			)
 		)
 		(property "Value" "15pF"
-			(at 58.42 175.2599 0)
+			(at 50.8 175.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10894,7 +11506,7 @@
 			)
 		)
 		(property "Footprint" "aa_Passives:C_0603_1608Metric"
-			(at 55.5752 177.8 0)
+			(at 47.9552 177.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10905,7 +11517,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012006052.pdf"
-			(at 54.61 173.99 0)
+			(at 46.99 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10916,7 +11528,7 @@
 			)
 		)
 		(property "Description" "CAP CER 15PF 50V C0G/NP0 0603"
-			(at 54.61 173.99 0)
+			(at 46.99 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10927,7 +11539,7 @@
 			)
 		)
 		(property "Manufacturer" "Würth Elektronik"
-			(at 54.61 173.99 0)
+			(at 46.99 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10938,7 +11550,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "885012006052"
-			(at 54.61 173.99 0)
+			(at 46.99 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10949,7 +11561,7 @@
 			)
 		)
 		(property "Distributor 1" "Mouser"
-			(at 54.61 173.99 0)
+			(at 46.99 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10960,7 +11572,7 @@
 			)
 		)
 		(property "Distributor 1 Order Number" "710-885012006052"
-			(at 54.61 173.99 0)
+			(at 46.99 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10971,7 +11583,7 @@
 			)
 		)
 		(property "Distributor 2" "Digi-Key"
-			(at 54.61 173.99 0)
+			(at 46.99 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10982,7 +11594,7 @@
 			)
 		)
 		(property "Distributor 2 Order Number" "732-7794-1-ND"
-			(at 54.61 173.99 0)
+			(at 46.99 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10993,7 +11605,7 @@
 			)
 		)
 		(property "FootprintSymbol" "0603"
-			(at 55.88 170.434 90)
+			(at 48.26 170.434 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -11003,7 +11615,7 @@
 			)
 		)
 		(property "Dielectric" "C0G"
-			(at 55.88 177.038 90)
+			(at 48.26 177.038 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -11013,7 +11625,7 @@
 			)
 		)
 		(property "Voltage Rating" "50V"
-			(at 53.34 175.26 90)
+			(at 45.72 175.26 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -11385,7 +11997,7 @@
 	)
 	(symbol
 		(lib_id "0_Power:GND")
-		(at 149.86 144.78 0)
+		(at 149.86 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11396,7 +12008,7 @@
 		(fields_autoplaced yes)
 		(uuid "4356a73e-51b5-44dd-a38d-2bcdd3493839")
 		(property "Reference" "#PWR0217"
-			(at 149.86 151.13 0)
+			(at 149.86 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11407,7 +12019,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 149.86 148.59 0)
+			(at 149.86 151.13 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -11417,7 +12029,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 149.86 144.78 0)
+			(at 149.86 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -11428,7 +12040,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 144.78 0)
+			(at 149.86 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -11439,7 +12051,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 149.86 144.78 0)
+			(at 149.86 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -11450,7 +12062,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 149.86 144.78 0)
+			(at 149.86 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -11461,7 +12073,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 149.86 144.78 0)
+			(at 149.86 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -11472,7 +12084,7 @@
 			)
 		)
 		(property "Distributor 1" "Mouser"
-			(at 149.86 144.78 0)
+			(at 149.86 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -11483,7 +12095,7 @@
 			)
 		)
 		(property "Distributor 1 Order Number" ""
-			(at 149.86 144.78 0)
+			(at 149.86 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -11494,7 +12106,7 @@
 			)
 		)
 		(property "Distributor 2" "Digi-Key"
-			(at 149.86 144.78 0)
+			(at 149.86 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -11505,7 +12117,7 @@
 			)
 		)
 		(property "Distributor 2 Order Number" ""
-			(at 149.86 144.78 0)
+			(at 149.86 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12173,7 +12785,7 @@
 	)
 	(symbol
 		(lib_id "0_Power:GND")
-		(at 54.61 181.61 270)
+		(at 46.99 181.61 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12184,7 +12796,7 @@
 		(fields_autoplaced yes)
 		(uuid "7256f5be-572e-47ed-9e35-7cbf9b19f64f")
 		(property "Reference" "#PWR0205"
-			(at 48.26 181.61 0)
+			(at 40.64 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12195,7 +12807,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 50.8 181.61 0)
+			(at 43.18 181.61 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -12205,7 +12817,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 54.61 181.61 0)
+			(at 46.99 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12216,7 +12828,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 54.61 181.61 0)
+			(at 46.99 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12227,7 +12839,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 54.61 181.61 0)
+			(at 46.99 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12238,7 +12850,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 54.61 181.61 0)
+			(at 46.99 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12249,7 +12861,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 54.61 181.61 0)
+			(at 46.99 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12260,7 +12872,7 @@
 			)
 		)
 		(property "Distributor 1" "Mouser"
-			(at 54.61 181.61 0)
+			(at 46.99 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12271,7 +12883,7 @@
 			)
 		)
 		(property "Distributor 1 Order Number" ""
-			(at 54.61 181.61 0)
+			(at 46.99 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12282,7 +12894,7 @@
 			)
 		)
 		(property "Distributor 2" "Digi-Key"
-			(at 54.61 181.61 0)
+			(at 46.99 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12293,7 +12905,7 @@
 			)
 		)
 		(property "Distributor 2 Order Number" ""
-			(at 54.61 181.61 0)
+			(at 46.99 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12317,7 +12929,7 @@
 	)
 	(symbol
 		(lib_id "0_Power:+5V")
-		(at 149.86 107.95 0)
+		(at 177.8 107.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12328,7 +12940,7 @@
 		(fields_autoplaced yes)
 		(uuid "732aded4-3c89-49aa-9d3e-c94034ac299f")
 		(property "Reference" "#PWR0214"
-			(at 149.86 111.76 0)
+			(at 177.8 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12339,7 +12951,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 149.86 104.394 0)
+			(at 177.8 104.394 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -12349,7 +12961,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 149.86 107.95 0)
+			(at 177.8 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12360,7 +12972,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 107.95 0)
+			(at 177.8 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12371,7 +12983,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 149.86 107.95 0)
+			(at 177.8 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12382,7 +12994,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 149.86 107.95 0)
+			(at 177.8 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12393,7 +13005,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 149.86 107.95 0)
+			(at 177.8 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12404,7 +13016,7 @@
 			)
 		)
 		(property "Distributor 1" "Mouser"
-			(at 149.86 107.95 0)
+			(at 177.8 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12415,7 +13027,7 @@
 			)
 		)
 		(property "Distributor 1 Order Number" ""
-			(at 149.86 107.95 0)
+			(at 177.8 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12426,7 +13038,7 @@
 			)
 		)
 		(property "Distributor 2" "Digi-Key"
-			(at 149.86 107.95 0)
+			(at 177.8 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -12437,7 +13049,7 @@
 			)
 		)
 		(property "Distributor 2 Order Number" ""
-			(at 149.86 107.95 0)
+			(at 177.8 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -13168,150 +13780,6 @@
 			(project "RFID_Board"
 				(path "/d506034a-00c4-4f3e-a3e1-9eb1bcd387d5/48e8cd60-8354-42de-961d-2d15417f7563"
 					(reference "C210")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "0_Power:+3V3")
-		(at 153.67 162.56 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8cacac04-63f3-4fa8-ba9d-6fbf23cda5a1")
-		(property "Reference" "#PWR0218"
-			(at 153.67 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 153.67 159.004 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 153.67 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 153.67 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 153.67 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 153.67 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" ""
-			(at 153.67 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor 1" "Mouser"
-			(at 153.67 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor 1 Order Number" ""
-			(at 153.67 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor 2" "Digi-Key"
-			(at 153.67 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor 2 Order Number" ""
-			(at 153.67 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1a009825-2cf6-4c77-8155-5009b3761e3e")
-		)
-		(instances
-			(project "RFID_Board"
-				(path "/d506034a-00c4-4f3e-a3e1-9eb1bcd387d5/48e8cd60-8354-42de-961d-2d15417f7563"
-					(reference "#PWR0218")
 					(unit 1)
 				)
 			)
@@ -14462,7 +14930,7 @@
 	)
 	(symbol
 		(lib_id "0_Crystal:Y_27.12MHz")
-		(at 54.61 163.83 270)
+		(at 46.99 163.83 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14472,7 +14940,7 @@
 		(dnp no)
 		(uuid "b63a905b-c380-426b-abeb-7600e29aeac7")
 		(property "Reference" "Y200"
-			(at 58.42 162.5599 90)
+			(at 50.8 162.5599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14483,7 +14951,7 @@
 			)
 		)
 		(property "Value" "27.12MHz"
-			(at 63.246 165.1 90)
+			(at 55.626 165.1 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14493,7 +14961,7 @@
 			)
 		)
 		(property "Footprint" "aa_MyParts:Y_XRCGB"
-			(at 54.61 163.83 0)
+			(at 46.99 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -14504,7 +14972,7 @@
 			)
 		)
 		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicResonatorCrystalUnit/SPEC_XRCGB27M120F3M10R0_PDF_CERAMICRESONATORCRYSTALUNIT?lastModifiedDatetime=20250707192026"
-			(at 54.61 163.83 0)
+			(at 46.99 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -14515,7 +14983,7 @@
 			)
 		)
 		(property "Description" "CRYSTAL 27.1200MHZ 10PF SMD"
-			(at 54.61 163.83 0)
+			(at 46.99 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -14526,7 +14994,7 @@
 			)
 		)
 		(property "Manufacturer" "Murata Electronics"
-			(at 54.61 163.83 0)
+			(at 46.99 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -14537,7 +15005,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "XRCGB27M120F3M10R0"
-			(at 54.61 163.83 0)
+			(at 46.99 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -14548,7 +15016,7 @@
 			)
 		)
 		(property "Distributor 1" "Mouser"
-			(at 54.61 163.83 0)
+			(at 46.99 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -14559,7 +15027,7 @@
 			)
 		)
 		(property "Distributor 1 Order Number" "81-XRCGB27M120F3M1R0"
-			(at 54.61 163.83 0)
+			(at 46.99 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -14570,7 +15038,7 @@
 			)
 		)
 		(property "Distributor 2" "Digi-Key"
-			(at 54.61 163.83 0)
+			(at 46.99 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -14581,7 +15049,7 @@
 			)
 		)
 		(property "Distributor 2 Order Number" "490-8578-1-ND"
-			(at 54.61 163.83 0)
+			(at 46.99 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -14592,7 +15060,7 @@
 			)
 		)
 		(property "Load Capacitance" "10pF"
-			(at 54.61 161.036 90)
+			(at 46.99 161.036 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -14603,7 +15071,7 @@
 			)
 		)
 		(property "ESR" "80R"
-			(at 54.61 161.036 90)
+			(at 46.99 161.036 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -14921,6 +15389,150 @@
 			(project "RFID_Board"
 				(path "/d506034a-00c4-4f3e-a3e1-9eb1bcd387d5/48e8cd60-8354-42de-961d-2d15417f7563"
 					(reference "#PWR0219")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "0_Power:GND")
+		(at 41.91 163.83 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c7520a42-4c7d-41b1-8c5b-fb53e08d0df8")
+		(property "Reference" "#PWR0604"
+			(at 35.56 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.1 163.83 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 41.91 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 41.91 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 41.91 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 41.91 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 41.91 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 1" "Mouser"
+			(at 41.91 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 1 Order Number" ""
+			(at 41.91 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 2" "Digi-Key"
+			(at 41.91 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 2 Order Number" ""
+			(at 41.91 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c102d8b-0859-4e6d-953d-777526c12f8a")
+		)
+		(instances
+			(project "RFID_Board"
+				(path "/d506034a-00c4-4f3e-a3e1-9eb1bcd387d5/48e8cd60-8354-42de-961d-2d15417f7563"
+					(reference "#PWR0604")
 					(unit 1)
 				)
 			)
@@ -15597,6 +16209,184 @@
 			(project "RFID_Board"
 				(path "/d506034a-00c4-4f3e-a3e1-9eb1bcd387d5/48e8cd60-8354-42de-961d-2d15417f7563"
 					(reference "C215")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "0_Ferrite:L_Ferrite_742792040")
+		(at 172.72 134.62 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "df6f1782-da27-4b4a-b3dc-a4cd8c3ca9db")
+		(property "Reference" "FB201"
+			(at 172.6819 128.27 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "600R@100MHz"
+			(at 172.6819 130.81 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "aa_MyParts:L_0805_2012Metric"
+			(at 172.72 136.398 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/742792040.pdf"
+			(at 172.72 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "FERRITE BEAD 600 OHM 0805 2A 150mR"
+			(at 172.72 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 172.72 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "742792040"
+			(at 172.72 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 1" "Mouser"
+			(at 172.72 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 1 Order Number" "710-742792040"
+			(at 172.72 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 2" "Digi-Key"
+			(at 172.72 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 2 Order Number" "732-1620-1-ND"
+			(at 172.72 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FootprintSymbol" "0805"
+			(at 168.656 135.89 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Current" "2A"
+			(at 170.18 133.096 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DCR" "150mR"
+			(at 177.038 133.096 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b11cc8b7-6961-44ea-bc21-7ee6e33f21a3")
+		)
+		(pin "1"
+			(uuid "fda1e2d1-88ad-4e8c-aceb-b9f83c48e95a")
+		)
+		(instances
+			(project "RFID_Board"
+				(path "/d506034a-00c4-4f3e-a3e1-9eb1bcd387d5/48e8cd60-8354-42de-961d-2d15417f7563"
+					(reference "FB201")
 					(unit 1)
 				)
 			)
@@ -16425,7 +17215,7 @@
 	)
 	(symbol
 		(lib_id "0_Capacitor_X7R:C_100nF_0603_100V")
-		(at 149.86 139.7 180)
+		(at 149.86 142.24 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16435,7 +17225,7 @@
 		(dnp no)
 		(uuid "f406a23f-c584-4bdb-836c-abcf017a6bfa")
 		(property "Reference" "C211"
-			(at 153.67 138.4299 0)
+			(at 153.67 140.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16446,7 +17236,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 159.766 140.462 0)
+			(at 159.766 143.002 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16457,7 +17247,7 @@
 			)
 		)
 		(property "Footprint" "aa_Passives:C_0603_1608Metric"
-			(at 148.8948 135.89 0)
+			(at 148.8948 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -16468,7 +17258,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
-			(at 149.86 139.7 0)
+			(at 149.86 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -16479,7 +17269,7 @@
 			)
 		)
 		(property "Description" "CAP CER 0.1UF 100V X7R 0603"
-			(at 149.86 139.7 0)
+			(at 149.86 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -16490,7 +17280,7 @@
 			)
 		)
 		(property "Manufacturer" "Würth Elektronik"
-			(at 149.86 139.7 0)
+			(at 149.86 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -16501,7 +17291,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "885012206120"
-			(at 149.86 139.7 0)
+			(at 149.86 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -16512,7 +17302,7 @@
 			)
 		)
 		(property "Distributor 1" "Mouser"
-			(at 149.86 139.7 0)
+			(at 149.86 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -16523,7 +17313,7 @@
 			)
 		)
 		(property "Distributor 1 Order Number" "710-885012206120"
-			(at 149.86 139.7 0)
+			(at 149.86 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -16534,7 +17324,7 @@
 			)
 		)
 		(property "Distributor 2" "Digi-Key"
-			(at 149.86 139.7 0)
+			(at 149.86 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -16545,7 +17335,7 @@
 			)
 		)
 		(property "Distributor 2 Order Number" "732-885012206120CT-ND"
-			(at 149.86 139.7 0)
+			(at 149.86 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -16556,7 +17346,7 @@
 			)
 		)
 		(property "FootprintSymbol" "0603"
-			(at 148.59 143.256 90)
+			(at 148.59 145.796 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -16566,7 +17356,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 148.59 136.652 90)
+			(at 148.59 139.192 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -16576,7 +17366,7 @@
 			)
 		)
 		(property "Voltage Rating" "100V"
-			(at 151.13 138.43 90)
+			(at 151.13 140.97 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -16948,7 +17738,7 @@
 	)
 	(symbol
 		(lib_id "0_Power:+3V3")
-		(at 149.86 133.35 0)
+		(at 184.15 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16959,7 +17749,7 @@
 		(fields_autoplaced yes)
 		(uuid "fb9adc9b-a846-4d60-a306-11253666b0ac")
 		(property "Reference" "#PWR0216"
-			(at 149.86 137.16 0)
+			(at 184.15 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16970,7 +17760,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 149.86 129.794 0)
+			(at 184.15 131.064 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -16980,7 +17770,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 149.86 133.35 0)
+			(at 184.15 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -16991,7 +17781,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 133.35 0)
+			(at 184.15 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -17002,7 +17792,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 149.86 133.35 0)
+			(at 184.15 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -17013,7 +17803,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 149.86 133.35 0)
+			(at 184.15 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -17024,7 +17814,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 149.86 133.35 0)
+			(at 184.15 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -17035,7 +17825,7 @@
 			)
 		)
 		(property "Distributor 1" "Mouser"
-			(at 149.86 133.35 0)
+			(at 184.15 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -17046,7 +17836,7 @@
 			)
 		)
 		(property "Distributor 1 Order Number" ""
-			(at 149.86 133.35 0)
+			(at 184.15 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -17057,7 +17847,7 @@
 			)
 		)
 		(property "Distributor 2" "Digi-Key"
-			(at 149.86 133.35 0)
+			(at 184.15 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -17068,7 +17858,7 @@
 			)
 		)
 		(property "Distributor 2 Order Number" ""
-			(at 149.86 133.35 0)
+			(at 184.15 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)

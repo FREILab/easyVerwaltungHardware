@@ -1221,6 +1221,227 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "0_Diode:D_TVS_TPSMF4L5.0A"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TPSMF4L5.0A"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_SMD:D_SOD-123F"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse-tvs-diode-tpsmf4l-datasheet?assetguid=e2e8d778-2620-4550-a19f-3e19d7fb4953"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "TVS DIODE 5VWM 9.2VC 400W UNI SOD123F"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Littelfuse Inc."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part Number" "TPSMF4L5.0A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor 1" "Mouser"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor 1 Order Number" "576-TPSMF4L5.0A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor 2" "Digi-Key"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor 2 Order Number" "F7522CT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode tvs 5v esd surge unidirectional sod123f"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_TVS_TPSMF4L5.0A_0_1"
+				(polyline
+					(pts
+						(xy -1.778 -1.27) (xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_TVS_TPSMF4L5.0A_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "0_Diode:D_USBLC6-2SC6Y"
 			(pin_names
 				(hide yes)
@@ -3008,10 +3229,16 @@
 		(uuid "1b47f446-3164-43f3-b234-98e066ddcc06")
 	)
 	(junction
-		(at 163.83 77.47)
+		(at 142.24 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3a897036-2c1c-49c5-83aa-d8953624da22")
+	)
+	(junction
+		(at 146.05 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "65039e26-07a1-40c9-99d6-e056347df0a8")
 	)
 	(junction
 		(at 193.04 118.11)
@@ -3071,7 +3298,17 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 74.93) (xy 163.83 77.47)
+			(xy 146.05 62.23) (xy 162.56 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30af62d4-3244-4ea7-9a7a-86f29d5af794")
+	)
+	(wire
+		(pts
+			(xy 142.24 59.69) (xy 142.24 62.23)
 		)
 		(stroke
 			(width 0)
@@ -3081,7 +3318,7 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 77.47) (xy 149.86 77.47)
+			(xy 123.19 62.23) (xy 128.27 62.23)
 		)
 		(stroke
 			(width 0)
@@ -3141,7 +3378,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 77.47) (xy 163.83 77.47)
+			(xy 135.89 62.23) (xy 142.24 62.23)
 		)
 		(stroke
 			(width 0)
@@ -3168,6 +3405,16 @@
 			(type default)
 		)
 		(uuid "952ea0cc-1295-4a76-a166-5c6b8f409994")
+	)
+	(wire
+		(pts
+			(xy 167.64 77.47) (xy 162.56 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95c74df8-000d-4e43-a1b5-ea8d33ef1354")
 	)
 	(wire
 		(pts
@@ -3251,13 +3498,23 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 76.2) (xy 144.78 77.47)
+			(xy 123.19 60.96) (xy 123.19 62.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c0491dba-3112-4ada-9292-29a56f3cacca")
+	)
+	(wire
+		(pts
+			(xy 162.56 77.47) (xy 162.56 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0ed8ec7-7ac2-4f21-81ed-eb5b7533dcd7")
 	)
 	(wire
 		(pts
@@ -3268,6 +3525,16 @@
 			(type default)
 		)
 		(uuid "c49eff59-d2db-4fd7-bf8b-90429b6c91b7")
+	)
+	(wire
+		(pts
+			(xy 146.05 62.23) (xy 146.05 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca3b6d00-8223-4a2b-aead-ef396ae03823")
 	)
 	(wire
 		(pts
@@ -3321,7 +3588,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 77.47) (xy 167.64 77.47)
+			(xy 142.24 62.23) (xy 146.05 62.23)
 		)
 		(stroke
 			(width 0)
@@ -3539,7 +3806,7 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 158.75 77.47 0)
+		(at 137.16 62.23 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3549,7 +3816,7 @@
 		)
 		(uuid "9d98e6ad-8c1f-4588-91db-f5d910432bd5")
 		(property "Netclass" "5V"
-			(at 159.4485 74.93 0)
+			(at 137.8585 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3560,7 +3827,7 @@
 			)
 		)
 		(property "Component Class" ""
-			(at -11.43 48.26 0)
+			(at -33.02 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3604,6 +3871,154 @@
 					(italic yes)
 				)
 				(justify right)
+			)
+		)
+	)
+	(symbol
+		(lib_id "0_Diode:D_TVS_TPSMF4L5.0A")
+		(at 146.05 67.31 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "052ac6cb-b612-448f-89a4-ba5d2d1d8489")
+		(property "Reference" "D402"
+			(at 148.59 65.7859 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TPSMF4L5.0A"
+			(at 148.59 68.3259 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
+			(at 146.05 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse-tvs-diode-tpsmf4l-datasheet?assetguid=e2e8d778-2620-4550-a19f-3e19d7fb4953"
+			(at 146.05 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TVS DIODE 5VWM 9.2VC 400W UNI SOD123F"
+			(at 146.05 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Littelfuse Inc."
+			(at 146.05 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TPSMF4L5.0A"
+			(at 146.05 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 1" "Mouser"
+			(at 146.05 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 1 Order Number" "576-TPSMF4L5.0A"
+			(at 146.05 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 2" "Digi-Key"
+			(at 146.05 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 2 Order Number" "F7522CT-ND"
+			(at 146.05 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "822611db-7c99-4f48-a638-db9ebd944585")
+		)
+		(pin "2"
+			(uuid "ab7e8303-dac7-49a0-84bb-51535e997d0b")
+		)
+		(instances
+			(project "RFID_Board"
+				(path "/d506034a-00c4-4f3e-a3e1-9eb1bcd387d5/3fb16352-6a8f-4acd-833e-0f2e6d68ac25"
+					(reference "D402")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -3897,7 +4312,7 @@
 	)
 	(symbol
 		(lib_id "0_Diode:D_SS14")
-		(at 153.67 77.47 0)
+		(at 132.08 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3908,7 +4323,7 @@
 		(fields_autoplaced yes)
 		(uuid "406ab632-e72a-484e-b4d9-ef458aa676fb")
 		(property "Reference" "D401"
-			(at 153.67 71.12 0)
+			(at 132.08 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3918,7 +4333,7 @@
 			)
 		)
 		(property "Value" "SS14"
-			(at 153.67 73.66 0)
+			(at 132.08 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3928,7 +4343,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 153.67 77.47 0)
+			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -3939,7 +4354,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/ss19-d.pdf"
-			(at 153.67 77.47 0)
+			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -3950,7 +4365,7 @@
 			)
 		)
 		(property "Description" "DIODE SCHOTTKY 40V 1A DO214AC"
-			(at 153.67 77.47 0)
+			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -3961,7 +4376,7 @@
 			)
 		)
 		(property "Manufacturer" "onsemi"
-			(at 153.67 77.47 0)
+			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -3972,7 +4387,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "SS14"
-			(at 153.67 77.47 0)
+			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -3983,7 +4398,7 @@
 			)
 		)
 		(property "Distributor 1" "Mouser"
-			(at 153.67 77.47 0)
+			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -3994,7 +4409,7 @@
 			)
 		)
 		(property "Distributor 1 Order Number" "512-SS14"
-			(at 153.67 77.47 0)
+			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4005,7 +4420,7 @@
 			)
 		)
 		(property "Distributor 2" "Digi-Key"
-			(at 153.67 77.47 0)
+			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4016,7 +4431,7 @@
 			)
 		)
 		(property "Distributor 2 Order Number" "SS14CT-ND"
-			(at 153.67 77.47 0)
+			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4027,7 +4442,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 153.67 77.47 0)
+			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4038,7 +4453,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 153.67 77.47 0)
+			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4049,7 +4464,7 @@
 			)
 		)
 		(property "Vf" "500mV@1A"
-			(at 153.67 74.93 0)
+			(at 132.08 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4060,7 +4475,7 @@
 			)
 		)
 		(property "Imax" "1A"
-			(at 153.67 73.406 0)
+			(at 132.08 58.166 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4087,7 +4502,7 @@
 	)
 	(symbol
 		(lib_id "0_Power:VBUS")
-		(at 163.83 74.93 0)
+		(at 142.24 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4098,7 +4513,7 @@
 		(fields_autoplaced yes)
 		(uuid "424adbe1-f3db-46a6-ab43-c39471fb900b")
 		(property "Reference" "#PWR0405"
-			(at 163.83 78.74 0)
+			(at 142.24 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4109,7 +4524,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 163.83 71.374 0)
+			(at 142.24 56.134 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -4119,7 +4534,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 163.83 74.93 0)
+			(at 142.24 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4130,7 +4545,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 163.83 74.93 0)
+			(at 142.24 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4141,7 +4556,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VBUS\""
-			(at 163.83 74.93 0)
+			(at 142.24 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4152,7 +4567,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 163.83 74.93 0)
+			(at 142.24 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4163,7 +4578,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 163.83 74.93 0)
+			(at 142.24 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4174,7 +4589,7 @@
 			)
 		)
 		(property "Distributor 1" "Mouser"
-			(at 163.83 74.93 0)
+			(at 142.24 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4185,7 +4600,7 @@
 			)
 		)
 		(property "Distributor 1 Order Number" ""
-			(at 163.83 74.93 0)
+			(at 142.24 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4196,7 +4611,7 @@
 			)
 		)
 		(property "Distributor 2" "Digi-Key"
-			(at 163.83 74.93 0)
+			(at 142.24 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4207,7 +4622,7 @@
 			)
 		)
 		(property "Distributor 2 Order Number" ""
-			(at 163.83 74.93 0)
+			(at 142.24 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -5020,7 +5435,7 @@
 	)
 	(symbol
 		(lib_id "0_Power:+5V")
-		(at 144.78 76.2 0)
+		(at 123.19 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5031,7 +5446,7 @@
 		(fields_autoplaced yes)
 		(uuid "8fe3ca2d-f02b-4c91-94c3-54457583c16d")
 		(property "Reference" "#PWR0402"
-			(at 144.78 80.01 0)
+			(at 123.19 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5042,7 +5457,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 144.78 72.644 0)
+			(at 123.19 57.404 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -5052,7 +5467,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 144.78 76.2 0)
+			(at 123.19 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -5063,7 +5478,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 76.2 0)
+			(at 123.19 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -5074,7 +5489,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 144.78 76.2 0)
+			(at 123.19 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -5085,7 +5500,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 144.78 76.2 0)
+			(at 123.19 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -5096,7 +5511,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 144.78 76.2 0)
+			(at 123.19 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -5107,7 +5522,7 @@
 			)
 		)
 		(property "Distributor 1" "Mouser"
-			(at 144.78 76.2 0)
+			(at 123.19 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -5118,7 +5533,7 @@
 			)
 		)
 		(property "Distributor 1 Order Number" ""
-			(at 144.78 76.2 0)
+			(at 123.19 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -5129,7 +5544,7 @@
 			)
 		)
 		(property "Distributor 2" "Digi-Key"
-			(at 144.78 76.2 0)
+			(at 123.19 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -5140,7 +5555,7 @@
 			)
 		)
 		(property "Distributor 2 Order Number" ""
-			(at 144.78 76.2 0)
+			(at 123.19 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -5498,6 +5913,150 @@
 			(project "RFID_Board"
 				(path "/d506034a-00c4-4f3e-a3e1-9eb1bcd387d5/3fb16352-6a8f-4acd-833e-0f2e6d68ac25"
 					(reference "R403")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "0_Power:GND")
+		(at 146.05 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d8e71796-e918-4aa5-b3cb-329af60e9779")
+		(property "Reference" "#PWR0603"
+			(at 146.05 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 146.05 74.93 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 146.05 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 146.05 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 146.05 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 146.05 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 1" "Mouser"
+			(at 146.05 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 1 Order Number" ""
+			(at 146.05 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 2" "Digi-Key"
+			(at 146.05 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 2 Order Number" ""
+			(at 146.05 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "65bf211d-bce2-412a-92d3-43148482307f")
+		)
+		(instances
+			(project "RFID_Board"
+				(path "/d506034a-00c4-4f3e-a3e1-9eb1bcd387d5/3fb16352-6a8f-4acd-833e-0f2e6d68ac25"
+					(reference "#PWR0603")
 					(unit 1)
 				)
 			)

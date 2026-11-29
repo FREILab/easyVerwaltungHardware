@@ -86,14 +86,6 @@
         [
           "hole_clearance|157000000|111000000|f4543935-e2a4-4bba-a5b3-ff1063c3b2e5|be445dcb-b946-4867-bfa1-3e0d0de532de",
           ""
-        ],
-        [
-          "silk_edge_clearance|188010003|40100000|40f1c985-7ac0-4bee-842d-bf30bbe32d90|53d77d21-986d-43be-a30c-80e2a513792b",
-          ""
-        ],
-        [
-          "silk_edge_clearance|188010003|58100000|40f1c985-7ac0-4bee-842d-bf30bbe32d90|9fc2470e-f7b1-44dc-9513-fe7ae7f09172",
-          ""
         ]
       ],
       "meta": {
@@ -300,9 +292,9 @@
           25,
           26,
           28,
-          29,
           30,
           32,
+          33,
           34,
           36,
           38,
@@ -326,7 +318,6 @@
           "footprint_anchors",
           "ratsnest",
           "grid",
-          "footprints_front",
           "footprints_back",
           "footprint_values",
           "footprint_references",
@@ -364,9 +355,9 @@
           26,
           28,
           30,
-          31,
           32,
           34,
+          35,
           36,
           38,
           40,
@@ -390,7 +381,6 @@
           "ratsnest",
           "grid",
           "footprints_front",
-          "footprints_back",
           "footprint_values",
           "footprint_references",
           "tracks",
@@ -794,7 +784,7 @@
     "page_layout_descr_file": ""
   },
   "schematic": {
-    "annotate_start_num": 99,
+    "annotate_start_num": 399,
     "annotation": {
       "method": 0,
       "sort_order": 0
@@ -1085,7 +1075,7 @@
         "uuid": "d506034a-00c4-4f3e-a3e1-9eb1bcd387d5"
       }
     ],
-    "used_designators": "#PWR1-20,#PWR100-144,#PWR200-288,#PWR300-323,#PWR400-407,#PWR500-510,AE1,AE100,AE200,BZ100,C100-117,C200-218,C300-307,C400,C500-502,Cx100,Cx200,D100-101,D300-307,D400-401,IC100-104,J100-104,J400,L1-2,L100-101,L200-201,LED100,M100,M500,Q100,Q500,R100-112,R200-209,R400-404,R500-501,R1A100,R1A200,R1B100,R1B200,SW100,U1,U100,U200,Y100,Y200",
+    "used_designators": "#PWR1-20,#PWR100-144,#PWR200-288,#PWR300-323,#PWR400-407,#PWR500-510,#PWR600-604,AE1,AE100,AE200,BZ100,C100-117,C200-218,C300-307,C400,C500-502,C600-601,Cx100,Cx200,D100-101,D300-307,D400-402,FB200-201,IC100-104,J100-104,J400,J600-601,L1-2,L100-101,L200-201,LED100,M100,M500,Q100,Q500,Q600-601,R100-112,R200-209,R400-404,R500-501,R600-605,R1A100,R1A200,R1B100,R1B200,SW100,U1,U100,U200,W600,Y100,Y200",
     "variants": []
   },
   "sheets": [
@@ -1108,6 +1098,10 @@
     [
       "fb7e30ac-b4b7-4f7b-b249-d5941ed75301",
       "LCD"
+    ],
+    [
+      "f841a641-97c6-4994-9080-90a023af4792",
+      "Buttons"
     ]
   ],
   "text_variables": {},
