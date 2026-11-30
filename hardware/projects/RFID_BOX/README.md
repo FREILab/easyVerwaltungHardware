@@ -281,6 +281,12 @@ Die vollständige Liste steht im Schaltplan und in
   [Review_IO_Board.md](Review_IO_Board.md) umgesetzt, Exporte erzeugt und
   Rückmeldung in [Review_Marc_Ihle.xlsx](Review/Review_Marc_Ihle.xlsx)
   eingetragen — bereit zur Delta-Review.
+- **NFC-Antenne 50 × 50 mm (Layout-Update offen):** Neuer Footprint
+  `aa_antennas:NFC_Loop_50x50_4T` (4 Wdg., `R=5 mm`, `START=right-bottom`,
+  `L ≈ 1,46 µH`, verifiziert gegen NXP `AN11246` → passend zum bestehenden
+  Matching) sowie optionale DNP-Trimm-Pads `C219`/`C220` im Schaltplan
+  [NFC.kicad_sch](ECAD/RFID_Board/NFC.kicad_sch) eingepflegt — noch per
+  *PCB aus Schaltplan aktualisieren* ins Layout übernehmen.
 - **Review RFID-Board (Marc Ihle) abarbeiten:** 15 offene Punkte dokumentiert
   in [Review_RFID_Board.md](Review_RFID_Board.md) (noch nichts umgesetzt) —
   insbesondere Wichtigkeit 4: `SPI-MOSI`/`SCK` aus dem Spulenbereich über die

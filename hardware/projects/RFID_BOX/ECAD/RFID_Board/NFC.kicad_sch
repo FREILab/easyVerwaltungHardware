@@ -12,7 +12,7 @@
 		(comment 1 "Marius Tetard")
 	)
 	(lib_symbols
-		(symbol "0_Antenna:NFC_Antenna_80x50"
+		(symbol "0_Antenna:NFC_Antenna_50x50"
 			(pin_numbers
 				(hide yes)
 			)
@@ -36,7 +36,7 @@
 					(justify right)
 				)
 			)
-			(property "Value" "NFC_Antenna_80x50"
+			(property "Value" "NFC_Antenna_50x50"
 				(at -1.905 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -47,7 +47,7 @@
 					(justify right)
 				)
 			)
-			(property "Footprint" "aa_antennas:NFC_Loop_80x50_5T"
+			(property "Footprint" "aa_antennas:NFC_Loop_50x50_4T"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -69,7 +69,7 @@
 					)
 				)
 			)
-			(property "Description" "Antenna"
+			(property "Description" "NFC Loop Antenna 50x50 mm, 4T, R=5 mm, L approx. 1.47 uH"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -157,7 +157,7 @@
 					)
 				)
 			)
-			(symbol "NFC_Antenna_80x50_0_1"
+			(symbol "NFC_Antenna_50x50_0_1"
 				(polyline
 					(pts
 						(xy 2.54 -1.27) (xy 2.54 0) (xy 5.08 2.54) (xy 1.27 6.35) (xy -2.54 2.54) (xy 0 0) (xy 0 -1.27)
@@ -171,7 +171,7 @@
 					)
 				)
 			)
-			(symbol "NFC_Antenna_80x50_1_1"
+			(symbol "NFC_Antenna_50x50_1_1"
 				(pin input line
 					(at 0 -2.54 90)
 					(length 2.54)
@@ -6844,6 +6844,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "C219/C220: Optional parallel C2 trim pads (DNP, 0603 C0G) for VNA fine-tuning (AN11019)\nAE200: 50x50 mm 4T R=5 mm (L approx. 1.47 uH, matched to 20 Ohm / Q=20)"
+		(exclude_from_sim no)
+		(at 171.45 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bda40ecf-d25a-4050-9554-f41cf5419f82")
+	)
 	(junction
 		(at 153.67 162.56)
 		(diameter 0)
@@ -6905,6 +6916,12 @@
 		(uuid "67d3243c-7b18-4a04-9627-be6992240c99")
 	)
 	(junction
+		(at 173.99 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6a04b9a0-2661-4fd9-af46-faac8fa0d6c1")
+	)
+	(junction
 		(at 180.34 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6935,10 +6952,22 @@
 		(uuid "95184cd5-cd66-4365-8ef4-54d690f70c2a")
 	)
 	(junction
+		(at 173.99 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "97064137-c67a-4f77-aaff-63b58b4ed591")
+	)
+	(junction
 		(at 46.99 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b985aa7c-e341-44dc-aa15-f0b386e51e22")
+	)
+	(junction
+		(at 173.99 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cc5b0ebe-55cc-42ae-b8f7-5c1803d0c1b2")
 	)
 	(junction
 		(at 129.54 22.86)
@@ -7168,6 +7197,26 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 48.26) (xy 173.99 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a1f00ef-d305-4316-9147-5727fed2c7d6")
+	)
+	(wire
+		(pts
+			(xy 173.99 60.96) (xy 173.99 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b4c1778-e58f-46f4-ace3-730841ab0f75")
+	)
+	(wire
+		(pts
 			(xy 129.54 154.94) (xy 129.54 153.67)
 		)
 		(stroke
@@ -7255,6 +7304,16 @@
 			(type default)
 		)
 		(uuid "2b38088d-c2a9-4348-9599-60f4120632ea")
+	)
+	(wire
+		(pts
+			(xy 173.99 73.66) (xy 180.34 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c81f5b1-3240-4ee3-bcec-13e2af3bce72")
 	)
 	(wire
 		(pts
@@ -7348,6 +7407,16 @@
 	)
 	(wire
 		(pts
+			(xy 173.99 73.66) (xy 173.99 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "476a2078-f145-4dec-a62c-4e767f512707")
+	)
+	(wire
+		(pts
 			(xy 129.54 22.86) (xy 137.16 22.86)
 		)
 		(stroke
@@ -7425,6 +7494,16 @@
 			(type default)
 		)
 		(uuid "52b939ea-8803-469c-b028-5df99e242093")
+	)
+	(wire
+		(pts
+			(xy 173.99 48.26) (xy 173.99 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "538a0343-48e5-4485-b95b-1e16bdbbe681")
 	)
 	(wire
 		(pts
@@ -7548,16 +7627,6 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 60.96) (xy 180.34 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "757c7ee6-3193-4f87-b9d4-f4f654a8ed72")
-	)
-	(wire
-		(pts
 			(xy 46.99 53.34) (xy 46.99 41.91)
 		)
 		(stroke
@@ -7585,6 +7654,16 @@
 			(type default)
 		)
 		(uuid "7fd4fb79-7565-4035-acbf-71823d665cb5")
+	)
+	(wire
+		(pts
+			(xy 173.99 58.42) (xy 173.99 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80ba2d1b-776a-459e-bc6d-9e56e5c4272e")
 	)
 	(wire
 		(pts
@@ -7668,6 +7747,16 @@
 	)
 	(wire
 		(pts
+			(xy 173.99 60.96) (xy 180.34 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a037675-9d3a-4d3a-85a7-ec8881608aeb")
+	)
+	(wire
+		(pts
 			(xy 138.43 120.65) (xy 138.43 119.38)
 		)
 		(stroke
@@ -7725,16 +7814,6 @@
 			(type default)
 		)
 		(uuid "a1b40bb2-4c34-4651-9d39-bb9dde566bf1")
-	)
-	(wire
-		(pts
-			(xy 170.18 73.66) (xy 180.34 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a29a191f-e22e-41d2-9fcf-5b77cf1e06a4")
 	)
 	(wire
 		(pts
@@ -7968,6 +8047,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 60.96) (xy 173.99 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3749f29-c7ca-4c92-8419-198e34a52573")
+	)
+	(wire
+		(pts
 			(xy 180.34 60.96) (xy 180.34 63.5)
 		)
 		(stroke
@@ -8088,16 +8177,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 48.26) (xy 180.34 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e709b058-5d71-4aa9-8489-db0c31e2394d")
-	)
-	(wire
-		(pts
 			(xy 121.92 109.22) (xy 125.73 109.22)
 		)
 		(stroke
@@ -8128,6 +8207,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 73.66) (xy 173.99 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee3f9ef5-e10f-438c-bb21-bb38040ca7b0")
+	)
+	(wire
+		(pts
 			(xy 35.56 48.26) (xy 71.12 48.26)
 		)
 		(stroke
@@ -8135,6 +8224,16 @@
 			(type default)
 		)
 		(uuid "f0f23c3c-4ed4-463d-ac59-ddc859ef7789")
+	)
+	(wire
+		(pts
+			(xy 173.99 48.26) (xy 180.34 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3f2ee97-0744-40ad-a07b-2d17b30aa6ce")
 	)
 	(wire
 		(pts
@@ -15103,7 +15202,185 @@
 		)
 	)
 	(symbol
-		(lib_id "0_Antenna:NFC_Antenna_80x50")
+		(lib_id "0_Capacitor_C0G:C_120pF_0603_100V")
+		(at 173.99 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "b6d947d7-fbcf-4af3-a42e-762d8fc5efe7")
+		(property "Reference" "C219"
+			(at 171.45 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "DNP"
+			(at 171.45 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "aa_Passives:C_0603_1608Metric"
+			(at 173.99 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A121FA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+			(at 173.99 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 120PF 100V C0G/NP0 0603"
+			(at 173.99 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 173.99 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "GCM1885C2A121FA16J"
+			(at 173.99 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 1" "Mouser"
+			(at 173.99 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 1 Order Number" "81-GCM1885C2A121FA6J"
+			(at 173.99 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 2" "Digi-Key"
+			(at 173.99 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 2 Order Number" "490-GCM1885C2A121FA16JCT-ND"
+			(at 173.99 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "100V"
+			(at 173.99 54.61 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "FootprintSymbol" "0603"
+			(at 175.26 51.054 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "C0G"
+			(at 175.26 57.658 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0915c5a4-9881-47c8-b3c7-d539f00078be")
+		)
+		(pin "1"
+			(uuid "f20385cb-9bea-4330-9969-23ab7eeeae2a")
+		)
+		(instances
+			(project "RFID_Board"
+				(path "/d506034a-00c4-4f3e-a3e1-9eb1bcd387d5/48e8cd60-8354-42de-961d-2d15417f7563"
+					(reference "C219")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "0_Antenna:NFC_Antenna_50x50")
 		(at 213.36 59.69 270)
 		(unit 1)
 		(body_style 1)
@@ -15125,7 +15402,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "NFC_Antenna_80x50"
+		(property "Value" "NFC_Antenna_50x50"
 			(at 220.98 62.2299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15136,7 +15413,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "aa_antennas:NFC_Loop_80x50_5T"
+		(property "Footprint" "aa_antennas:NFC_Loop_50x50_4T"
 			(at 213.36 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -15158,7 +15435,7 @@
 				)
 			)
 		)
-		(property "Description" "Antenna"
+		(property "Description" "NFC Loop Antenna 50x50 mm, 4T, R=5 mm, L approx. 1.47 uH"
 			(at 213.36 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -16387,6 +16664,184 @@
 			(project "RFID_Board"
 				(path "/d506034a-00c4-4f3e-a3e1-9eb1bcd387d5/48e8cd60-8354-42de-961d-2d15417f7563"
 					(reference "FB201")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "0_Capacitor_C0G:C_120pF_0603_100V")
+		(at 173.99 67.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "e59f6a79-c7b5-4e99-bc7b-93b64caac0f0")
+		(property "Reference" "C220"
+			(at 171.45 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "DNP"
+			(at 171.45 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "aa_Passives:C_0603_1608Metric"
+			(at 173.99 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A121FA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+			(at 173.99 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 120PF 100V C0G/NP0 0603"
+			(at 173.99 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 173.99 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "GCM1885C2A121FA16J"
+			(at 173.99 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 1" "Mouser"
+			(at 173.99 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 1 Order Number" "81-GCM1885C2A121FA6J"
+			(at 173.99 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 2" "Digi-Key"
+			(at 173.99 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 2 Order Number" "490-GCM1885C2A121FA16JCT-ND"
+			(at 173.99 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage Rating" "100V"
+			(at 173.99 67.31 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "FootprintSymbol" "0603"
+			(at 175.26 63.754 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "C0G"
+			(at 175.26 70.358 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "836df42b-4b96-4f16-a2de-b06535b0c8d4")
+		)
+		(pin "1"
+			(uuid "776d3745-c268-4206-bca8-0ad09414bc31")
+		)
+		(instances
+			(project "RFID_Board"
+				(path "/d506034a-00c4-4f3e-a3e1-9eb1bcd387d5/48e8cd60-8354-42de-961d-2d15417f7563"
+					(reference "C220")
 					(unit 1)
 				)
 			)

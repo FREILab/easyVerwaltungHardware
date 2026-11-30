@@ -42,7 +42,8 @@ def stadium(w, h, tol=0.03):
 
 
 ANCHORS = ("right", "left", "top", "bottom",
-           "top-left", "top-right", "bottom-left", "bottom-right")
+           "top-left", "top-right", "bottom-left", "bottom-right",
+           "left-top", "left-bottom", "right-top", "right-bottom")
 
 
 def set_start(pts, anchor, w, h, r):
