@@ -104,15 +104,15 @@
         "optimize_step": true,
         "export_board_body": true,
         "export_components": true,
-        "export_tracks": false,
-        "export_pads": false,
-        "export_zones": false,
-        "export_inner_copper": false,
-        "export_silkscreen": false,
-        "export_soldermask": false,
+        "export_tracks": true,
+        "export_pads": true,
+        "export_zones": true,
+        "export_inner_copper": true,
+        "export_silkscreen": true,
+        "export_soldermask": true,
         "fuse_shapes": false,
         "fill_all_vias": false,
-        "cut_vias_in_body": false
+        "cut_vias_in_body": true
       }
     },
     {

@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "Schematic I/O Board")
-		(date "2026-11-28")
+		(date "2026-12-06")
 		(rev "V1.0")
 		(company "FREILab Freiburg e.V.")
 		(comment 1 "Marius Tetard")

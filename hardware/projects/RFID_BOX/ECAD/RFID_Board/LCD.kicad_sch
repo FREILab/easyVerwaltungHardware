@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Schematic RFID Board - LCD")
-		(date "2026-11-09")
+		(date "2026-12-06")
 		(rev "V1.0")
 		(company "FREILab Freiburg e.V.")
 		(comment 1 "Marius Tetard")

@@ -72,20 +72,52 @@
       "diff_pair_dimensions": [],
       "drc_exclusions": [
         [
-          "hole_clearance|157000000|111000000|179f4af7-cf09-45b6-8c13-a686777ac005|be445dcb-b946-4867-bfa1-3e0d0de532de",
-          ""
+          "hole_clearance|158500000|113700000|04c169a0-3c1d-48be-923d-ee9588d74ed0|be445dcb-b946-4867-bfa1-3e0d0de532de",
+          "AE200: Windungskreuzung über NC-Pad (beabsichtigt)"
         ],
         [
-          "hole_clearance|157000000|111000000|4c57cbf8-089f-4e56-b34d-1c14272d52c5|be445dcb-b946-4867-bfa1-3e0d0de532de",
-          ""
+          "hole_clearance|158500000|113700000|14fb0570-4b84-423f-9939-adc5ee9f2a1a|be445dcb-b946-4867-bfa1-3e0d0de532de",
+          "AE200: Windungskreuzung über NC-Pad (beabsichtigt)"
         ],
         [
-          "hole_clearance|157000000|111000000|b31b88a1-f156-40a0-9e70-22dfd8f57fcd|be445dcb-b946-4867-bfa1-3e0d0de532de",
-          ""
+          "hole_clearance|158500000|113700000|4627e9dc-49ef-4d3d-a2b6-a98bad601d77|be445dcb-b946-4867-bfa1-3e0d0de532de",
+          "AE200: Windungskreuzung über NC-Pad (beabsichtigt)"
         ],
         [
-          "hole_clearance|157000000|111000000|f4543935-e2a4-4bba-a5b3-ff1063c3b2e5|be445dcb-b946-4867-bfa1-3e0d0de532de",
-          ""
+          "hole_clearance|158500000|113700000|4c57cbf8-089f-4e56-b34d-1c14272d52c5|be445dcb-b946-4867-bfa1-3e0d0de532de",
+          "AE200: Windungskreuzung über NC-Pad (beabsichtigt)"
+        ],
+        [
+          "hole_clearance|158500000|113700000|61e17305-73e2-44fa-b693-01cd2cdd2b5d|be445dcb-b946-4867-bfa1-3e0d0de532de",
+          "AE200: Windungskreuzung über NC-Pad (beabsichtigt)"
+        ],
+        [
+          "hole_clearance|158500000|113700000|8987ea88-6312-4829-9e1d-2ea71a39a86b|be445dcb-b946-4867-bfa1-3e0d0de532de",
+          "AE200: Windungskreuzung über NC-Pad (beabsichtigt)"
+        ],
+        [
+          "hole_clearance|158500000|113700000|b31b88a1-f156-40a0-9e70-22dfd8f57fcd|be445dcb-b946-4867-bfa1-3e0d0de532de",
+          "AE200: Windungskreuzung über NC-Pad (beabsichtigt)"
+        ],
+        [
+          "hole_clearance|158500000|113700000|b7b30edd-35b2-4779-b980-b54c4a04fda2|be445dcb-b946-4867-bfa1-3e0d0de532de",
+          "AE200: Windungskreuzung über NC-Pad (beabsichtigt)"
+        ],
+        [
+          "hole_clearance|158500000|113700000|ba2b9d0b-814c-4854-845a-921f7bb9f49e|be445dcb-b946-4867-bfa1-3e0d0de532de",
+          "AE200: Windungskreuzung über NC-Pad (beabsichtigt)"
+        ],
+        [
+          "hole_clearance|158500000|113700000|c5540a27-648b-47a1-b90e-3a39879bc344|be445dcb-b946-4867-bfa1-3e0d0de532de",
+          "AE200: Windungskreuzung über NC-Pad (beabsichtigt)"
+        ],
+        [
+          "hole_clearance|158500000|113700000|d4cc7fe4-64a2-4f75-b16e-98fd7f7f5455|be445dcb-b946-4867-bfa1-3e0d0de532de",
+          "AE200: Windungskreuzung über NC-Pad (beabsichtigt)"
+        ],
+        [
+          "hole_clearance|158500000|113700000|ead23d7e-e653-4369-a98e-50249cec0d58|be445dcb-b946-4867-bfa1-3e0d0de532de",
+          "AE200: Windungskreuzung über NC-Pad (beabsichtigt)"
         ]
       ],
       "meta": {
