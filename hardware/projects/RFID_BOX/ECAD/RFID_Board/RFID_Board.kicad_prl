@@ -1,7 +1,7 @@
 {
   "board": {
-    "active_layer": 6,
-    "active_layer_preset": "",
+    "active_layer": 2,
+    "active_layer_preset": "Routing Bot",
     "auto_track_width": true,
     "hidden_netclasses": [],
     "hidden_nets": [],
@@ -13,7 +13,7 @@
       "shapes": 1.0,
       "tracks": 1.0,
       "vias": 1.0,
-      "zones": 0.6
+      "zones": 0.8999999761581421
     },
     "prototype_zone_fills": false,
     "selection_filter": {
@@ -35,7 +35,7 @@
       "footprint_anchors",
       "ratsnest",
       "grid",
-      "footprints_front",
+      "footprints_back",
       "footprint_values",
       "footprint_references",
       "tracks",
@@ -43,7 +43,6 @@
       "drawing_sheet",
       "bitmaps",
       "pads",
-      "zones",
       "drc_warnings",
       "drc_exclusions",
       "conflict_shadows",
@@ -51,7 +50,7 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "00000000_00000000_5555755d_57d55551",
+    "visible_layers": "00000000_00000000_55557557_57555554",
     "zone_display_mode": 0
   },
   "git": {
