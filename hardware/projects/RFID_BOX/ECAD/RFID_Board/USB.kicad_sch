@@ -253,7 +253,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "0_Connector:J_USB_C_USB4105-GF-A"
+		(symbol "0_Connector:J_USB_C_USB4120-03-C"
 			(pin_names
 				(offset 1.016)
 			)
@@ -282,7 +282,7 @@
 					)
 				)
 			)
-			(property "Footprint" "aa_MyParts:J_USB-C_USB4105-GF-A"
+			(property "Footprint" "aa_MyParts:J_USB-C_USB4120-03-C"
 				(at 3.81 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -293,7 +293,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Global_Connector_Technology_usb4105.pdf?_gl=1*vela7z*_gcl_au*ODc5NzQ1MzMzLjE3OTI4Mzc3MzcuMTMwMDkyMjc5OC4xNzk0MDA0NTQwLjE3OTQwMDQ1NzQuMTQxMDQzMTMzMS4xNzk0MDA0NTQwLjE3OTQwMDQ1NzQ.*_ga*NTkzNzgzMTMxLjE3ODUwNjA2MzM.*_ga_15W4STQT4T*czE3OTQwMDE5NTYkbzMxJGcxJHQxNzk0MDA0ODE4JGoyNyRsMCRoMA.."
+			(property "Datasheet" "https://gct.co/files/specs/usb4120-spec.pdf"
 				(at 3.81 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -304,7 +304,7 @@
 					)
 				)
 			)
-			(property "Description" "CONN RCP USB2.0 TYP C 16P SMD RA"
+			(property "Description" "CONN RCPT USB2.0 TYP C 16POS SMD VERT"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -326,7 +326,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part Number" "USB4105-GF-A"
+			(property "Manufacturer Part Number" "USB4120-03-C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -348,7 +348,7 @@
 					)
 				)
 			)
-			(property "Distributor 1 Order Number" "640-USB4105-GF-A"
+			(property "Distributor 1 Order Number" "640-USB4120-03-C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -370,7 +370,7 @@
 					)
 				)
 			)
-			(property "Distributor 2 Order Number" "2073-USB4105-GF-ACT-ND"
+			(property "Distributor 2 Order Number" "2073-USB4120-03-CCT-ND"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -381,7 +381,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "usb universal serial bus type-C USB2.0"
+			(property "ki_keywords" "usb universal serial bus type-C USB2.0 vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -403,7 +403,7 @@
 					)
 				)
 			)
-			(symbol "J_USB_C_USB4105-GF-A_0_0"
+			(symbol "J_USB_C_USB4120-03-C_0_0"
 				(rectangle
 					(start -0.254 -17.78)
 					(end 0.254 -16.764)
@@ -515,7 +515,7 @@
 					)
 				)
 			)
-			(symbol "J_USB_C_USB4105-GF-A_0_1"
+			(symbol "J_USB_C_USB4120-03-C_0_1"
 				(rectangle
 					(start -10.16 17.78)
 					(end 10.16 -17.78)
@@ -716,7 +716,7 @@
 					)
 				)
 			)
-			(symbol "J_USB_C_USB4105-GF-A_1_1"
+			(symbol "J_USB_C_USB4120-03-C_1_1"
 				(pin passive line
 					(at 0 -25.4 90)
 					(length 7.62)
@@ -3278,6 +3278,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 86.36) (xy 114.3 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "074b1e66-9541-4a51-8952-2a3496ff7032")
+	)
+	(wire
+		(pts
 			(xy 152.4 121.92) (xy 152.4 118.11)
 		)
 		(stroke
@@ -3398,16 +3408,6 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 97.79) (xy 132.08 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "952ea0cc-1295-4a76-a166-5c6b8f409994")
-	)
-	(wire
-		(pts
 			(xy 167.64 77.47) (xy 162.56 77.47)
 		)
 		(stroke
@@ -3488,7 +3488,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 97.79) (xy 132.08 97.79)
+			(xy 119.38 92.71) (xy 163.83 92.71)
 		)
 		(stroke
 			(width 0)
@@ -3548,16 +3548,6 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 92.71) (xy 163.83 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cef4577e-d38e-4f41-8276-4bcb4b2f7d53")
-	)
-	(wire
-		(pts
 			(xy 167.64 90.17) (xy 163.83 90.17)
 		)
 		(stroke
@@ -3578,7 +3568,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 97.79) (xy 109.22 97.79)
+			(xy 78.74 92.71) (xy 109.22 92.71)
 		)
 		(stroke
 			(width 0)
@@ -3595,16 +3585,6 @@
 			(type default)
 		)
 		(uuid "eb84ebb9-6d46-4281-ba45-3411b5f54c93")
-	)
-	(wire
-		(pts
-			(xy 114.3 88.9) (xy 114.3 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f0ce8ffb-7974-4682-915e-6cf4e29fc076")
 	)
 	(wire
 		(pts
@@ -3647,7 +3627,7 @@
 		(uuid "d940eabf-3564-4350-a208-442363c1edc4")
 	)
 	(label "ESP_USB_D-"
-		(at 85.09 97.79 0)
+		(at 85.09 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3689,7 +3669,7 @@
 	)
 	(hierarchical_label "ESP_USB_D-"
 		(shape bidirectional)
-		(at 78.74 97.79 180)
+		(at 78.74 92.71 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3701,7 +3681,42 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 124.46 97.79 180)
+		(at 146.05 92.71 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1355d57f-c8e9-4fec-a35c-609819efb821")
+		(property "Netclass" "USB"
+			(at 146.7485 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -24.13 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 146.05 95.25 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3709,9 +3724,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "163ddf0c-a712-4f95-87b3-c0edaba72946")
+		(uuid "38c1e341-813e-457b-af6f-e82d0b082a69")
 		(property "Netclass" "USB"
-			(at 125.1585 100.33 0)
+			(at 146.7485 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3722,7 +3737,7 @@
 			)
 		)
 		(property "Component Class" ""
-			(at -45.72 127 0)
+			(at -24.13 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3736,7 +3751,7 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 124.46 95.25 0)
+		(at 101.6 92.71 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3744,9 +3759,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "3190db94-b37b-4fc9-8752-aac43ce77126")
+		(uuid "7e61542a-95f9-4a48-bbab-60bce3e47b40")
 		(property "Netclass" "USB"
-			(at 125.1585 92.71 0)
+			(at 102.2985 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3757,42 +3772,7 @@
 			)
 		)
 		(property "Component Class" ""
-			(at -45.72 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-	)
-	(netclass_flag ""
-		(length 2.54)
-		(shape round)
-		(at 100.33 95.25 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "964bf773-3198-4d0d-9771-0c3e0c61eb38")
-		(property "Netclass" "USB"
-			(at 101.0285 92.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Component Class" ""
-			(at -69.85 66.04 0)
+			(at -68.58 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3841,7 +3821,7 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 100.33 97.79 180)
+		(at 101.6 95.25 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3849,9 +3829,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "d7f41ebc-891f-40e5-9259-3838ced4030c")
+		(uuid "a93ef110-cb86-4009-b489-82ebff67af7b")
 		(property "Netclass" "USB"
-			(at 101.0285 100.33 0)
+			(at 102.2985 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3862,7 +3842,7 @@
 			)
 		)
 		(property "Component Class" ""
-			(at -69.85 127 0)
+			(at -68.58 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4024,7 +4004,7 @@
 	)
 	(symbol
 		(lib_id "0_Power:GND")
-		(at 114.3 102.87 0)
+		(at 114.3 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4035,7 +4015,7 @@
 		(fields_autoplaced yes)
 		(uuid "15c57586-b937-4a9e-accc-00b0923d7c49")
 		(property "Reference" "#PWR0401"
-			(at 114.3 109.22 0)
+			(at 114.3 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4046,7 +4026,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 114.3 106.68 0)
+			(at 114.3 104.14 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -4056,7 +4036,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 114.3 102.87 0)
+			(at 114.3 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4067,7 +4047,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 102.87 0)
+			(at 114.3 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4078,7 +4058,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 114.3 102.87 0)
+			(at 114.3 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4089,7 +4069,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 114.3 102.87 0)
+			(at 114.3 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4100,7 +4080,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 114.3 102.87 0)
+			(at 114.3 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4111,7 +4091,7 @@
 			)
 		)
 		(property "Distributor 1" "Mouser"
-			(at 114.3 102.87 0)
+			(at 114.3 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4122,7 +4102,7 @@
 			)
 		)
 		(property "Distributor 1 Order Number" ""
-			(at 114.3 102.87 0)
+			(at 114.3 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4133,7 +4113,7 @@
 			)
 		)
 		(property "Distributor 2" "Digi-Key"
-			(at 114.3 102.87 0)
+			(at 114.3 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4144,7 +4124,7 @@
 			)
 		)
 		(property "Distributor 2 Order Number" ""
-			(at 114.3 102.87 0)
+			(at 114.3 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -4789,7 +4769,7 @@
 		)
 	)
 	(symbol
-		(lib_id "0_Connector:J_USB_C_USB4105-GF-A")
+		(lib_id "0_Connector:J_USB_C_USB4120-03-C")
 		(at 185.42 92.71 0)
 		(mirror y)
 		(unit 1)
@@ -4820,7 +4800,7 @@
 				)
 			)
 		)
-		(property "Footprint" "aa_MyParts:J_USB-C_USB4105-GF-A"
+		(property "Footprint" "aa_MyParts:J_USB-C_USB4120-03-C"
 			(at 181.61 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4831,7 +4811,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Global_Connector_Technology_usb4105.pdf?_gl=1*vela7z*_gcl_au*ODc5NzQ1MzMzLjE3OTI4Mzc3MzcuMTMwMDkyMjc5OC4xNzk0MDA0NTQwLjE3OTQwMDQ1NzQuMTQxMDQzMTMzMS4xNzk0MDA0NTQwLjE3OTQwMDQ1NzQ.*_ga*NTkzNzgzMTMxLjE3ODUwNjA2MzM.*_ga_15W4STQT4T*czE3OTQwMDE5NTYkbzMxJGcxJHQxNzk0MDA0ODE4JGoyNyRsMCRoMA.."
+		(property "Datasheet" "https://gct.co/files/specs/usb4120-spec.pdf"
 			(at 181.61 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4842,7 +4822,7 @@
 				)
 			)
 		)
-		(property "Description" "CONN RCP USB2.0 TYP C 16P SMD RA"
+		(property "Description" "CONN RCPT USB2.0 TYP C 16POS SMD VERT"
 			(at 185.42 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4864,7 +4844,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "USB4105-GF-A"
+		(property "Manufacturer Part Number" "USB4120-03-C"
 			(at 185.42 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4886,7 +4866,7 @@
 				)
 			)
 		)
-		(property "Distributor 1 Order Number" "640-USB4105-GF-A"
+		(property "Distributor 1 Order Number" "640-USB4120-03-C"
 			(at 185.42 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4908,7 +4888,7 @@
 				)
 			)
 		)
-		(property "Distributor 2 Order Number" "2073-USB4105-GF-ACT-ND"
+		(property "Distributor 2 Order Number" "2073-USB4120-03-CCT-ND"
 			(at 185.42 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5579,7 +5559,7 @@
 	)
 	(symbol
 		(lib_id "0_Diode:D_USBLC6-2SC6Y")
-		(at 114.3 95.25 0)
+		(at 114.3 92.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5590,7 +5570,7 @@
 		(fields_autoplaced yes)
 		(uuid "936cb9d9-a7a2-464b-b34d-03f6997ff99c")
 		(property "Reference" "D400"
-			(at 115.9511 87.63 0)
+			(at 115.9511 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5601,7 +5581,7 @@
 			)
 		)
 		(property "Value" "USBLC6"
-			(at 115.9511 90.17 0)
+			(at 115.9511 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5612,7 +5592,7 @@
 			)
 		)
 		(property "Footprint" "aa_MyParts:SOT-23-6"
-			(at 115.57 101.6 0)
+			(at 115.57 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -5625,7 +5605,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2sc6y.pdf"
-			(at 115.57 103.505 0)
+			(at 115.57 100.965 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -5637,7 +5617,7 @@
 			)
 		)
 		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
-			(at 114.3 95.25 0)
+			(at 114.3 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -5648,7 +5628,7 @@
 			)
 		)
 		(property "Manufacturer" "STMicroelectronics"
-			(at 114.3 95.25 0)
+			(at 114.3 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -5659,7 +5639,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "USBLC6-2SC6Y"
-			(at 114.3 95.25 0)
+			(at 114.3 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -5670,7 +5650,7 @@
 			)
 		)
 		(property "Distributor 1" "Mouser"
-			(at 114.3 95.25 0)
+			(at 114.3 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -5681,7 +5661,7 @@
 			)
 		)
 		(property "Distributor 1 Order Number" "511-USBLC6-2SC6Y"
-			(at 114.3 95.25 0)
+			(at 114.3 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -5692,7 +5672,7 @@
 			)
 		)
 		(property "Distributor 2" "Digi-Key"
-			(at 114.3 95.25 0)
+			(at 114.3 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -5703,7 +5683,7 @@
 			)
 		)
 		(property "Distributor 2 Order Number" "497-11882-1-ND"
-			(at 114.3 95.25 0)
+			(at 114.3 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -6064,7 +6044,7 @@
 	)
 	(symbol
 		(lib_id "0_Power:+3V3")
-		(at 114.3 88.9 0)
+		(at 114.3 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6074,7 +6054,7 @@
 		(dnp no)
 		(uuid "df07ad3d-23ec-470e-a2a2-41a4451cd86f")
 		(property "Reference" "#PWR0400"
-			(at 114.3 92.71 0)
+			(at 114.3 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6085,7 +6065,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 114.3 85.344 0)
+			(at 114.3 82.804 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -6095,7 +6075,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 114.3 88.9 0)
+			(at 114.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -6106,7 +6086,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 88.9 0)
+			(at 114.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -6117,7 +6097,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 114.3 88.9 0)
+			(at 114.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -6128,7 +6108,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 114.3 88.9 0)
+			(at 114.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -6139,7 +6119,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 114.3 88.9 0)
+			(at 114.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -6150,7 +6130,7 @@
 			)
 		)
 		(property "Distributor 1" "Mouser"
-			(at 114.3 88.9 0)
+			(at 114.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -6161,7 +6141,7 @@
 			)
 		)
 		(property "Distributor 1 Order Number" ""
-			(at 114.3 88.9 0)
+			(at 114.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -6172,7 +6152,7 @@
 			)
 		)
 		(property "Distributor 2" "Digi-Key"
-			(at 114.3 88.9 0)
+			(at 114.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -6183,7 +6163,7 @@
 			)
 		)
 		(property "Distributor 2 Order Number" ""
-			(at 114.3 88.9 0)
+			(at 114.3 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)

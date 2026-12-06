@@ -329,7 +329,6 @@
           "pads",
           "drc_warnings",
           "drc_exclusions",
-          "locked_item_shadows",
           "conflict_shadows",
           "shapes",
           "board_outline_area",
@@ -393,7 +392,6 @@
           "pads",
           "drc_warnings",
           "drc_exclusions",
-          "locked_item_shadows",
           "conflict_shadows",
           "shapes",
           "board_outline_area",
@@ -733,12 +731,6 @@
       "/+5V_IO": [
         "5V"
       ],
-      "/ESP_USB_D+": [
-        "USB"
-      ],
-      "/ESP_USB_D-": [
-        "USB"
-      ],
       "/NFC/TX+": [
         "NFC_TX"
       ],
@@ -750,6 +742,12 @@
       ],
       "/NFC/ant-": [
         "NFC_TX"
+      ],
+      "/USB/ESP_USB_D+": [
+        "USB"
+      ],
+      "/USB/ESP_USB_D-": [
+        "USB"
       ],
       "/USB/USB_D+": [
         "USB"
@@ -787,7 +785,7 @@
     "page_layout_descr_file": ""
   },
   "schematic": {
-    "annotate_start_num": 399,
+    "annotate_start_num": 599,
     "annotation": {
       "method": 0,
       "sort_order": 0
@@ -1078,7 +1076,7 @@
         "uuid": "d506034a-00c4-4f3e-a3e1-9eb1bcd387d5"
       }
     ],
-    "used_designators": "#PWR1-20,#PWR100-144,#PWR200-288,#PWR300-323,#PWR400-407,#PWR500-510,#PWR600-604,AE1,AE100,AE200,BZ100,C100-117,C200-218,C300-307,C400,C500-502,C600-601,Cx100,Cx200,D100-101,D300-307,D400-402,FB200-201,IC100-104,J100-104,J400,J600-601,L1-2,L100-101,L200-201,LED100,M100,M500,Q100,Q500,Q600-601,R100-112,R200-209,R400-404,R500-501,R600-605,R1A100,R1A200,R1B100,R1B200,SW100,U1,U100,U200,W600,Y100,Y200",
+    "used_designators": "#PWR1-20,#PWR100-144,#PWR200-288,#PWR300-323,#PWR400-408,#PWR500-510,#PWR600-605,AE1,AE100,AE200,BZ100,C100-117,C200-218,C300-307,C400,C500-502,C600-602,Cx100,Cx200,D100-101,D300-307,D400-402,FB200-201,IC100-104,IC600,J100-104,J400,J600-601,L1-2,L100-101,L200-201,LED100,M100,M500,Q100,Q500,Q600-601,R100-112,R200-209,R400-404,R500-501,R600-606,R1A100,R1A200,R1B100,R1B200,SW100,U1,U100,U200,W600,Y100,Y200",
     "variants": []
   },
   "sheets": [

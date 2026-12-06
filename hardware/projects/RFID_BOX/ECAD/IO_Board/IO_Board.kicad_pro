@@ -777,6 +777,9 @@
         "5V",
         "Signals"
       ],
+      "/3V3_IO_SENSE": [
+        "Signals"
+      ],
       "/AVDD": [
         "ISO_signals"
       ],
@@ -824,9 +827,6 @@
         "ISO_signals"
       ],
       "/V24_SENSE": [
-        "Signals"
-      ],
-      "/V3V3_IO_SENSE": [
         "Signals"
       ],
       "/VDD": [

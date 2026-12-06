@@ -15612,16 +15612,6 @@
 	)
 	(wire
 		(pts
-			(xy 382.27 29.21) (xy 382.27 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04eb49a6-5dac-40f4-82b5-232f09f833ae")
-	)
-	(wire
-		(pts
 			(xy 52.07 198.12) (xy 52.07 201.93)
 		)
 		(stroke
@@ -16043,7 +16033,7 @@
 	)
 	(wire
 		(pts
-			(xy 381 29.21) (xy 382.27 29.21)
+			(xy 373.38 30.48) (xy 392.43 30.48)
 		)
 		(stroke
 			(width 0)
@@ -16664,16 +16654,6 @@
 	)
 	(wire
 		(pts
-			(xy 368.3 40.64) (xy 392.43 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "54378d2a-77c5-49ba-aec8-c7317b91110f")
-	)
-	(wire
-		(pts
 			(xy 223.52 91.44) (xy 223.52 88.9)
 		)
 		(stroke
@@ -16915,7 +16895,7 @@
 	)
 	(wire
 		(pts
-			(xy 370.84 33.02) (xy 392.43 33.02)
+			(xy 381 33.02) (xy 392.43 33.02)
 		)
 		(stroke
 			(width 0)
@@ -16942,6 +16922,16 @@
 			(type default)
 		)
 		(uuid "658739ff-dbbd-4f42-bd2e-24936380d946")
+	)
+	(wire
+		(pts
+			(xy 368.3 40.64) (xy 392.43 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "662533df-c7f1-4104-9d94-be16dcc70ea6")
 	)
 	(wire
 		(pts
@@ -18558,16 +18548,6 @@
 	)
 	(wire
 		(pts
-			(xy 382.27 30.48) (xy 392.43 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f656dca1-6d0e-409b-9c76-8a0a3e80f265")
-	)
-	(wire
-		(pts
 			(xy 251.46 232.41) (xy 255.27 232.41)
 		)
 		(stroke
@@ -18666,16 +18646,6 @@
 		)
 		(uuid "10d867bb-68d4-47fd-a2b0-edf802e03fd6")
 	)
-	(label "V3V3_IO_SENSE"
-		(at 370.84 40.64 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "122ffc7d-a782-4a55-9e03-388b8bbf66cf")
-	)
 	(label "PIN_L"
 		(at 76.2 100.33 90)
 		(effects
@@ -18685,16 +18655,6 @@
 			(justify left bottom)
 		)
 		(uuid "1962eb80-bc5f-4294-9288-40d65d67f3b8")
-	)
-	(label "V3V3_IO_SENSE"
-		(at 344.17 29.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1f27378a-9ec5-48a2-9029-8486d7145565")
 	)
 	(label "VIO"
 		(at 177.8 69.85 0)
@@ -18725,16 +18685,6 @@
 			(justify left bottom)
 		)
 		(uuid "39d4a279-6850-4ea6-a228-25252ced95ed")
-	)
-	(label "EXT_IO"
-		(at 370.84 48.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "42719e7f-f4f3-4789-8b2e-557bd235cbbb")
 	)
 	(label "GND2_ISO"
 		(at 137.16 151.13 0)
@@ -18776,15 +18726,15 @@
 		)
 		(uuid "56287622-d699-4fe3-bf0c-8b2a26557689")
 	)
-	(label "V24_SENSE"
-		(at 370.84 33.02 0)
+	(label "3V3_IO_SENSE"
+		(at 368.3 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "585f9688-bdda-4d7e-8527-efdc9b526edf")
+		(uuid "63689604-edb0-4cc2-adcd-a6ed8096bf7a")
 	)
 	(label "PIN_PE"
 		(at 25.4 203.2 0)
@@ -18815,6 +18765,16 @@
 			(justify left bottom)
 		)
 		(uuid "86cb5838-db76-4b4d-a369-b50ca1ad3864")
+	)
+	(label "V24_SENSE"
+		(at 370.84 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8b64c5fc-6cf9-44c8-b619-db0c75ecfcca")
 	)
 	(label "aux_en"
 		(at 370.84 43.18 0)
@@ -18956,6 +18916,16 @@
 		)
 		(uuid "fd503a48-fa30-47be-a4fa-2738a2fde070")
 	)
+	(label "EXT_IO"
+		(at 373.38 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ffbd06bc-22c0-48c2-a861-70364d6e0ea1")
+	)
 	(global_label "UART_MCP2MCU_ISO"
 		(shape input)
 		(at 133.35 140.97 180)
@@ -19041,30 +19011,6 @@
 		(uuid "534efa6d-fad0-4a44-bf53-ada3ea9ce485")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 111.3753 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "ISO_EN"
-		(shape output)
-		(at 381 29.21 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "73b0816f-8cbc-4f52-8e37-df80d858b24b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 371.4229 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19193,6 +19139,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "ISO_EN"
+		(shape output)
+		(at 381 33.02 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ed01fba1-4b65-4773-a1df-0ef0105fd693")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 371.4229 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -25222,6 +25192,7 @@
 		)
 		(property "Value" "1x14"
 			(at 400.05 35.5601 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
