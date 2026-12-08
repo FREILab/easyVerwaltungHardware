@@ -302,14 +302,54 @@ Die vollständige Liste steht im Schaltplan und in
 - **Piezo PKLCS1212E40A1-R1 ist bei Digi-Key Last Time Buy** (Mouser 27.236
   Stück). Alternative mit aktivem Status wäre `CMT-1203-SMT-TR` von Same
   Sky — dafür ohne fertiges KiCad-Footprint und 3 dB leiser.
-- **I/O-Board 24V zeichnen:** zwei potentialfreie Kontakte für externes
-  Hauptschütz und Aux-Ausgang. Die Kontakte müssen den Einschaltstrom einer
-  Schützspule tragen — ein Signalrelais wie das G5V-1 reicht dafür nicht.
-  Der Haupt-Kontakt braucht dieselbe Verriegelung aus zwei Schaltern wie
-  K300, für Aux genügt ein Low-Side-Schalter. Beide Kontakte müssen
-  zusätzlich **12 V DC / 2 A** schalten können.
+- **I/O-Board 24V planen & zeichnen (`ECAD/IO_Board_24V/`):** Variante für
+  Maschinen mit externem Schütz — ohne 230-V-Lastpfad (`K300` T92, `F300`,
+  `J301`), ohne Strommessung/ISO-Insel (`U301`, `U303`, `R307`), ohne
+  3,3-V-LDO (`IC304`); 2 Lagen, **35 µm Kupfer**, gleicher Formfaktor
+  (`94 × 98,5 mm`) und gleicher FFC-Stecker `J302`. 230-V-Eingangsklemme
+  `J300` (WAGO `2604-1103`) + EMV-Filter + `U300` (`IRM-10-24`) + `U302`
+  (`R-78K5.0-2.0`) wie beim 230V-Board (`RV300` hinter `R303` + `F302`
+  platzieren); 8-mm-Barriere Primär↔SELV/FELD und 2-mm-Barriere SELV↔FELD;
+  FELD-Leiterbahnen 1,5–2,0 mm für 2 A Dauerstrom.
+  - **Drei kleine Relais** (≥ 1 A @ 24 V DC und ≥ 2 A @ 12 V DC, 24-V-Spule):
+    3 × **Omron `G5Q-1-DC24`** (SPDT, NO 5 A / NC 3 A @ 30 V DC, 400 mW,
+    Mouser `653-G5Q-1-DC24`, ~1,43 €/Stk.) — Gleichteile für alle drei Kanäle:
+    1. **Schütz (`K300`):** Schließer (`C / NO`), Treiber **redundant HS+LS**
+       (`J302.13` / GPIO 8 + `J302.4` / GPIO 5) wie auf dem 230V-Board.
+    2. **Notaus (`K301`):** Schließer (`C / NO`, fail-safe), Treiber
+       **redundant HS+LS** (`J302.9` / GPIO 17 + `J302.7` / GPIO 15; getrennt
+       durch unbeschaltetes `J302.8`, sicher gegen versehentliche 230V-FW).
+    3. **Aux (`K302`):** Wechsler (`C / NO / NC`), Treiber **Low-Side**
+       (`J302.5` / GPIO 6).
+    Alle Spulen mit Freilaufdiode `BAS16LT1G` und 47-kΩ-Gate-Pulldown.
+  - **Steuerklemme (`J301`):** 7-polige Hebelklemme **WAGO `2601-1107`**
+    (3,5 mm Raster, horizontal, ~26,5 mm breit, Mouser `1089-2601-1107` /
+    Digi-Key `2946-2601-1107-ND`, ~4,70 €):
+    `1: REL_C`, `2: REL_NO`, `3: ESTOP_C`, `4: ESTOP_NO`,
+    `5: AUX_C`, `6: AUX_NO`, `7: AUX_NC`.
+  - **Schutzbeschaltung Ausgänge:** je Kanal 1 × Polyfuse **Bourns `MF-R250`**
+    (30 V DC, 2,5 A hold / 5 A trip, alternativ `MF-R300` bei hoher
+    Gehäusetemperatur) in Reihe im `C`-Pfad (`Klemme_C` → PTC → `Relais_C`)
+    plus 4 × bidirektionale 600-W-TVS **`SMBJ33CA`** über den Kontakten
+    (`Relais_C ↔ NO` für Schütz, Notaus, Aux und `Relais_C ↔ NC` für Aux);
+    Restrisiko TVS-Kurzschluss in [FMEA.md](FMEA.md) aufnehmen.
+  - **Status-LEDs** (0603, High-Efficiency, 3–5 mA):
+    - Schütz: Bi-Color Rot/Grün **`LTST-C19HE1WT`** (schon in `MyCSLib`;
+      Grün = Schütz EIN an Spule, Rot = Schütz AUS / Standby).
+    - Notaus: Grün **Würth `150060GS75000`** (parallel zur Notaus-Spule).
+    - Aux: Blau **Würth `150060BS75000`** (parallel zur Aux-Spule).
+  - **Doku nachziehen:** [Anforderungen.md](Anforderungen.md),
+    [Layoutregeln.md](Layoutregeln.md), [FMEA.md](FMEA.md) und
+    [Pinbelegung_ESP32.md](Pinbelegung_ESP32.md) auf die 24V-Variante
+    angleichen; neue Bauteile in `MyCSLib` anlegen.
+- **Board-ID über Single-Wire-EEPROM auf allen I/O-Boards (`EXT_IO` / `J302.10`):**
+  **Microchip `AT21CS01-STUM10-T`** (SOT-23-3, parasitär versorgt, CRC,
+  Mouser `556-AT21CS01STUM10T` / Digi-Key `AT21CS01-STUM10-TCT-ND`, ~0,23 €)
+  an `EXT_IO` (GPIO 18) auf **beiden** I/O-Boards (230V: 4,7 kΩ Pull-up an
+  `+3V3`; 24V: Teiler 4,7 kΩ / 6,8 kΩ an `+5V_IO` → 3,0 V). Ermöglicht
+  einzelfehlersichere Erkennung beliebiger I/O-Board-Varianten (Kabelbruch /
+  CRC-Fehler sperrt alle Ausgänge); Erstbeschreibung einmalig beim Inbetriebnahme-Test
+  über USB-C.
 - **PDF-Erstellung beschleunigen:** Tool bzw. Setup für Schaltplan-, Layout-
   und Doku-PDFs und den Bau der Review-Pakete; das Erzeugen dauert bisher
   jedes Mal lange.
-- **`aux_en` und `EXT_IO`** auf dem I/O-Board beschalten (E-Stop- bzw.
-  Extension-Header); sie enden derzeit an J302.
