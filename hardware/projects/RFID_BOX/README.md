@@ -293,6 +293,12 @@ Die vollständige Liste steht im Schaltplan und in
 
 ### Offen aus der Bauteilplanung
 
+- **LDO `AP2114H-3.3TRG1` ist fast ausverkauft** (IC102 auf dem RFID-Board,
+  IC304 auf dem I/O-Board): Mouser 11 Stück, Digi-Key 0 (Stand
+  2026-12-08 19:06). Zehn Geräte brauchen 20 Stück. Vor der Bestellung
+  einen pinkompatiblen Ersatz im SOT-223 suchen, der bei beiden
+  Distributoren lagernd ist, oder sofort kaufen. Als IC läuft das nicht über
+  `alternates.json`, sondern braucht ein eigenes Symbol in `0_IC`.
 - **Piezo PKLCS1212E40A1-R1 ist bei Digi-Key Last Time Buy** (Mouser 27.236
   Stück). Alternative mit aktivem Status wäre `CMT-1203-SMT-TR` von Same
   Sky — dafür ohne fertiges KiCad-Footprint und 3 dB leiser.
