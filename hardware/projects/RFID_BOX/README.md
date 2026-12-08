@@ -136,14 +136,16 @@ und teilt sich dort in zwei Pfade:
   die 5-V-Schiene zum RFID-Board; **die 3,3 V erzeugt jede Platine selbst** —
   IC304 auf dem I/O-Board für die Eingangsseite des Isolators, IC102 auf dem
   MCU-Board für ESP32, NFC-Frontend und Display. Der DC-DC im Isolator zieht
-  seinen Strom damit lokal und nicht über 30 cm Kabel. Die 24-V-Schiene
+  seinen Strom damit lokal und nicht über das Verbindungskabel. Die 24-V-Schiene
   versorgt die Relaisspule und geht zusätzlich über J302 Pin 2 (J102 Pin 13)
   für beleuchtete Taster zum RFID-Board; zur Überwachung geht außerdem ein
   Teilersignal (V24_SENSE) hinüber. LED-Leiste und Buzzer laufen direkt auf 5 V.
 - **USB-C:** Das RFID-Board lässt sich auch allein über USB versorgen. VBUS
-  (D401) und die 5 V vom Kabel (D100) laufen über je eine Schottky-Diode SS14
-  auf +5V; keine Quelle speist in die andere zurück. Die Schiene liegt damit
-  rund 0,4 V unter 5 V — für den 74AHCT125 (min. 4,5 V) knapp ausreichend.
+  (D401) und die 5 V vom Kabel (D100) laufen über je eine Schottky-Diode
+  STPS1L30A (Vf max. 0,395 V bei 1 A) auf +5V; keine Quelle speist in die andere
+  zurück. Die Schiene liegt damit rund 0,3–0,4 V unter der Quelle. U302 hat
+  ±3 % Toleranz: im ungünstigsten Fall sind es ≈ 4,46 V und damit knapp unter
+  dem Minimum des 74AHCT125 (4,5 V), typisch liegt sie darüber.
 
 Die **Lastmessung** liegt auf Netzpotential. Versorgung und UART laufen über
 den Digitalisolator U301 (ISOW7721) mit integriertem DC-DC-Wandler, gespeist
@@ -281,40 +283,19 @@ Die vollständige Liste steht im Schaltplan und in
   [Review_IO_Board.md](Review_IO_Board.md) umgesetzt, Exporte erzeugt und
   Rückmeldung in [Review_Marc_Ihle.xlsx](Review/Review_Marc_Ihle.xlsx)
   eingetragen — bereit zur Delta-Review.
-- **NFC-Antenne 50 × 50 mm (Layout-Update offen):** Neuer Footprint
-  `aa_antennas:NFC_Loop_50x50_4T` (4 Wdg., `R=5 mm`, `START=right-bottom`,
-  `L ≈ 1,46 µH`, verifiziert gegen NXP `AN11246` → passend zum bestehenden
-  Matching) sowie optionale DNP-Trimm-Pads `C219`/`C220` im Schaltplan
-  [NFC.kicad_sch](ECAD/RFID_Board/NFC.kicad_sch) eingepflegt — noch per
-  *PCB aus Schaltplan aktualisieren* ins Layout übernehmen.
-- **Review RFID-Board (Marc Ihle) abarbeiten:** 15 offene Punkte dokumentiert
-  in [Review_RFID_Board.md](Review_RFID_Board.md) (noch nichts umgesetzt) —
-  insbesondere Wichtigkeit 4: `SPI-MOSI`/`SCK` aus dem Spulenbereich über die
-  `GND`-Plane ziehen (#10), sowie Wichtigkeit 3: Stroko zwischen `D400` und
-  ESP `IC100A` (#3) und TVS-Diode an `VBUS`/`D401` (#4).
-- **Zweiten Taster neben dem Stopp-Taster vorsehen:** zweiten Taster am
-  Gehäuse neben dem Stopp-Taster einplanen und auf dem RFID-Board mit
-  Anschluss (z. B. J101 erweitern oder separater Header), Beschaltung analog
-  `STOP` (Pull-up, Serienwiderstand, Entprell-Kondensator) und freiem
-  ESP32-GPIO (z. B. GPIO 15) anbinden. Für ggf. beleuchtete 24-V-Taster liegt
-  `+24V` bereits an `J102` Pin 13 (`J302` Pin 2) an.
-- **Verbindungskabel (FFC, J102 ↔ J302) — PFLICHTPUNKT RFID-Board-BOM:**
-  Dummy-Bauteil für das Kabel GCT `10-14-x-xxxx-C-4-08-4-T` auf dem
-  **RFID-Board** in die BOM aufnehmen (nicht vergessen!); Länge in Fusion
-  bestimmen. Kontaktseite voraussichtlich Typ A (beide Enden gleiche Seite):
-  J302 ist um 180° gedreht, damit das Kabel ohne Verdrehung Pin n auf Pin
-  15−n legt und die Padreihen beider Stecker auf derselben Seite liegen.
-  Gegen die Amphenol-Zeichnung prüfen. Pads 15/16 (Lötlaschen) des SFW14S
-  haben keinen Pin im Symbol.
+- **Review RFID-Board (Marc Ihle):** Stand in
+  [Review_RFID_Board.md](Review_RFID_Board.md) nachgezogen (2026-12-08) —
+  RFID-04, -07, -10, -12, -13, -14 umgesetzt; offen bzw. nicht umgesetzt
+  sind RFID-01 (Buzzer an zwei GPIOs), RFID-03 (keine Stroko) und RFID-08;
+  RFID-02, -09 und -11 teilweise bzw. durch Umbauten überholt.
+- **Review vor Bestellung:** Befunde in
+  [Review_2026-12-08.md](Review_2026-12-08.md).
 
 ### Offen aus der Bauteilplanung
 
 - **Piezo PKLCS1212E40A1-R1 ist bei Digi-Key Last Time Buy** (Mouser 27.236
   Stück). Alternative mit aktivem Status wäre `CMT-1203-SMT-TR` von Same
   Sky — dafür ohne fertiges KiCad-Footprint und 3 dB leiser.
-- **Quarz Y200:** das Symbol hat zwei Pins, das Footprint vier Pads. Die
-  beiden Gehäusepads bleiben ohne Netz. Sollen sie auf GND, muss der Master
-  von `Device:Crystal_GND24` kommen.
 - **I/O-Board 24V zeichnen:** zwei potentialfreie Kontakte für externes
   Hauptschütz und Aux-Ausgang. Die Kontakte müssen den Einschaltstrom einer
   Schützspule tragen — ein Signalrelais wie das G5V-1 reicht dafür nicht.
@@ -326,9 +307,3 @@ Die vollständige Liste steht im Schaltplan und in
   jedes Mal lange.
 - **`aux_en` und `EXT_IO`** auf dem I/O-Board beschalten (E-Stop- bzw.
   Extension-Header); sie enden derzeit an J302.
-- **Stopp-Taster auswählen** (Panel-Mount im Gehäuse, angeschlossen an J101).
-- **`antenna/README.md` nachziehen:** dort stehen C₀ mit 50 V und
-  R<sub>S</sub> mit 2,4 Ω im 0603, bestückt sind 100 V und 2,49 Ω im 1206.
-- **Anforderung A1 nachziehen:** aus dem LED-Ring mit zwölf LEDs ist eine
-  Leiste über dem Display mit **sieben** LEDs geworden, dazu kommt die
-  Statusliste.

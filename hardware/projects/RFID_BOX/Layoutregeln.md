@@ -77,13 +77,13 @@ Lagen: **L1** Signal + Bauteile · **L2** GND durchgehend · **L3** Flächen
 
 | Klasse | Netze | Breite | Vias |
 |---|---|---:|---|
-| 5 V | `+5V` (LED-Streifen, Buzzer; ≤ 1 A über SS14) | 0,5 mm | **2 × ⌀0,3 mm** |
+| 5 V | `+5V` (LED-Streifen, Buzzer; ≤ 1 A über STPS1L30A) | 0,5 mm | **2 × ⌀0,3 mm** |
 | 3,3 V | `+3V3` (~285 mA Mittel, ~630 mA Spitze) | 0,5 mm | **2 × ⌀0,3 mm** |
 | Antennentreiber | TX1/TX2 → Matching → Antenne | ≥ 0,8 mm, symmetrisch | **keine** |
 | Antennenschleife | — | 1,0 mm, 0,5 mm Abstand | **keine** |
 | LED-Daten | Single-Wire nach 74AHCT125, 5 V | 0,2 mm | **1 × ⌀0,3 mm** |
 | Signale | SPI, I2C, UART, GPIO, IRQ/RST | 0,2 mm | **1 × ⌀0,3 mm** |
-| USB D+/D− | Service-Buchse J400 | 0,2 mm, 0,2 mm Abstand, 90 Ω diff | **keine** im Paar |
+| USB D+/D− | Service-Buchse J400 | 0,2 mm, 0,2 mm Abstand, 90 Ω diff | möglichst keine, paarweise |
 | GND | `GND` | Lage L2, **unter der Antenne ausgespart** | Stitching ⌀0,3 mm, ≤ 5 mm am Modulrand |
 
 - Strom auf L2/L3 nur als Fläche, nie als Bahn.
@@ -98,8 +98,11 @@ Lagen: **L1** Signal + Bauteile · **L2** GND durchgehend · **L3** Flächen
   3,3-V-Fläche. Ohne sie schaltet der Regler bei Lastspitzen ab.
 - USB Full Speed, **90 Ω differenziell** auf L1 gegen L2: 0,2 mm Breite,
   0,2 mm Abstand (gerechnet ca. 87 Ω, mit Lötstopplack ca. 84 Ω; Toleranz
-  USB FS ±15 %). Symmetrisch, < 50 mm, durchgehend über L2, keine Stubs.
-  Vor dem Routen im JLC-Impedanzrechner bestätigen.
+  USB FS ±15 %). Symmetrisch, paarweise parallel, durchgehend über L2.
+  **Länge < 150 mm:** das ESP32-S3 kann nur Full Speed (12 Mbit/s, Flanken
+  ≥ 4 ns), damit ist die Leitung bis etwa 150 mm elektrisch kurz. Vias und
+  kurze Stichleitungen stören dabei nicht. Die oft zitierten 50 mm gelten für
+  High Speed (480 Mbit/s). Vor dem Routen im JLC-Impedanzrechner bestätigen.
 - TX-Pfad ohne Impedanzkontrolle — bei 13,56 MHz elektrisch kurz, die
   Anpassung macht das Matching.
 

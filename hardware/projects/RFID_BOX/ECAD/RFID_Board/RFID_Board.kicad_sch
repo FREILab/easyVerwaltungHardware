@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Schematic RFID Board")
-		(date "2026-12-06")
+		(date "2026-12-08")
 		(rev "V1.0")
 		(company "FREILab Freiburg e.V.")
 		(comment 1 "Marius Tetard")
@@ -2018,7 +2018,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "0_Diode:D_SS14"
+		(symbol "0_Diode_Schottky:D_STPS1L30A"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2041,7 +2041,7 @@
 					)
 				)
 			)
-			(property "Value" "SS14"
+			(property "Value" "STPS1L30A"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2062,7 +2062,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/ss19-d.pdf"
+			(property "Datasheet" "https://www.st.com/content/ccc/resource/technical/document/datasheet/d4/83/f4/ff/dc/cc/48/7f/CD00001323.pdf/files/CD00001323.pdf/jcr:content/translations/en.CD00001323.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2073,7 +2073,7 @@
 					)
 				)
 			)
-			(property "Description" "DIODE SCHOTTKY 40V 1A DO214AC"
+			(property "Description" "DIODE SCHOTTKY 30V 1A DO214AC"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2084,7 +2084,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "onsemi"
+			(property "Manufacturer" "STMicroelectronics"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2095,7 +2095,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part Number" "SS14"
+			(property "Manufacturer Part Number" "STPS1L30A"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2117,7 +2117,7 @@
 					)
 				)
 			)
-			(property "Distributor 1 Order Number" "512-SS14"
+			(property "Distributor 1 Order Number" "511-STPS1L30A"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2139,7 +2139,7 @@
 					)
 				)
 			)
-			(property "Distributor 2 Order Number" "SS14CT-ND"
+			(property "Distributor 2 Order Number" "497-6577-1-ND"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2150,29 +2150,7 @@
 					)
 				)
 			)
-			(property "Sim.Device" "D"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=K 2=A"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Vf" "500mV@1A"
+			(property "Vf" "395mV@1A"
 				(at 0 2.54 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2194,7 +2172,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "diode"
+			(property "ki_keywords" "diode Schottky"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2205,10 +2183,10 @@
 					)
 				)
 			)
-			(symbol "D_SS14_0_1"
+			(symbol "D_STPS1L30A_0_1"
 				(polyline
 					(pts
-						(xy -1.27 1.27) (xy -1.27 -1.27)
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
 					)
 					(stroke
 						(width 0.254)
@@ -2243,7 +2221,7 @@
 					)
 				)
 			)
-			(symbol "D_SS14_1_1"
+			(symbol "D_STPS1L30A_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
@@ -5682,12 +5660,6 @@
 		(uuid "3dad5af5-cec4-4762-a296-27992242b05f")
 	)
 	(junction
-		(at 151.13 44.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "48dcaf72-0e4c-4530-98b8-3b6aa17c67b5")
-	)
-	(junction
 		(at 179.07 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5710,6 +5682,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "85a2e221-5988-4381-ab6b-2b9c029092ce")
+	)
+	(junction
+		(at 129.54 27.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a36972e3-3b90-4642-b809-36a1fe31936a")
 	)
 	(junction
 		(at 57.15 40.64)
@@ -5746,6 +5724,10 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ebfd97de-b311-4907-b363-165d45c18d0e")
+	)
+	(no_connect
+		(at 41.91 139.7)
+		(uuid "4843a981-1716-4657-90b8-0c81e8af9c2e")
 	)
 	(no_connect
 		(at 218.44 154.94)
@@ -6055,6 +6037,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 69.85) (xy 181.61 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2df2f473-6631-4fd0-bada-351d4c8dfa1c")
+	)
+	(wire
+		(pts
 			(xy 106.68 114.3) (xy 85.09 114.3)
 		)
 		(stroke
@@ -6185,6 +6177,16 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 13.97) (xy 129.54 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "472cf675-38d0-410b-9fff-66cb545465ac")
+	)
+	(wire
+		(pts
 			(xy 50.8 63.5) (xy 50.8 67.31)
 		)
 		(stroke
@@ -6212,6 +6214,16 @@
 			(type default)
 		)
 		(uuid "4cc4a01c-ad8d-4d1d-84e8-075d0490b5e2")
+	)
+	(wire
+		(pts
+			(xy 133.35 13.97) (xy 129.54 13.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cf8065c-ee71-40b9-b2ef-10b0bc11ecb7")
 	)
 	(wire
 		(pts
@@ -6395,6 +6407,16 @@
 	)
 	(wire
 		(pts
+			(xy 135.89 27.94) (xy 129.54 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6cb6590c-2f15-4809-8f89-d68f5a4f6864")
+	)
+	(wire
+		(pts
 			(xy 119.38 35.56) (xy 119.38 52.07)
 		)
 		(stroke
@@ -6402,16 +6424,6 @@
 			(type default)
 		)
 		(uuid "6d13880d-7de2-4739-b40e-371b6fcf869b")
-	)
-	(wire
-		(pts
-			(xy 151.13 76.2) (xy 151.13 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6fbc3f3c-4b48-45b3-8c49-431ebfbc7b74")
 	)
 	(wire
 		(pts
@@ -6485,7 +6497,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 86.36) (xy 151.13 83.82)
+			(xy 133.35 22.86) (xy 133.35 21.59)
 		)
 		(stroke
 			(width 0)
@@ -6735,7 +6747,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 27.94) (xy 97.79 27.94)
+			(xy 151.13 27.94) (xy 143.51 27.94)
 		)
 		(stroke
 			(width 0)
@@ -6862,6 +6874,16 @@
 			(type default)
 		)
 		(uuid "b74fcb5a-6435-4b6f-8e40-415026a26515")
+	)
+	(wire
+		(pts
+			(xy 129.54 27.94) (xy 97.79 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b99ac2ad-083e-436d-bbf6-7fc5391ea0d6")
 	)
 	(wire
 		(pts
@@ -7085,7 +7107,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 69.85) (xy 181.61 69.85)
+			(xy 130.81 69.85) (xy 139.7 69.85)
 		)
 		(stroke
 			(width 0)
@@ -7643,7 +7665,7 @@
 		)
 		(uuid "9400ab55-0186-41c4-b478-c56c6bd212db")
 	)
-	(label "relay_en_HS"
+	(label "relay_en_HS_F"
 		(at 102.87 48.26 0)
 		(effects
 			(font
@@ -7793,7 +7815,7 @@
 		)
 		(uuid "fb75b29a-4ea2-4686-9fb1-640a55d1773a")
 	)
-	(label "V24_SENSE"
+	(label "V24_SENSE_F"
 		(at 102.87 27.94 0)
 		(effects
 			(font
@@ -7909,7 +7931,7 @@
 		)
 	)
 	(symbol
-		(lib_id "0_Diode:D_SS14")
+		(lib_id "0_Diode_Schottky:D_STPS1L30A")
 		(at 157.48 29.21 270)
 		(unit 1)
 		(body_style 1)
@@ -7930,7 +7952,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SS14"
+		(property "Value" "STPS1L30A"
 			(at 160.274 29.464 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7951,7 +7973,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/ss19-d.pdf"
+		(property "Datasheet" "https://www.st.com/content/ccc/resource/technical/document/datasheet/d4/83/f4/ff/dc/cc/48/7f/CD00001323.pdf/files/CD00001323.pdf/jcr:content/translations/en.CD00001323.pdf"
 			(at 157.48 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -7962,7 +7984,7 @@
 				)
 			)
 		)
-		(property "Description" "DIODE SCHOTTKY 40V 1A DO214AC"
+		(property "Description" "DIODE SCHOTTKY 30V 1A DO214AC"
 			(at 157.48 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -7973,7 +7995,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" "STMicroelectronics"
 			(at 157.48 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -7984,7 +8006,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "SS14"
+		(property "Manufacturer Part Number" "STPS1L30A"
 			(at 157.48 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -8006,7 +8028,7 @@
 				)
 			)
 		)
-		(property "Distributor 1 Order Number" "512-SS14"
+		(property "Distributor 1 Order Number" "511-STPS1L30A"
 			(at 157.48 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -8028,7 +8050,7 @@
 				)
 			)
 		)
-		(property "Distributor 2 Order Number" "SS14CT-ND"
+		(property "Distributor 2 Order Number" "497-6577-1-ND"
 			(at 157.48 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -8039,29 +8061,7 @@
 				)
 			)
 		)
-		(property "Sim.Device" "D"
-			(at 157.48 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 157.48 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Vf" "500mV@1A"
+		(property "Vf" "395mV@1A"
 			(at 160.02 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -9565,6 +9565,184 @@
 		)
 	)
 	(symbol
+		(lib_id "0_Resistor_1%:R_10k_0603")
+		(at 139.7 27.94 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3bb789ae-58e2-429e-bad6-4e646b27aa65")
+		(property "Reference" "R101"
+			(at 142.24 25.4 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 144.272 26.67 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "aa_Passives:R_0603_1608Metric"
+			(at 139.7 26.162 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 139.7 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 10K OHM 1% 1/10W 0603"
+			(at 139.7 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay Dale"
+			(at 139.7 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CRCW060310K0FKEAC"
+			(at 139.7 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 1" "Mouser"
+			(at 139.7 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 1 Order Number" "71-CRCW060310K0FKEAC"
+			(at 139.7 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 2" "Digi-Key"
+			(at 139.7 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 2 Order Number" "541-5136-1-ND"
+			(at 139.7 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FootprintSymbol" "0603"
+			(at 139.7 27.94 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "100mW"
+			(at 139.7 30.226 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 139.7 22.86 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f725d3f3-5637-4fa3-959d-29373c73e583")
+		)
+		(pin "1"
+			(uuid "4dffffa9-3845-4d3b-9253-61d1f030912b")
+		)
+		(instances
+			(project "RFID_Board"
+				(path "/d506034a-00c4-4f3e-a3e1-9eb1bcd387d5"
+					(reference "R101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "0_Connector:W_Cable_FFC_14P_76mm")
 		(at 181.61 21.59 0)
 		(unit 1)
@@ -9884,8 +10062,8 @@
 		)
 	)
 	(symbol
-		(lib_id "0_Capacitor_X7R:C_100nF_0603_100V")
-		(at 151.13 80.01 0)
+		(lib_id "0_Resistor_1%:R_1k_0603")
+		(at 143.51 69.85 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9893,31 +10071,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "528a694b-5105-453e-92a9-86f465870fc5")
-		(property "Reference" "C107"
-			(at 156.21 78.7399 0)
+		(uuid "4fe0f8ed-97a3-4745-a6f2-5a414c21a1fd")
+		(property "Reference" "R103"
+			(at 143.51 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "100nF"
-			(at 156.21 81.2799 0)
+		(property "Value" "1k"
+			(at 143.764 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "aa_Passives:C_0603_1608Metric"
-			(at 152.0952 83.82 0)
+		(property "Footprint" "aa_Passives:R_0603_1608Metric"
+			(at 143.51 71.628 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9927,8 +10103,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
-			(at 151.13 80.01 0)
+		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 143.51 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9938,8 +10114,8 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 0.1UF 100V X7R 0603"
-			(at 151.13 80.01 0)
+		(property "Description" "RES 1K OHM 1% 1/10W 0603"
+			(at 143.51 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9949,8 +10125,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Würth Elektronik"
-			(at 151.13 80.01 0)
+		(property "Manufacturer" "Vishay Dale"
+			(at 143.51 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9960,8 +10136,8 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "885012206120"
-			(at 151.13 80.01 0)
+		(property "Manufacturer Part Number" "CRCW06031K00FKEAC"
+			(at 143.51 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9972,7 +10148,7 @@
 			)
 		)
 		(property "Distributor 1" "Mouser"
-			(at 151.13 80.01 0)
+			(at 143.51 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9982,8 +10158,8 @@
 				)
 			)
 		)
-		(property "Distributor 1 Order Number" "710-885012206120"
-			(at 151.13 80.01 0)
+		(property "Distributor 1 Order Number" "71-CRCW06031K00FKEAC"
+			(at 143.51 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9994,7 +10170,7 @@
 			)
 		)
 		(property "Distributor 2" "Digi-Key"
-			(at 151.13 80.01 0)
+			(at 143.51 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10004,8 +10180,8 @@
 				)
 			)
 		)
-		(property "Distributor 2 Order Number" "732-885012206120CT-ND"
-			(at 151.13 80.01 0)
+		(property "Distributor 2 Order Number" "541-3949-1-ND"
+			(at 143.51 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10016,7 +10192,186 @@
 			)
 		)
 		(property "FootprintSymbol" "0603"
-			(at 152.4 76.454 90)
+			(at 143.51 69.85 90)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "100mW"
+			(at 143.51 67.564 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 143.51 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fd7f23eb-8f85-4a23-926b-6a42aaf6438f")
+		)
+		(pin "1"
+			(uuid "00a03bf8-6580-4448-89eb-21b99c576867")
+		)
+		(instances
+			(project "RFID_Board"
+				(path "/d506034a-00c4-4f3e-a3e1-9eb1bcd387d5"
+					(reference "R103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "0_Capacitor_X7R:C_100nF_0603_100V")
+		(at 133.35 17.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "528a694b-5105-453e-92a9-86f465870fc5")
+		(property "Reference" "C107"
+			(at 138.43 16.5099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 138.43 19.0499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "aa_Passives:C_0603_1608Metric"
+			(at 134.3152 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(at 133.35 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 0.1UF 100V X7R 0603"
+			(at 133.35 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Würth Elektronik"
+			(at 133.35 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "885012206120"
+			(at 133.35 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 1" "Mouser"
+			(at 133.35 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 1 Order Number" "710-885012206120"
+			(at 133.35 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 2" "Digi-Key"
+			(at 133.35 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 2 Order Number" "732-885012206120CT-ND"
+			(at 133.35 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FootprintSymbol" "0603"
+			(at 134.62 14.224 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -10026,7 +10381,7 @@
 			)
 		)
 		(property "Dielectric" "X7R"
-			(at 152.4 83.058 90)
+			(at 134.62 20.828 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -10036,7 +10391,7 @@
 			)
 		)
 		(property "Voltage Rating" "100V"
-			(at 149.86 81.28 90)
+			(at 132.08 19.05 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -15005,7 +15360,7 @@
 	)
 	(symbol
 		(lib_id "0_Power:GND")
-		(at 151.13 86.36 0)
+		(at 133.35 22.86 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15016,7 +15371,7 @@
 		(fields_autoplaced yes)
 		(uuid "c2a213fc-3778-4129-9dac-64ff4fa90655")
 		(property "Reference" "#PWR0118"
-			(at 151.13 92.71 0)
+			(at 133.35 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15027,7 +15382,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 151.13 90.17 0)
+			(at 133.35 26.67 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -15037,7 +15392,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 151.13 86.36 0)
+			(at 133.35 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -15048,7 +15403,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 86.36 0)
+			(at 133.35 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -15059,7 +15414,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 151.13 86.36 0)
+			(at 133.35 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -15070,7 +15425,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 151.13 86.36 0)
+			(at 133.35 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -15081,7 +15436,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 151.13 86.36 0)
+			(at 133.35 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -15092,7 +15447,7 @@
 			)
 		)
 		(property "Distributor 1" "Mouser"
-			(at 151.13 86.36 0)
+			(at 133.35 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -15103,7 +15458,7 @@
 			)
 		)
 		(property "Distributor 1 Order Number" ""
-			(at 151.13 86.36 0)
+			(at 133.35 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -15114,7 +15469,7 @@
 			)
 		)
 		(property "Distributor 2" "Digi-Key"
-			(at 151.13 86.36 0)
+			(at 133.35 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -15125,7 +15480,7 @@
 			)
 		)
 		(property "Distributor 2 Order Number" ""
-			(at 151.13 86.36 0)
+			(at 133.35 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)

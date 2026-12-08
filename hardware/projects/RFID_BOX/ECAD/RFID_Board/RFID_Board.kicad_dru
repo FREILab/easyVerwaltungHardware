@@ -1,11 +1,13 @@
 (version 1)
 
-# J400 (GCT USB4105-GF-A): Land-Pattern des Herstellers, NPTH 0,175 mm von den Pads
+# J400 (GCT USB4120-03-C, vertikal): Land-Pattern des Herstellers, NPTH dicht an den Pads.
+# Stand 2026-12-08 ohne Treffer, bleibt als Absicherung für das Hersteller-Pattern
 (rule "J400 NPTH"
 	(condition "A.memberOfFootprint('J400') && B.memberOfFootprint('J400')")
 	(constraint hole_clearance (min 0.15mm)))
 
-# J400 sitzt an der Platinenkante, die Schirmlaschen reichen bis an die Kante
+# KiCad wertet die NPTH-Löcher von J400 als Platinenkante: GND-Bahnen auf B.Cu und die
+# Flächen auf In1/In2 liegen 0,25-0,48 mm davon (ohne diese Regel 6 DRC-Fehler)
 (rule "J400 Kante"
 	(condition "A.memberOfFootprint('J400') || B.memberOfFootprint('J400')")
 	(constraint edge_clearance (min 0mm)))

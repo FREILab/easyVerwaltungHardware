@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Schematic RFID Board - NFC")
-		(date "2026-12-06")
+		(date "2026-12-08")
 		(rev "V1.0")
 		(company "FREILab Freiburg e.V.")
 		(comment 1 "Marius Tetard")
@@ -146,7 +146,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "antenna"
+			(property "ki_keywords" "antenna nfc 13.56MHz"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -9116,7 +9116,6 @@
 		)
 	)
 	(symbol
-		(lib_name "IC_CLRC66303HNY_1")
 		(lib_id "0_IC:IC_CLRC66303HNY")
 		(at 71.12 129.54 0)
 		(unit 2)
@@ -9361,6 +9360,7 @@
 		)
 	)
 	(symbol
+		(lib_name "IC_CLRC66303HNY_1")
 		(lib_id "0_IC:IC_CLRC66303HNY")
 		(at 71.12 45.72 0)
 		(unit 1)

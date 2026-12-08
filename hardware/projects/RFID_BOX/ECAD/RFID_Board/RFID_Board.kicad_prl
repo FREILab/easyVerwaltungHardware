@@ -1,7 +1,7 @@
 {
   "board": {
     "active_layer": 2,
-    "active_layer_preset": "",
+    "active_layer_preset": "Routing Bot",
     "auto_track_width": true,
     "hidden_netclasses": [],
     "hidden_nets": [],
@@ -43,7 +43,6 @@
       "drawing_sheet",
       "bitmaps",
       "pads",
-      "zones",
       "drc_warnings",
       "drc_exclusions",
       "conflict_shadows",
