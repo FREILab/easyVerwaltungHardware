@@ -2261,7 +2261,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "0_IC:IC_AP2114H-3.3TRG1"
+		(symbol "0_IC:IC_TLV1117LV33DCYR"
 			(pin_names
 				(offset 1.016)
 			)
@@ -2281,7 +2281,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "AP2114H-3.3TRG1"
+			(property "Value" "TLV1117LV33DCYR"
 				(at -10.16 -7.62 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2304,7 +2304,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.ti.com/lit/gpn/tlv1117lv"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2315,7 +2315,7 @@
 					)
 				)
 			)
-			(property "Description" "IC REG LINEAR 3.3V 1A SOT-223-3"
+			(property "Description" "IC REG LINEAR 3.3V 1A SOT-223-4"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2327,7 +2327,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Manufacturer" "Diodes Incorporated"
+			(property "Manufacturer" "Texas Instruments"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2338,7 +2338,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part Number" "AP2114H-3.3TRG1"
+			(property "Manufacturer Part Number" "TLV1117LV33DCYR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2360,7 +2360,7 @@
 					)
 				)
 			)
-			(property "Distributor 1 Order Number" "621-AP2114H-3.3TRG1"
+			(property "Distributor 1 Order Number" "595-TLV1117LV33DCYR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2382,7 +2382,7 @@
 					)
 				)
 			)
-			(property "Distributor 2 Order Number" "AP2114H-3.3TRG1DICT-ND"
+			(property "Distributor 2 Order Number" "296-28778-1-ND"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2393,7 +2393,7 @@
 					)
 				)
 			)
-			(symbol "IC_AP2114H-3.3TRG1_0_0"
+			(symbol "IC_TLV1117LV33DCYR_0_0"
 				(rectangle
 					(start -10.16 -5.08)
 					(end 10.16 5.08)
@@ -2406,7 +2406,7 @@
 					)
 				)
 			)
-			(symbol "IC_AP2114H-3.3TRG1_1_0"
+			(symbol "IC_TLV1117LV33DCYR_1_0"
 				(pin power_in line
 					(at 15.24 -2.54 180)
 					(length 5.08)
@@ -9235,7 +9235,7 @@
 		)
 	)
 	(symbol
-		(lib_id "0_IC:IC_AP2114H-3.3TRG1")
+		(lib_id "0_IC:IC_TLV1117LV33DCYR")
 		(at 196.85 96.52 0)
 		(unit 1)
 		(body_style 1)
@@ -9256,7 +9256,7 @@
 				)
 			)
 		)
-		(property "Value" "AP2114H-3.3TRG1"
+		(property "Value" "TLV1117LV33DCYR"
 			(at 186.69 104.14 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -9279,7 +9279,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/gpn/tlv1117lv"
 			(at 196.85 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9290,7 +9290,7 @@
 				)
 			)
 		)
-		(property "Description" "IC REG LINEAR 3.3V 1A SOT-223-3"
+		(property "Description" "IC REG LINEAR 3.3V 1A SOT-223-4"
 			(at 196.85 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9302,7 +9302,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "Texas Instruments"
 			(at 196.85 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9313,7 +9313,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "AP2114H-3.3TRG1"
+		(property "Manufacturer Part Number" "TLV1117LV33DCYR"
 			(at 196.85 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9335,7 +9335,7 @@
 				)
 			)
 		)
-		(property "Distributor 1 Order Number" "621-AP2114H-3.3TRG1"
+		(property "Distributor 1 Order Number" "595-TLV1117LV33DCYR"
 			(at 196.85 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9357,7 +9357,7 @@
 				)
 			)
 		)
-		(property "Distributor 2 Order Number" "AP2114H-3.3TRG1DICT-ND"
+		(property "Distributor 2 Order Number" "296-28778-1-ND"
 			(at 196.85 96.52 0)
 			(hide yes)
 			(show_name no)

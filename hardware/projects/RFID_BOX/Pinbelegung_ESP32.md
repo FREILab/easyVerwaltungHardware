@@ -1,6 +1,6 @@
 # Pinbelegung ESP32-S3 (IC100)
 
-Stand 2026-12-06, abgeglichen mit `ECAD/RFID_Board/*.kicad_sch` und J302 des I/O-Boards.
+Stand 2026-12-12, abgeglichen mit `ECAD/RFID_Board/*.kicad_sch` und J302 des I/O-Boards 230V.
 
 ## Belegung
 
@@ -14,12 +14,12 @@ R = rechts (27–41), Antenne oben. Stand: ✓ = verdrahtet.
 | 3 | L | — | EN | in | Reset, R100 10 kΩ / C101 1 µF, SW100 | ✓ |
 | 4 | L | 4 | V24_SENSE | analog | J102.12, ADC1_CH3, C107 100 nF | ✓ |
 | 5 | L | 5 | relay_en_LS | out | J102.11, K300 Low-Side (Q301) | ✓ |
-| 6 | L | 6 | aux_en | out | J102.10, auf dem I/O-Board unbeschaltet | ✓ |
+| 6 | L | 6 | aux_en | out | J102.10, 230V: unbeschaltet, 24V: Aux-Relais | ✓ |
 | 7 | L | 7 | 3V3_IO_SENSE | analog | J102.9, ADC1_CH6, C105 100 nF | ✓ |
-| 8 | L | 15 | UART_MCP2MCU | in | J102.8, UART1 RX ← U301 | ✓ |
+| 8 | L | 15 | UART_MCP2MCU / estop_en_LS | in / out | J102.8, 230V: UART1 RX ← U301, 24V: Notaus-Relais Low-Side | ✓ |
 | 9 | L | 16 | UART_MCU2MCP | out | J102.7, UART1 TX → U301 | ✓ |
-| 10 | L | 17 | ISO_EN | out | J102.6, Versorgung Messinsel | ✓ |
-| 11 | L | 18 | EXT_IO | i/o | J102.5, Reserve Extension Board; HIGH-Glitch beim Einschalten | ✓ |
+| 10 | L | 17 | ISO_EN / estop_en_HS | out | J102.6, 230V: Versorgung Messinsel, 24V: Notaus-Relais High-Side | ✓ |
+| 11 | L | 18 | BOARD_ID | i/o | J102.5, AT21CS01 auf dem I/O-Board; HIGH-Glitch beim Einschalten | ✓ |
 | 12 | L | 8 | relay_en_HS | out | J102.2, K300 High-Side (Q302 → Q300) | ✓ |
 | 13 | L | 19 | ESP_USB_D- | — | J400 über D400 | ✓ |
 | 14 | L | 20 | ESP_USB_D+ | — | J400 über D400 | ✓ |
@@ -53,23 +53,25 @@ R = rechts (27–41), Antenne oben. Stand: ✓ = verdrahtet.
 FFC 1,0 mm, 14-polig (SFW14S-2STE1LF). J302 auf dem I/O-Board ist gespiegelt belegt:
 J302-Pin = 15 − J102-Pin.
 
-| J102 | Netz | J302 |
-|---|---|---|
-| 1, 14 | GND | 14, 1 |
-| 2 | relay_en_HS | 13 |
-| 3, 4 | +5V_IO (RFID-Board: über D100 auf +5V) | 12, 11 |
-| 5 | EXT_IO | 10 |
-| 6 | ISO_EN | 9 |
-| 7 | UART_MCU2MCP | 8 |
-| 8 | UART_MCP2MCU | 7 |
-| 9 | 3V3_IO_SENSE | 6 |
-| 10 | aux_en | 5 |
-| 11 | relay_en_LS | 4 |
-| 12 | V24_SENSE | 3 |
-| 13 | +24V (Tasterbeleuchtung) | 2 |
+| J102 | RFID (GPIO) | J302 | I/O-Board 230V | I/O-Board 24V (geplant) |
+|---|---|---|---|---|
+| 1, 14 | GND | 14, 1 | GND | GND |
+| 2 | relay_en_HS (8) | 13 | K300 High-Side | Schütz-Relais High-Side |
+| 3, 4 | +5V_IO (über D100 auf +5V) | 12, 11 | +5V | +5V |
+| 5 | BOARD_ID (18) | 10 | IC300 AT21CS01 | AT21CS01 |
+| 6 | ISO_EN / estop_en_HS (17) | 9 | ISO_EN Messinsel | Notaus-Relais High-Side |
+| 7 | UART_MCU2MCP (16) | 8 | UART TX → U301 | unbeschaltet |
+| 8 | UART_MCP2MCU / estop_en_LS (15) | 7 | UART RX ← U301 | Notaus-Relais Low-Side |
+| 9 | 3V3_IO_SENSE (7) | 6 | Teiler, 1,65 V | 10 kΩ Pulldown, 0 V |
+| 10 | aux_en (6) | 5 | unbeschaltet | Aux-Relais Low-Side |
+| 11 | relay_en_LS (5) | 4 | K300 Low-Side | Schütz-Relais Low-Side |
+| 12 | V24_SENSE (4) | 3 | Teiler | Teiler |
+| 13 | +24V (Tasterbeleuchtung) | 2 | +24V | +24V |
 
-Teiler auf dem I/O-Board: V24_SENSE R314 47 kΩ / R315 5,1 kΩ (24 V → 2,35 V),
+Teiler auf dem I/O-Board 230V: V24_SENSE R314 47 kΩ / R315 5,1 kΩ (24 V → 2,35 V),
 3V3_IO_SENSE R318 / R319 je 10 kΩ (3,3 V → 1,65 V).
+
+Am Bus BOARD_ID hängt immer genau ein AT21CS01, der des angeschlossenen I/O-Boards.
 
 ## Taster J600 (Stopp), J601 (Aux)
 
@@ -112,6 +114,10 @@ Gemeinsame Anode ist angenommen und am Muster noch zu messen.
 - Konsole und JTAG nur über USB-Serial-JTAG an J400; GPIO 39–42 sind normale GPIOs.
 
 ## Hinweise / Firmware
+
+- **Board-ID:** Nach dem Start bleiben alle GPIOs am J102 Eingänge. Ausgänge erst nach
+  gültig gelesener Board-ID konfigurieren; Lesefehler → alle Ausgänge aus. GPIO 15 ist auf
+  dem 230V-Board Ausgang von U301 und darf dort nie getrieben werden.
 
 - **Isolator F-Typ (`U301` = `ISOW7721FDFMR`, umgesetzt):** `R304` ist als
   Pulldown an `GND` bestückt, die Messinsel startet also erst, wenn die

@@ -293,12 +293,6 @@ Die vollständige Liste steht im Schaltplan und in
 
 ### Offen aus der Bauteilplanung
 
-- **LDO `AP2114H-3.3TRG1` ist fast ausverkauft** (IC102 auf dem RFID-Board,
-  IC304 auf dem I/O-Board): Mouser 11 Stück, Digi-Key 0 (Stand
-  2026-12-08 19:06). Zehn Geräte brauchen 20 Stück. Vor der Bestellung
-  einen pinkompatiblen Ersatz im SOT-223 suchen, der bei beiden
-  Distributoren lagernd ist, oder sofort kaufen. Als IC läuft das nicht über
-  `alternates.json`, sondern braucht ein eigenes Symbol in `0_IC`.
 - **Piezo PKLCS1212E40A1-R1 ist bei Digi-Key Last Time Buy** (Mouser 27.236
   Stück). Alternative mit aktivem Status wäre `CMT-1203-SMT-TR` von Same
   Sky — dafür ohne fertiges KiCad-Footprint und 3 dB leiser.
@@ -342,14 +336,11 @@ Die vollständige Liste steht im Schaltplan und in
     [Layoutregeln.md](Layoutregeln.md), [FMEA.md](FMEA.md) und
     [Pinbelegung_ESP32.md](Pinbelegung_ESP32.md) auf die 24V-Variante
     angleichen; neue Bauteile in `MyCSLib` anlegen.
-- **Board-ID über Single-Wire-EEPROM auf allen I/O-Boards (`EXT_IO` / `J302.10`):**
-  **Microchip `AT21CS01-STUM10-T`** (SOT-23-3, parasitär versorgt, CRC,
-  Mouser `556-AT21CS01STUM10T` / Digi-Key `AT21CS01-STUM10-TCT-ND`, ~0,23 €)
-  an `EXT_IO` (GPIO 18) auf **beiden** I/O-Boards (230V: 4,7 kΩ Pull-up an
-  `+3V3`; 24V: Teiler 4,7 kΩ / 6,8 kΩ an `+5V_IO` → 3,0 V). Ermöglicht
-  einzelfehlersichere Erkennung beliebiger I/O-Board-Varianten (Kabelbruch /
-  CRC-Fehler sperrt alle Ausgänge); Erstbeschreibung einmalig beim Inbetriebnahme-Test
-  über USB-C.
+- **Board-ID (`BOARD_ID` / `J302.10`, GPIO 18):** AT21CS01 (`IC300`) ist auf dem
+  I/O-Board 230V bestückt, auf dem 24V-Board einplanen. Offen: Pull-up 1 kΩ an `+3V3`
+  auf dem RFID-Board (Datenblatt: R_PUP max. ≈ 3,2 kΩ bei 3,3 V); Netz `EXT_IO` im
+  RFID-Schaltplan in `BOARD_ID` umbenennen. Firmware sperrt alle Ausgänge ohne gültige
+  Board-ID; Erstbeschreibung beim Inbetriebnahme-Test über USB-C.
 - **PDF-Erstellung beschleunigen:** Tool bzw. Setup für Schaltplan-, Layout-
   und Doku-PDFs und den Bau der Review-Pakete; das Erzeugen dauert bisher
   jedes Mal lange.

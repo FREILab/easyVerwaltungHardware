@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "Schematic I/O Board")
-		(date "2026-12-08")
+		(date "2026-12-12")
 		(rev "V1.0")
 		(company "FREILab Freiburg e.V.")
 		(comment 1 "Marius Tetard")
@@ -4703,7 +4703,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "0_IC:IC_AP2114H-3.3TRG1"
+		(symbol "0_IC:IC_AT21CS01-STUM10-T"
 			(pin_names
 				(offset 1.016)
 			)
@@ -4713,7 +4713,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "IC"
-				(at -10.16 5.842 0)
+				(at -7.62 5.842 0)
 				(show_name no)
 				(do_not_autoplace yes)
 				(effects
@@ -4723,8 +4723,8 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "AP2114H-3.3TRG1"
-				(at -10.16 -7.62 0)
+			(property "Value" "AT21CS01-STUM10-T"
+				(at -7.62 -7.62 0)
 				(show_name no)
 				(do_not_autoplace yes)
 				(effects
@@ -4734,7 +4734,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "aa_MyParts:SOT-223-3_TabPin2"
+			(property "Footprint" "aa_MyParts:SOT-23"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -4746,7 +4746,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/AT21CS01-AT21CS11-1-Kbit-Serial-EEPROM-Data-Sheet-DS20005857.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -4757,7 +4757,7 @@
 					)
 				)
 			)
-			(property "Description" "IC REG LINEAR 3.3V 1A SOT-223-3"
+			(property "Description" "IC EEPROM 1KBIT I2C SOT23-3"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -4769,7 +4769,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Manufacturer" "Diodes Incorporated"
+			(property "Manufacturer" "Microchip Technology"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -4780,7 +4780,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part Number" "AP2114H-3.3TRG1"
+			(property "Manufacturer Part Number" "AT21CS01-STUM10-T"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -4802,7 +4802,7 @@
 					)
 				)
 			)
-			(property "Distributor 1 Order Number" "621-AP2114H-3.3TRG1"
+			(property "Distributor 1 Order Number" "556-AT21CS01STUM10T"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -4824,7 +4824,7 @@
 					)
 				)
 			)
-			(property "Distributor 2 Order Number" "AP2114H-3.3TRG1DICT-ND"
+			(property "Distributor 2 Order Number" "AT21CS01-STUM10-TCT-ND"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -4835,10 +4835,10 @@
 					)
 				)
 			)
-			(symbol "IC_AP2114H-3.3TRG1_0_0"
+			(symbol "IC_AT21CS01-STUM10-T_0_0"
 				(rectangle
-					(start -10.16 -5.08)
-					(end 10.16 5.08)
+					(start -7.62 -5.08)
+					(end 7.62 5.08)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -4848,11 +4848,11 @@
 					)
 				)
 			)
-			(symbol "IC_AP2114H-3.3TRG1_1_0"
-				(pin power_in line
-					(at 15.24 -2.54 180)
+			(symbol "IC_AT21CS01-STUM10-T_1_0"
+				(pin bidirectional line
+					(at -12.7 0 0)
 					(length 5.08)
-					(name "GND"
+					(name "SI/O"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -4867,10 +4867,10 @@
 						)
 					)
 				)
-				(pin output line
-					(at 15.24 2.54 180)
+				(pin no_connect line
+					(at 12.7 2.54 180)
 					(length 5.08)
-					(name "+VOUT"
+					(name "NC"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -4885,10 +4885,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -15.24 2.54 0)
+				(pin power_in line
+					(at 12.7 -2.54 180)
 					(length 5.08)
-					(name "+VIN"
+					(name "GND"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -6299,6 +6299,209 @@
 						(effects
 							(font
 								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "0_IC:IC_TLV1117LV33DCYR"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "IC"
+				(at -10.16 5.842 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "TLV1117LV33DCYR"
+				(at -10.16 -7.62 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "aa_MyParts:SOT-223-3_TabPin2"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/gpn/tlv1117lv"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "IC REG LINEAR 3.3V 1A SOT-223-4"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Manufacturer" "Texas Instruments"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part Number" "TLV1117LV33DCYR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor 1" "Mouser"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor 1 Order Number" "595-TLV1117LV33DCYR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor 2" "Digi-Key"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor 2 Order Number" "296-28778-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "IC_TLV1117LV33DCYR_0_0"
+				(rectangle
+					(start -10.16 -5.08)
+					(end 10.16 5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "IC_TLV1117LV33DCYR_1_0"
+				(pin power_in line
+					(at 15.24 -2.54 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 15.24 2.54 180)
+					(length 5.08)
+					(name "+VOUT"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 2.54 0)
+					(length 5.08)
+					(name "+VIN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
 							)
 						)
 					)
@@ -14357,458 +14560,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "M_Washer_M3_Nylon_1"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board no)
-			(in_pos_files no)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "MP"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "M3 Nylon Washer 1.4mm"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5686/16MLSW030070070.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "WASHER SEALING M3 NYLON ID 3.1mm OD 7.0mm T 1.4mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Essentra Components"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer Part Number" "16MLSW030070070"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Distributor 1" "Mouser"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Distributor 1 Order Number" "144-16MLSW030070070"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Distributor 2" "Digi-Key"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Distributor 2 Order Number" "RPC9790-ND"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "washer nylon m3 isolation mechanic"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "M_Washer_M3_Nylon_1_1_0"
-				(polyline
-					(pts
-						(xy -2.3845 -0.2917) (xy -2.3845 0.1976)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy -1.5879 0) (xy -1.4082 -0.3699) (xy -0.7527 -0.6299) (xy 0 -0.6299)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 0 1.4042) (xy -1.3169 1.4042) (xy -2.3845 0.864) (xy -2.3845 0.1976)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -0.6299) (xy 0.5404 -0.5835)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 0 -1.0091) (xy -1.3169 -1.0091) (xy -2.3845 -0.4689) (xy -2.3845 0.1976)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 0 -1.4983) (xy -1.3169 -1.4983) (xy -2.3845 -0.9581) (xy -2.3845 -0.2917)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.0811 1.024) (xy 0.1616 1.021) (xy 0.2415 1.016) (xy 0.3205 1.009) (xy 0.3986 1.0001) (xy 0.4756 0.9893)
-						(xy 0.5514 0.9766) (xy 0.6258 0.9621) (xy 0.6987 0.9457) (xy 0.77 0.9276) (xy 0.8396 0.9077) (xy 0.9072 0.886)
-						(xy 0.9729 0.8627) (xy 1.0363 0.8377) (xy 1.0975 0.811) (xy 1.1563 0.7827) (xy 1.2122 0.753) (xy 1.2649 0.722)
-						(xy 1.3144 0.6899) (xy 1.3605 0.6567) (xy 1.4033 0.6224) (xy 1.4426 0.5872) (xy 1.4784 0.5511)
-						(xy 1.5108 0.5142) (xy 1.5395 0.4766) (xy 1.5645 0.4382) (xy 1.5757 0.4188) (xy 1.5859 0.3993)
-						(xy 1.5952 0.3796) (xy 1.6035 0.3598) (xy 1.6109 0.3398) (xy 1.6173 0.3198) (xy 1.6228 0.2996)
-						(xy 1.6272 0.2794) (xy 1.6307 0.259) (xy 1.6332 0.2386) (xy 1.6347 0.2181) (xy 1.6352 0.1976)
-						(xy 1.635 0.1851) (xy 1.6345 0.1726) (xy 1.6335 0.1602) (xy 1.6322 0.1477) (xy 1.6306 0.1353)
-						(xy 1.6285 0.1228) (xy 1.6261 0.1104) (xy 1.6233 0.0981) (xy 1.6202 0.0857) (xy 1.6167 0.0734)
-						(xy 1.6128 0.0611) (xy 1.6085 0.0488) (xy 1.6039 0.0365) (xy 1.5989 0.0243) (xy 1.5936 0.0121)
-						(xy 1.5879 0) (xy 1.5487 0.068) (xy 1.4989 0.1333) (xy 1.4391 0.1955) (xy 1.3698 0.2545) (xy 1.2916 0.31)
-						(xy 1.2049 0.3618) (xy 1.1105 0.4098) (xy 1.0088 0.4537) (xy 0.9004 0.4932) (xy 0.7858 0.5281)
-						(xy 0.6656 0.5583) (xy 0.5404 0.5835) (xy 0.4106 0.6035) (xy 0.277 0.618) (xy 0.1399 0.6269) (xy 0 0.6299)
-						(xy -0.1399 0.6269) (xy -0.277 0.618) (xy -0.4106 0.6035) (xy -0.5404 0.5835) (xy -0.6656 0.5583)
-						(xy -0.7858 0.5281) (xy -0.9004 0.4932) (xy -1.0088 0.4537) (xy -1.1105 0.4098) (xy -1.1587 0.3863)
-						(xy -1.205 0.3619) (xy -1.2493 0.3364) (xy -1.2916 0.31) (xy -1.3318 0.2827) (xy -1.3698 0.2545)
-						(xy -1.4056 0.2254) (xy -1.4391 0.1955) (xy -1.4703 0.1648) (xy -1.499 0.1333) (xy -1.5251 0.1011)
-						(xy -1.5487 0.0681) (xy -1.5697 0.0344) (xy -1.5879 0.0001) (xy -1.5936 0.0122) (xy -1.599 0.0244)
-						(xy -1.604 0.0366) (xy -1.6086 0.0489) (xy -1.6128 0.0612) (xy -1.6167 0.0735) (xy -1.6202 0.0858)
-						(xy -1.6234 0.0981) (xy -1.6261 0.1105) (xy -1.6285 0.1229) (xy -1.6306 0.1353) (xy -1.6322 0.1478)
-						(xy -1.6335 0.1602) (xy -1.6345 0.1726) (xy -1.635 0.1851) (xy -1.6352 0.1976) (xy -1.6331 0.2402)
-						(xy -1.6268 0.2822) (xy -1.6164 0.3236) (xy -1.602 0.3643) (xy -1.5837 0.4044) (xy -1.5617 0.4436)
-						(xy -1.536 0.4821) (xy -1.5067 0.5197) (xy -1.4379 0.592) (xy -1.356 0.6602) (xy -1.2618 0.7239)
-						(xy -1.1563 0.7827) (xy -1.0402 0.8361) (xy -0.9143 0.8837) (xy -0.7794 0.9252) (xy -0.6365 0.96)
-						(xy -0.4863 0.9879) (xy -0.3296 1.0082) (xy -0.1672 1.0208) (xy 0 1.0251) (xy 0.0811 1.024)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.5404 -0.5835) (xy 1.0088 -0.4537)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 0.9282 1.3094) (xy 0.6429 1.3705) (xy 0.3292 1.4042) (xy 0 1.4042)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 0.9282 -0.9143) (xy 0.6429 -0.9753) (xy 0.3292 -1.0091) (xy 0 -1.0091)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 0.9282 -1.4035) (xy 0.6429 -1.4646) (xy 0.3292 -1.4983) (xy 0 -1.4983)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 1.0088 -0.4537) (xy 1.2892 -0.3424) (xy 1.498 -0.1849) (xy 1.5879 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 1.6861 1.0508) (xy 1.4704 1.16) (xy 1.2134 1.2483) (xy 0.9282 1.3094)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 1.6861 -0.6557) (xy 1.4704 -0.7649) (xy 1.2134 -0.8532) (xy 0.9282 -0.9143)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 1.6861 -1.1449) (xy 1.4704 -1.2541) (xy 1.2134 -1.3424) (xy 0.9282 -1.4035)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 2.3845 0.1976) (xy 2.3845 0.5308) (xy 2.1176 0.8324) (xy 1.6861 1.0508)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 2.3845 0.1976) (xy 2.3845 -0.1356) (xy 2.1176 -0.4373) (xy 1.6861 -0.6557)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.3845 -0.2917) (xy 2.3845 0.1976)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(bezier
-					(pts
-						(xy 2.3845 -0.2917) (xy 2.3845 -0.6249) (xy 2.1176 -0.9265) (xy 1.6861 -1.1449)
-					)
-					(stroke
-						(width 0.1524)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "M_Washer_M3_Nylon_1_1_1"
-				(polyline
-					(pts
-						(xy -0.0309 1.4041) (xy 0.0001 1.404) (xy 0.1228 1.4025) (xy 0.2439 1.3979) (xy 0.3633 1.3902)
-						(xy 0.4807 1.3797) (xy 0.596 1.3662) (xy 0.7092 1.35) (xy 0.82 1.3311) (xy 0.9282 1.3095) (xy 1.0339 1.2853)
-						(xy 1.1366 1.2587) (xy 1.2364 1.2297) (xy 1.3331 1.1983) (xy 1.4265 1.1647) (xy 1.5165 1.1289)
-						(xy 1.603 1.091) (xy 1.6858 1.0511) (xy 1.7648 1.0092) (xy 1.8397 0.9654) (xy 1.9105 0.9198) (xy 1.977 0.8724)
-						(xy 2.0391 0.8235) (xy 2.0965 0.7729) (xy 2.1492 0.7208) (xy 2.197 0.6673) (xy 2.2397 0.6125)
-						(xy 2.2772 0.5564) (xy 2.294 0.5279) (xy 2.3094 0.4991) (xy 2.3234 0.47) (xy 2.336 0.4407) (xy 2.3472 0.4111)
-						(xy 2.357 0.3812) (xy 2.3653 0.3511) (xy 2.3722 0.3208) (xy 2.3775 0.2903) (xy 2.3814 0.2595)
-						(xy 2.3837 0.2285) (xy 2.3845 0.1974) (xy 2.3845 -0.2915) (xy 2.3837 -0.3226) (xy 2.3814 -0.3535)
-						(xy 2.3775 -0.3843) (xy 2.3722 -0.4148) (xy 2.3653 -0.4451) (xy 2.357 -0.4752) (xy 2.3472 -0.505)
-						(xy 2.336 -0.5346) (xy 2.3094 -0.593) (xy 2.2772 -0.6503) (xy 2.2397 -0.7063) (xy 2.197 -0.7611)
-						(xy 2.1492 -0.8146) (xy 2.0965 -0.8666) (xy 2.0391 -0.9171) (xy 1.977 -0.9661) (xy 1.9105 -1.0134)
-						(xy 1.8397 -1.0589) (xy 1.7648 -1.1027) (xy 1.6858 -1.1446) (xy 1.603 -1.1846) (xy 1.5165 -1.2226)
-						(xy 1.4265 -1.2584) (xy 1.3331 -1.2921) (xy 1.2364 -1.3236) (xy 1.1366 -1.3527) (xy 1.0339 -1.3794)
-						(xy 0.9282 -1.4035) (xy 0.82 -1.4251) (xy 0.7092 -1.4441) (xy 0.596 -1.4603) (xy 0.4807 -1.4737)
-						(xy 0.3633 -1.4843) (xy 0.2439 -1.4919) (xy 0.1228 -1.4965) (xy 0.0001 -1.4981) (xy -0.1226 -1.4965)
-						(xy -0.2437 -1.4919) (xy -0.363 -1.4842) (xy -0.4804 -1.4736) (xy -0.5958 -1.4601) (xy -0.709 -1.4439)
-						(xy -0.8198 -1.4249) (xy -0.9281 -1.4033) (xy -1.0337 -1.3791) (xy -1.1365 -1.3525) (xy -1.2364 -1.3234)
-						(xy -1.3332 -1.292) (xy -1.4267 -1.2584) (xy -1.5168 -1.2226) (xy -1.6033 -1.1846) (xy -1.6861 -1.1447)
-						(xy -1.7651 -1.1028) (xy -1.8401 -1.059) (xy -1.9109 -1.0134) (xy -1.9774 -0.9661) (xy -2.0394 -0.9171)
-						(xy -2.0968 -0.8666) (xy -2.1495 -0.8146) (xy -2.1973 -0.7611) (xy -2.24 -0.7063) (xy -2.2775 -0.6503)
-						(xy -2.3096 -0.593) (xy -2.3363 -0.5346) (xy -2.3572 -0.4752) (xy -2.3724 -0.4148) (xy -2.3816 -0.3535)
-						(xy -2.3847 -0.2915) (xy -2.3847 0) (xy -1.5879 0) (xy -1.5487 -0.068) (xy -1.4989 -0.1333) (xy -1.4391 -0.1955)
-						(xy -1.3698 -0.2545) (xy -1.2915 -0.31) (xy -1.2049 -0.3619) (xy -1.1105 -0.4098) (xy -1.0087 -0.4537)
-						(xy -0.9003 -0.4932) (xy -0.7857 -0.5281) (xy -0.6655 -0.5583) (xy -0.5403 -0.5835) (xy -0.4105 -0.6035)
-						(xy -0.2768 -0.618) (xy -0.1398 -0.6269) (xy 0.0001 -0.6299) (xy 0.0704 -0.6292) (xy 0.14 -0.6269)
-						(xy 0.2088 -0.6232) (xy 0.2769 -0.618) (xy 0.3442 -0.6114) (xy 0.4105 -0.6034) (xy 0.4758 -0.5941)
-						(xy 0.5402 -0.5834) (xy 0.6034 -0.5715) (xy 0.6654 -0.5583) (xy 0.7262 -0.5438) (xy 0.7857 -0.5281)
-						(xy 0.8438 -0.5112) (xy 0.9004 -0.4932) (xy 0.9554 -0.474) (xy 1.0089 -0.4537) (xy 1.0606 -0.4323)
-						(xy 1.1106 -0.4099) (xy 1.1587 -0.3864) (xy 1.205 -0.3619) (xy 1.2493 -0.3364) (xy 1.2915 -0.31)
-						(xy 1.3317 -0.2827) (xy 1.3697 -0.2545) (xy 1.4055 -0.2254) (xy 1.439 -0.1955) (xy 1.4701 -0.1648)
-						(xy 1.4987 -0.1333) (xy 1.5249 -0.101) (xy 1.5485 -0.068) (xy 1.5694 -0.0344) (xy 1.5876 0) (xy 1.5485 0.068)
-						(xy 1.4987 0.1333) (xy 1.4389 0.1955) (xy 1.3696 0.2545) (xy 1.2914 0.31) (xy 1.2048 0.3619) (xy 1.1104 0.4098)
-						(xy 1.0088 0.4537) (xy 0.9004 0.4932) (xy 0.7858 0.5281) (xy 0.6657 0.5583) (xy 0.5405 0.5835)
-						(xy 0.4107 0.6035) (xy 0.2771 0.618) (xy 0.14 0.6269) (xy 0.0001 0.6299) (xy -0.1398 0.6269) (xy -0.2768 0.618)
-						(xy -0.4105 0.6035) (xy -0.5403 0.5835) (xy -0.6655 0.5583) (xy -0.7857 0.5281) (xy -0.9003 0.4932)
-						(xy -1.0087 0.4537) (xy -1.1105 0.4098) (xy -1.1586 0.3863) (xy -1.2049 0.3619) (xy -1.2492 0.3364)
-						(xy -1.2915 0.31) (xy -1.3317 0.2827) (xy -1.3698 0.2545) (xy -1.4056 0.2254) (xy -1.4391 0.1955)
-						(xy -1.4702 0.1648) (xy -1.4989 0.1333) (xy -1.5251 0.101) (xy -1.5487 0.068) (xy -1.5696 0.0343)
-						(xy -1.5879 0) (xy -2.3847 0) (xy -2.3847 0.1974) (xy -2.3817 0.2585) (xy -2.3728 0.3189) (xy -2.3581 0.3784)
-						(xy -2.3378 0.4369) (xy -2.3119 0.4945) (xy -2.2808 0.5509) (xy -2.2444 0.6063) (xy -2.203 0.6604)
-						(xy -2.1055 0.7646) (xy -1.9895 0.8631) (xy -1.8561 0.9553) (xy -1.7065 1.0405) (xy -1.5418 1.1183)
-						(xy -1.3631 1.188) (xy -1.1716 1.249) (xy -0.9684 1.3008) (xy -0.7547 1.3428) (xy -0.5316 1.3744)
-						(xy -0.3003 1.395) (xy -0.0619 1.404) (xy -0.0464 1.4042) (xy -0.0309 1.4041)
-					)
-					(stroke
-						(width -0.0001)
-						(type solid)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(text "VIAS -- 20 um barrel plating, dT 5 K. \"per via\" is what one via\ncarries. Derate by 0.7 in dense via fields.\n\nVia | Drill  | Pad     | Aspect | per via\n----|--------|---------|--------|---------\nA   | 0.2 mm | 0.45 mm | 8:1    | 0.839 A\nB   | 0.3 mm | 0.6 mm  | 5.3:1  | 1.126 A\nC   | 0.6 mm | 1.0 mm  | 2.7:1  | 1.861 A\nD   | 1.0 mm | 1.4 mm  | 1.6:1  | 2.695 A"
 		(exclude_from_sim no)
@@ -14959,6 +14710,16 @@
 			)
 		)
 		(uuid "99622bd9-d2fb-4608-9317-69954c148b44")
+	)
+	(text "PCB ID Memory"
+		(exclude_from_sim no)
+		(at 208.28 16.002 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b32a0269-12b3-46df-b2e1-c3eaeee9a696")
 	)
 	(text "Shunt"
 		(exclude_from_sim no)
@@ -16026,16 +15787,6 @@
 			(type default)
 		)
 		(uuid "24e21f01-c75d-4fdb-803f-8499976ef494")
-	)
-	(wire
-		(pts
-			(xy 373.38 30.48) (xy 392.43 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24f3dccd-192c-46af-9cb8-d89b325ad748")
 	)
 	(wire
 		(pts
@@ -17960,6 +17711,16 @@
 		)
 		(uuid "c3c3d595-018e-4599-b56b-c89610e5cb95")
 	)
+	(wire
+		(pts
+			(xy 231.14 25.4) (xy 222.25 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3df91ad-d0e5-4d04-90eb-19c0adf0267b")
+	)
 	(polyline
 		(pts
 			(xy 226.06 106.68) (xy 220.98 106.68)
@@ -18281,6 +18042,16 @@
 			(type default)
 		)
 		(uuid "df80b439-09d7-4e05-bd6c-91220bf6a90b")
+	)
+	(wire
+		(pts
+			(xy 382.27 30.48) (xy 392.43 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0efda67-4cb4-4b94-b66b-f94fab0d09cc")
 	)
 	(wire
 		(pts
@@ -18912,16 +18683,6 @@
 		)
 		(uuid "fd503a48-fa30-47be-a4fa-2738a2fde070")
 	)
-	(label "EXT_IO"
-		(at 373.38 30.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ffbd06bc-22c0-48c2-a861-70364d6e0ea1")
-	)
 	(global_label "UART_MCP2MCU_ISO"
 		(shape input)
 		(at 133.35 140.97 180)
@@ -18935,6 +18696,30 @@
 		(uuid "019154d9-8d3d-4068-85c6-bb4f9ddd3b99")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 111.3753 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "BOARD_ID"
+		(shape bidirectional)
+		(at 382.27 30.48 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1cec952a-90a4-47ef-b72c-ad1110fbd2bd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 369.102 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18967,6 +18752,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "BOARD_ID"
+		(shape bidirectional)
+		(at 231.14 25.4 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3f7725e3-0abb-423f-8f21-13887e84d395")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 244.308 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -22045,7 +21854,7 @@
 			)
 		)
 		(property "Value" "2N7002NXAKR"
-			(at 311.912 104.14 0)
+			(at 312.166 100.838 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25164,6 +24973,159 @@
 		)
 	)
 	(symbol
+		(lib_id "0_IC:IC_AT21CS01-STUM10-T")
+		(at 209.55 25.4 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "32335c81-c4ef-4536-ab79-474a3c02c2ad")
+		(property "Reference" "IC300"
+			(at 201.676 20.066 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "AT21CS01-STUM10-T"
+			(at 201.93 32.512 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "aa_MyParts:SOT-23"
+			(at 209.55 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/AT21CS01-AT21CS11-1-Kbit-Serial-EEPROM-Data-Sheet-DS20005857.pdf"
+			(at 209.55 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "IC EEPROM 1KBIT I2C SOT23-3"
+			(at 209.55 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Manufacturer" "Microchip Technology"
+			(at 209.55 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "AT21CS01-STUM10-T"
+			(at 209.55 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 1" "Mouser"
+			(at 209.55 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 1 Order Number" "556-AT21CS01STUM10T"
+			(at 209.55 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 2" "Digi-Key"
+			(at 209.55 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 2 Order Number" "AT21CS01-STUM10-TCT-ND"
+			(at 209.55 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "16be89ff-c5b5-45b5-b2c9-bdc5c1e7a809")
+		)
+		(pin "2"
+			(uuid "30f7f5bb-837c-44a2-bdfe-0d0556469728")
+		)
+		(pin "1"
+			(uuid "a9d5d346-e0df-4bb2-843c-4d560b3fe293")
+		)
+		(instances
+			(project "IO_Board"
+				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
+					(reference "IC300")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "0_Connector:J_01x14_SFW14S-2STE1LF")
 		(at 397.51 38.1 0)
 		(mirror x)
@@ -26258,6 +26220,149 @@
 			(project "IO_Board"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "NT300")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "0_Power:GND")
+		(at 196.85 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "40982b50-b2a8-47ae-a733-a68f0ca156d8")
+		(property "Reference" "#PWR0362"
+			(at 196.85 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 196.85 31.75 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 196.85 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 196.85 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 196.85 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 196.85 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 1" "Mouser"
+			(at 196.85 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 1 Order Number" ""
+			(at 196.85 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 2" "Digi-Key"
+			(at 196.85 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor 2 Order Number" ""
+			(at 196.85 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "10dea46c-981e-4147-a73d-0475628a9569")
+		)
+		(instances
+			(project "IO_Board"
+				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
+					(reference "#PWR0362")
 					(unit 1)
 				)
 			)
@@ -28505,7 +28610,7 @@
 		(dnp no)
 		(uuid "599b234a-c733-45fc-a181-4e4c9d2a8d56")
 		(property "Reference" "R317"
-			(at 334.264 84.582 90)
+			(at 333.248 87.884 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28515,7 +28620,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 332.74 86.36 90)
+			(at 332.994 92.456 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29395,10 +29500,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "5fb92a9a-b9e6-41a9-b3eb-c485d9074762")
 		(property "Reference" "R303"
-			(at 82.55 38.1 90)
+			(at 81.026 42.164 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29408,7 +29512,7 @@
 			)
 		)
 		(property "Value" "10R"
-			(at 82.55 40.64 90)
+			(at 81.534 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29538,7 +29642,7 @@
 			)
 		)
 		(property "Tolerance" "5%"
-			(at 82.55 42.164 90)
+			(at 86.614 43.434 90)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -30180,10 +30284,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "680681eb-94d7-412b-b5cf-d3f1cddf5b5d")
 		(property "Reference" "R314"
-			(at 300.99 85.0899 0)
+			(at 299.974 87.884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30194,7 +30297,7 @@
 			)
 		)
 		(property "Value" "47k"
-			(at 300.99 87.6299 90)
+			(at 302.006 89.662 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30359,10 +30462,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "68351363-ebac-4a94-940f-ffd9f007379e")
 		(property "Reference" "R321"
-			(at 356.87 69.8499 0)
+			(at 355.854 67.564 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -30373,7 +30475,7 @@
 			)
 		)
 		(property "Value" "47k"
-			(at 356.87 72.3899 90)
+			(at 357.632 69.596 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34480,7 +34582,7 @@
 		(dnp no)
 		(uuid "9bd190c0-6d63-4d8f-b6dd-90fba27ccf5b")
 		(property "Reference" "C308"
-			(at 156.21 60.9599 0)
+			(at 155.702 57.658 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34491,7 +34593,7 @@
 			)
 		)
 		(property "Value" "4.7nF"
-			(at 156.21 62.992 0)
+			(at 155.702 59.6901 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34824,10 +34926,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "9e40d175-8889-48d1-97f5-e2f5fc31d0f3")
 		(property "Reference" "R316"
-			(at 326.39 92.7099 0)
+			(at 325.628 94.996 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -34838,7 +34939,7 @@
 			)
 		)
 		(property "Value" "47k"
-			(at 326.39 95.2499 90)
+			(at 327.406 96.774 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35146,10 +35247,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a2402804-d0bf-4b04-a079-8de6824db1f0")
 		(property "Reference" "R322"
-			(at 367.03 85.0899 0)
+			(at 366.014 86.106 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -35160,7 +35260,7 @@
 			)
 		)
 		(property "Value" "47k"
-			(at 367.03 87.6299 90)
+			(at 367.792 88.138 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -36379,7 +36479,7 @@
 			)
 		)
 		(property "L (mH)" "3.0 mH"
-			(at 125.984 56.642 0)
+			(at 121.92 54.102 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -36389,7 +36489,7 @@
 			)
 		)
 		(property "RDC max. (mΩ)" "210.0 mR"
-			(at 125.476 58.674 0)
+			(at 121.412 56.134 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -36454,7 +36554,7 @@
 			)
 		)
 		(property "Critical Parameter" "1.0 A"
-			(at 124.968 54.61 0)
+			(at 120.904 52.07 0)
 			(show_name no)
 			(do_not_autoplace yes)
 			(effects
@@ -37939,7 +38039,7 @@
 		(dnp no)
 		(uuid "bd09a3b3-64b5-48a7-b306-1372c1920e24")
 		(property "Reference" "K300"
-			(at 307.34 79.502 90)
+			(at 307.594 79.502 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37950,7 +38050,7 @@
 			)
 		)
 		(property "Value" "T92S11D12-24"
-			(at 309.372 81.788 0)
+			(at 309.88 84.074 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -38094,7 +38194,7 @@
 		)
 	)
 	(symbol
-		(lib_id "0_IC:IC_AP2114H-3.3TRG1")
+		(lib_id "0_IC:IC_TLV1117LV33DCYR")
 		(at 308.61 27.94 0)
 		(unit 1)
 		(body_style 1)
@@ -38116,7 +38216,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "AP2114H-3.3TRG1"
+		(property "Value" "TLV1117LV33DCYR"
 			(at 298.45 35.56 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -38139,7 +38239,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.ti.com/lit/gpn/tlv1117lv"
 			(at 308.61 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -38150,7 +38250,7 @@
 				)
 			)
 		)
-		(property "Description" "IC REG LINEAR 3.3V 1A SOT-223-3"
+		(property "Description" "IC REG LINEAR 3.3V 1A SOT-223-4"
 			(at 308.61 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -38162,7 +38262,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Manufacturer" "Diodes Incorporated"
+		(property "Manufacturer" "Texas Instruments"
 			(at 308.61 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -38173,7 +38273,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "AP2114H-3.3TRG1"
+		(property "Manufacturer Part Number" "TLV1117LV33DCYR"
 			(at 308.61 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -38195,7 +38295,7 @@
 				)
 			)
 		)
-		(property "Distributor 1 Order Number" "621-AP2114H-3.3TRG1"
+		(property "Distributor 1 Order Number" "595-TLV1117LV33DCYR"
 			(at 308.61 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -38217,7 +38317,7 @@
 				)
 			)
 		)
-		(property "Distributor 2 Order Number" "AP2114H-3.3TRG1DICT-ND"
+		(property "Distributor 2 Order Number" "296-28778-1-ND"
 			(at 308.61 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -38425,7 +38525,6 @@
 		)
 	)
 	(symbol
-		(lib_name "M_Washer_M3_Nylon_1")
 		(lib_id "0_Mechanic:M_Washer_M3_Nylon")
 		(at 364.49 245.11 0)
 		(unit 1)
@@ -39525,10 +39624,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "cda21f4f-5840-4f4d-a9f4-998cf0742d8c")
 		(property "Reference" "R315"
-			(at 300.99 95.2499 0)
+			(at 299.974 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39539,7 +39637,7 @@
 			)
 		)
 		(property "Value" "5k1"
-			(at 300.99 97.7899 90)
+			(at 302.006 97.028 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41150,10 +41248,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "db542c08-a118-4722-8a43-27f956f2ebeb")
 		(property "Reference" "R320"
-			(at 356.87 55.8799 0)
+			(at 355.854 55.372 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41164,7 +41261,7 @@
 			)
 		)
 		(property "Value" "47k"
-			(at 356.87 58.4199 90)
+			(at 357.632 57.912 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41649,10 +41746,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e0beedce-f2a3-4916-8210-c63d7c266048")
 		(property "Reference" "R319"
-			(at 345.44 31.7499 0)
+			(at 344.17 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41663,7 +41759,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 345.44 34.2899 90)
+			(at 345.948 33.782 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42116,7 +42212,7 @@
 		(dnp no)
 		(uuid "e32810e0-3299-4fca-874e-5bd5bef336ae")
 		(property "Reference" "C305"
-			(at 140.97 60.9599 0)
+			(at 140.97 57.404 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42127,7 +42223,7 @@
 			)
 		)
 		(property "Value" "4.7nF"
-			(at 140.462 62.992 0)
+			(at 140.462 59.4361 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42457,10 +42553,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e63c86c0-9618-4d93-b5d6-e1833d2b5b1c")
 		(property "Reference" "R324"
-			(at 372.11 76.2 90)
+			(at 372.11 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -42470,7 +42565,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 372.11 78.74 90)
+			(at 374.142 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -43601,10 +43696,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f384d188-9572-4437-ac26-60c0effe5ae2")
 		(property "Reference" "R318"
-			(at 345.44 22.8599 0)
+			(at 344.424 22.606 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -43615,7 +43709,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 345.44 25.3999 90)
+			(at 346.202 24.892 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

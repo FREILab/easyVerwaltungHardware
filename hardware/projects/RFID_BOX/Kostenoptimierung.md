@@ -121,8 +121,8 @@ statt 4,60 €, dafür eine zweite Störquelle im Steuerzweig, dessen Filter auf
 150 kHz ausgelegt ist, und Layoutarbeit. Erst sinnvoll, wenn das Layout
 steht.
 
-Die beiden 3,3-V-Regler selbst sind keine Position: ein AP2114H kostet
-0,17 €. Sie sitzen getrennt, weil der DC-DC des Isolators seinen Strom
+Die beiden 3,3-V-Regler selbst sind keine Position: ein TLV1117LV kostet
+0,21 €. Sie sitzen getrennt, weil der DC-DC des Isolators seinen Strom
 sonst über 30 cm Kabel zöge.
 
 ## 4 — Isolator, 0,60 €
