@@ -16,9 +16,9 @@ R = rechts (27–41), Antenne oben. Stand: ✓ = verdrahtet.
 | 5 | L | 5 | relay_en_LS | out | J102.11, K300 Low-Side (Q301) | ✓ |
 | 6 | L | 6 | aux_en | out | J102.10, 230V: unbeschaltet, 24V: Aux-Relais | ✓ |
 | 7 | L | 7 | 3V3_IO_SENSE | analog | J102.9, ADC1_CH6, C105 100 nF | ✓ |
-| 8 | L | 15 | UART_MCP2MCU / estop_en_LS | in / out | J102.8, 230V: UART1 RX ← U301, 24V: Notaus-Relais Low-Side | ✓ |
+| 8 | L | 15 | UART_MCP2MCU/estop_en_LS | in / out | J102.8, 230V: UART1 RX ← U301, 24V: Notaus-Relais Low-Side | ✓ |
 | 9 | L | 16 | UART_MCU2MCP | out | J102.7, UART1 TX → U301 | ✓ |
-| 10 | L | 17 | ISO_EN / estop_en_HS | out | J102.6, 230V: Versorgung Messinsel, 24V: Notaus-Relais High-Side | ✓ |
+| 10 | L | 17 | ISO_EN/estop_en_HS | out | J102.6, 230V: Versorgung Messinsel, 24V: Notaus-Relais High-Side | ✓ |
 | 11 | L | 18 | BOARD_ID | i/o | J102.5, AT21CS01 auf dem I/O-Board; HIGH-Glitch beim Einschalten | ✓ |
 | 12 | L | 8 | relay_en_HS | out | J102.2, K300 High-Side (Q302 → Q300) | ✓ |
 | 13 | L | 19 | ESP_USB_D- | — | J400 über D400 | ✓ |
@@ -59,9 +59,9 @@ J302-Pin = 15 − J102-Pin.
 | 2 | relay_en_HS (8) | 13 | K300 High-Side | Schütz-Relais High-Side |
 | 3, 4 | +5V_IO (über D100 auf +5V) | 12, 11 | +5V | +5V |
 | 5 | BOARD_ID (18) | 10 | IC300 AT21CS01 | AT21CS01 |
-| 6 | ISO_EN / estop_en_HS (17) | 9 | ISO_EN Messinsel | Notaus-Relais High-Side |
+| 6 | ISO_EN/estop_en_HS (17) | 9 | ISO_EN Messinsel | Notaus-Relais High-Side |
 | 7 | UART_MCU2MCP (16) | 8 | UART TX → U301 | unbeschaltet |
-| 8 | UART_MCP2MCU / estop_en_LS (15) | 7 | UART RX ← U301 | Notaus-Relais Low-Side |
+| 8 | UART_MCP2MCU/estop_en_LS (15) | 7 | UART RX ← U301 | Notaus-Relais Low-Side |
 | 9 | 3V3_IO_SENSE (7) | 6 | Teiler, 1,65 V | 10 kΩ Pulldown, 0 V |
 | 10 | aux_en (6) | 5 | unbeschaltet | Aux-Relais Low-Side |
 | 11 | relay_en_LS (5) | 4 | K300 Low-Side | Schütz-Relais Low-Side |

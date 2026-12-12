@@ -293,9 +293,6 @@ Die vollständige Liste steht im Schaltplan und in
 
 ### Offen aus der Bauteilplanung
 
-- **Piezo PKLCS1212E40A1-R1 ist bei Digi-Key Last Time Buy** (Mouser 27.236
-  Stück). Alternative mit aktivem Status wäre `CMT-1203-SMT-TR` von Same
-  Sky — dafür ohne fertiges KiCad-Footprint und 3 dB leiser.
 - **I/O-Board 24V planen & zeichnen (`ECAD/IO_Board_24V/`):** Variante für
   Maschinen mit externem Schütz — ohne 230-V-Lastpfad (`K300` T92, `F300`,
   `J301`), ohne Strommessung/ISO-Insel (`U301`, `U303`, `R307`), ohne
