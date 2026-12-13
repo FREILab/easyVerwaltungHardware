@@ -14,6 +14,19 @@ Arduino-Firmware für das HMI-Board des Lasersaur-Laserplotters mit easyVerwaltu
 | Display | LCD 20×4 via I2C-Mux (LiquidCrystal_I2C) |
 | Netzwerk | WiFi (onboard, kein Shield) |
 
+## Messwerte und Abschaltung
+
+| Kanal | Bedeutung | Schaltet ab |
+|---|---|---|
+| `WaterBT` / `WaterAT` | Kühlwasser vor / nach der Röhre | ja |
+| `WaterFlow` | Durchfluss vom Chiller | ja |
+| `T1`–`T4` | Spiegeltemperaturen (MCP9808) | ja (Temperaturgradient) |
+| `PresF1`–`PresF3` | Druckdifferenz Grob-, Fein-, Aktivkohlefilter (MPL3115A2) | nein |
+
+Überschreitet ein Wert seine Schwelle, setzt die Firmware ein Fehler-Flag, das LCD wechselt in die Fehleranzeige und optische Relais schalten Laserröhre und Kompressor ab. Die vier gleich adressierten Sensoren hängen an einem I2C-Mux TCA9548A.
+
+Portierungshinweis: Die Timer-Konfiguration der Legacy-Firmware (`TCCR1A`, `TIMSK0/1`, `OCR0A`) ist AVR-spezifisch und muss für den STM32H747 des Giga R1 neu umgesetzt werden.
+
 ## Abgrenzung
 
 Dieses Projekt ist die Nachfolge von `LASERSAUR_HMI_legacy` (Mega + Ethernet-Shield, statische IP). Wesentliche Änderungen:

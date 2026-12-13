@@ -79,10 +79,16 @@ Jedes Projekt enthält eine eigene `README.md` mit Hardware-Details, Einrichtung
 
 ## Einrichtung
 
-### Voraussetzungen (Firmware)
+### Werkzeuge
 
-- Python ≥ 3.8
-- PlatformIO Core (`pip install platformio`)
+- Git, VS Code mit PlatformIO IDE (Firmware), Docker (Smart Terminal)
+- Python ≥ 3.8 und PlatformIO Core (`pip install platformio`), falls ohne VS Code
+
+```bash
+git clone https://github.com/FREILab/easyVerwaltungHardware.git
+```
+
+Keine Tests an 230 V ohne qualifizierte Aufsicht. Regeln für Beiträge: [Onboarding im Wiki](https://github.com/FREILab/easyVerwaltungHardware/wiki/Onboarding-‐-Entwicklungsstart).
 
 ### Credentials
 

@@ -27,6 +27,22 @@ server_ip     = dashboard.intern
 auth_token    = ...
 ```
 
+### Gerät anlegen
+
+Jede Box ist ein eigenes Environment in `platformio.ini` mit Maschinenname, ID, OTA-Hostname und Modus:
+
+```ini
+[pair_lathe_01]
+extends = auth_permanent   ; Karte muss anliegen, Server wird laufend geprüft
+build_flags =
+    ${auth_permanent.build_flags}
+    -DMACHINE_NAME=\"lathe\"
+    -DMACHINE_ID=\"lathe-01\"
+    -DOTA_HOSTNAME=\"lathe-01\"
+```
+
+`auth_onetime` statt `auth_permanent`: einmal einlesen reicht. Der Server steht als Hostname (`dashboard.intern`) in den Secrets, ein Serverwechsel braucht keinen Reflash.
+
 ## Flashen
 
 ```bash
