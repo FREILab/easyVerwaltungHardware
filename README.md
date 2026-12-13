@@ -1,6 +1,6 @@
 # easyVerwaltung Hardware
 
-Firmware und Dokumentation für die **easyVerwaltung**-Hardware des FREILab. Das System steuert Maschinenzugang, Nutzungsprotokollierung und Sicherheit via RFID-Authentifizierung gegen das easyVerwaltung-Backend.
+Firmware, Hardware-Designs, Terminal-Software und Dokumentation für die **easyVerwaltung**-Hardware des FREILab. Das System steuert Maschinenzugang, Nutzungsprotokollierung und Sicherheit via RFID-Authentifizierung gegen das easyVerwaltung-Backend.
 
 ---
 
@@ -36,6 +36,25 @@ Firmware und Dokumentation für die **easyVerwaltung**-Hardware des FREILab. Das
 | [MachineNode_legacy](firmware/projects/MachineNode_legacy/) | ESP32-S3-WROOM-1-N16R8 | Legacy | Stabil |
 | [MachineNode_easyVerwaltung](firmware/projects/MachineNode_easyVerwaltung/) | ESP32-S3-WROOM-1-N16R8 | easyVerwaltung | Geplant |
 
+### Smart Terminal 3D-Print — Druckfreigabe und Abrechnung
+
+| Projekt | Hardware | API | Status |
+|---|---|---|---|
+| [SmartTerminal_3D_Print](software/SmartTerminal_3D_Print/) | Raspberry Pi 5 + 5" DSI-Touch | easyVerwaltung | Demo-Betrieb auf dem Gerät (`main`, ohne easyVerwaltung) — easyVerwaltung-Anbindung in Entwicklung auf `feature/smartterminal-easyverwaltung-live` (Draft-PR #14) |
+
+### Platinen (KiCad)
+
+| Projekt | Inhalt | Status |
+|---|---|---|
+| [RFID_BOX](hardware/projects/RFID_BOX/) | RFID-Board und IO-Boards (230 V, 24 V) für die neue RFID-Box | In Entwicklung |
+| [RFID_BOX_Legacy](hardware/projects/RFID_BOX_Legacy/) | Platine der bestehenden RFID-Box | Im Betrieb |
+
+### Externe Projekte
+
+| Projekt | Hardware | Anbindung | Beschreibung |
+|---|---|---|---|
+| [3DPrinter_Matrix_Display](https://github.com/FREILab/3DPrinter_Matrix_Display) | Adafruit MatrixPortal S3 + 64×32 RGB-LED-Matrix | OctoPrint / PrusaLink | Druckzeitanzeige: Restzeit, Fortschritt und Temperaturen der FREILab-Drucker |
+
 ---
 
 ## Repository-Struktur
@@ -45,15 +64,27 @@ firmware/
   projects/          # Firmware-Targets (je ein PlatformIO-Projekt)
   shared/
     easyAPI/         # Gemeinsame Backend-Kommunikation (HTTP/JSON)
+hardware/
+  projects/          # Platinen und Mechanik (KiCad, CAD)
+software/
+  SmartTerminal_3D_Print/  # Terminal-Software (Docker: Backend, UI, Device-Agent)
+docs/                # Projektübergreifende Doku und Datenblätter
 ```
 
-Jedes Projekt in `projects/` enthält eine eigene `README.md` mit Hardware-Details, DIP-Belegung, Flash-Anleitung und Debugging-Hinweisen.
+Jedes Projekt enthält eine eigene `README.md` mit Hardware-Details, Einrichtung und Debugging-Hinweisen. Für das Smart Terminal 3D-Print beschreibt [TESTKONZEPT.md](https://github.com/FREILab/easyVerwaltungHardware/blob/feature/smartterminal-easyverwaltung-live/software/SmartTerminal_3D_Print/docs/TESTKONZEPT.md) (auf `feature/smartterminal-easyverwaltung-live`) die Tests.
+
+---
+
+## Branches
+
+- `main` ist der Stand im Betrieb. Er ist per Repository-Ruleset gegen Löschen und Force-Push geschützt.
+- Entwickelt wird auf Feature-Branches, die per Pull Request nach `main` kommen.
 
 ---
 
 ## Einrichtung
 
-### Voraussetzungen
+### Voraussetzungen (Firmware)
 
 - Python ≥ 3.8
 - PlatformIO Core (`pip install platformio`)
@@ -68,4 +99,4 @@ cp platformio.secrets.ini.example platformio.secrets.ini
 pio run
 ```
 
-Details zu den Feldern stehen in der jeweiligen Projekt-README.
+Details zu den Feldern stehen in der jeweiligen Projekt-README. Das Smart Terminal 3D-Print nutzt stattdessen `config/terminal.env` (Vorlage `config/terminal.example.env`, siehe [README](software/SmartTerminal_3D_Print/README.md)).
