@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['lasersaur_20hmi_0',['Lasersaur HMI',['../md_README.html#autotoc_md5',1,'']]]
+  ['maschinenfreigabe_0',['RFID-Box — Maschinenfreigabe',['../md_README.html#autotoc_md3',1,'']]]
 ];

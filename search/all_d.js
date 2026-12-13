@@ -1,6 +1,5 @@
 var searchData=
 [
-  ['readme_2emd_0',['README.md',['../README_8md.html',1,'']]],
-  ['repository_20struktur_1',['Repository-Struktur',['../md_README.html#autotoc_md11',1,'']]],
-  ['rfid_20box_20—_20maschinenfreigabe_2',['RFID-Box — Maschinenfreigabe',['../md_README.html#autotoc_md3',1,'']]]
+  ['tür_20steuerung_0',['Tür-Steuerung',['../md_README.html#autotoc_md4',1,'']]],
+  ['terminal_203d_20print_20—_20druckfreigabe_20und_20abrechnung_1',['Smart Terminal 3D-Print — Druckfreigabe und Abrechnung',['../md_README.html#autotoc_md6',1,'']]]
 ];
