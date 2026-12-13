@@ -293,51 +293,18 @@ Die vollständige Liste steht im Schaltplan und in
 
 ### Offen aus der Bauteilplanung
 
-- **I/O-Board 24V planen & zeichnen (`ECAD/IO_Board_24V/`):** Variante für
-  Maschinen mit externem Schütz — ohne 230-V-Lastpfad (`K300` T92, `F300`,
-  `J301`), ohne Strommessung/ISO-Insel (`U301`, `U303`, `R307`), ohne
-  3,3-V-LDO (`IC304`); 2 Lagen, **35 µm Kupfer**, gleicher Formfaktor
-  (`94 × 98,5 mm`) und gleicher FFC-Stecker `J302`. 230-V-Eingangsklemme
-  `J300` (WAGO `2604-1103`) + EMV-Filter + `U300` (`IRM-10-24`) + `U302`
-  (`R-78K5.0-2.0`) wie beim 230V-Board (`RV300` hinter `R303` + `F302`
-  platzieren); 8-mm-Barriere Primär↔SELV/FELD und 2-mm-Barriere SELV↔FELD;
-  FELD-Leiterbahnen 1,5–2,0 mm für 2 A Dauerstrom.
-  - **Drei kleine Relais** (≥ 1 A @ 24 V DC und ≥ 2 A @ 12 V DC, 24-V-Spule):
-    3 × **Omron `G5Q-1-DC24`** (SPDT, NO 5 A / NC 3 A @ 30 V DC, 400 mW,
-    Mouser `653-G5Q-1-DC24`, ~1,43 €/Stk.) — Gleichteile für alle drei Kanäle:
-    1. **Schütz (`K300`):** Schließer (`C / NO`), Treiber **redundant HS+LS**
-       (`J302.13` / GPIO 8 + `J302.4` / GPIO 5) wie auf dem 230V-Board.
-    2. **Notaus (`K301`):** Schließer (`C / NO`, fail-safe), Treiber
-       **redundant HS+LS** (`J302.9` / GPIO 17 + `J302.7` / GPIO 15; getrennt
-       durch unbeschaltetes `J302.8`, sicher gegen versehentliche 230V-FW).
-    3. **Aux (`K302`):** Wechsler (`C / NO / NC`), Treiber **Low-Side**
-       (`J302.5` / GPIO 6).
-    Alle Spulen mit Freilaufdiode `BAS16LT1G` und 47-kΩ-Gate-Pulldown.
-  - **Steuerklemme (`J301`):** 7-polige Hebelklemme **WAGO `2601-1107`**
-    (3,5 mm Raster, horizontal, ~26,5 mm breit, Mouser `1089-2601-1107` /
-    Digi-Key `2946-2601-1107-ND`, ~4,70 €):
-    `1: REL_C`, `2: REL_NO`, `3: ESTOP_C`, `4: ESTOP_NO`,
-    `5: AUX_C`, `6: AUX_NO`, `7: AUX_NC`.
-  - **Schutzbeschaltung Ausgänge:** je Kanal 1 × Polyfuse **Bourns `MF-R250`**
-    (30 V DC, 2,5 A hold / 5 A trip, alternativ `MF-R300` bei hoher
-    Gehäusetemperatur) in Reihe im `C`-Pfad (`Klemme_C` → PTC → `Relais_C`)
-    plus 4 × bidirektionale 600-W-TVS **`SMBJ33CA`** über den Kontakten
-    (`Relais_C ↔ NO` für Schütz, Notaus, Aux und `Relais_C ↔ NC` für Aux);
-    Restrisiko TVS-Kurzschluss in [FMEA.md](FMEA.md) aufnehmen.
-  - **Status-LEDs** (0603, High-Efficiency, 3–5 mA):
-    - Schütz: Bi-Color Rot/Grün **`LTST-C19HE1WT`** (schon in `MyCSLib`;
-      Grün = Schütz EIN an Spule, Rot = Schütz AUS / Standby).
-    - Notaus: Grün **Würth `150060GS75000`** (parallel zur Notaus-Spule).
-    - Aux: Blau **Würth `150060BS75000`** (parallel zur Aux-Spule).
-  - **Doku nachziehen:** [Anforderungen.md](Anforderungen.md),
-    [Layoutregeln.md](Layoutregeln.md), [FMEA.md](FMEA.md) und
-    [Pinbelegung_ESP32.md](Pinbelegung_ESP32.md) auf die 24V-Variante
-    angleichen; neue Bauteile in `MyCSLib` anlegen.
-- **Board-ID (`BOARD_ID` / `J302.10`, GPIO 18):** AT21CS01 (`IC300`) ist auf dem
-  I/O-Board 230V bestückt, auf dem 24V-Board einplanen. Offen: Pull-up 1 kΩ an `+3V3`
-  auf dem RFID-Board (Datenblatt: R_PUP max. ≈ 3,2 kΩ bei 3,3 V); Netz `EXT_IO` im
-  RFID-Schaltplan in `BOARD_ID` umbenennen. Firmware sperrt alle Ausgänge ohne gültige
-  Board-ID; Erstbeschreibung beim Inbetriebnahme-Test über USB-C.
+- **I/O-Board 24V (`ECAD/IO_Board_24V/`):** Schaltplan fertig, Netzklassen
+  und Abstandsregeln in [Layoutregeln.md](Layoutregeln.md) 3.2, Restrisiken in
+  [FMEA.md](FMEA.md). Offen:
+  - E4: 100 mA oder 2,5 A Kontaktbelastung, Notaus auf dem I/O-Board oder auf
+    dem E-Stop Extension Board (siehe [Anforderungen.md](Anforderungen.md)).
+  - Isolation `G5Q` zwischen Spule und Kontakt im Omron-Datenblatt bestätigen.
+  - Layout: Board aus dem Schaltplan aktualisieren, Footprints nachziehen,
+    Frässchlitze zwischen den Kanälen an `J702`.
+- **Board-ID (`BOARD_ID`, GPIO 18):** Hardware fertig (AT21CS01 `IC300` bzw.
+  `IC700`, Pull-up `R106` 1 kΩ auf dem RFID-Board). Offen in der Firmware:
+  alle Ausgänge ohne gültige Board-ID sperren, Erstbeschreibung beim
+  Inbetriebnahme-Test über USB-C.
 - **PDF-Erstellung beschleunigen:** Tool bzw. Setup für Schaltplan-, Layout-
   und Doku-PDFs und den Bau der Review-Pakete; das Erzeugen dauert bisher
   jedes Mal lange.

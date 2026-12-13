@@ -5481,6 +5481,269 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "0_Fuse:F_MF-RX025"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "0.25A 72VDC"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "aa_MyParts:F_MF-RX025_BOU"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Fuse/MF-RX250_72.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "PTC RESET FUSE 72V 250MA RADIAL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Bourns Inc."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part Number" "MF-RX025/72"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor 1" "Mouser"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor 1 Order Number" "652-MF-RX025/72-0"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor 2" "Digi-Key"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor 2 Order Number" "118-MF-RX025/72-2CT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.bourns.com/docs/product-datasheets/mf-rx72.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Current" "0.25A"
+				(at -3.81 0 90)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Speed" "PTC"
+				(at -5.08 0 90)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "72VDC"
+				(at -6.35 0 90)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "F_MF-RX025_0_1"
+				(polyline
+					(pts
+						(xy -1.524 2.54) (xy -1.524 1.524) (xy 1.524 -1.524) (xy 1.524 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.762 2.54)
+					(end 0.762 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "F_MF-RX025_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "0_Fuse:F_MRT_500-BULK"
 			(pin_numbers
 				(hide yes)
@@ -17554,7 +17817,7 @@
 		)
 		(uuid "18505839-427f-41b0-813d-7bd90e83059f")
 	)
-	(text "NET CLASS TRACK WIDTHS -- I/O BOARD 24V\n2 layers, 35 um (1 oz), FR4 1.6 mm. IPC-2221 outer layer, dT = 5 K.\n\nNet class | I max   | IPC min | Width  | Via\n----------|---------|---------|--------|------\n230V_ext  | 0.500 A | 0.18 mm | 2.0 mm | 2x C\nPE        | 0.500 A | 0.18 mm | 2.0 mm | 2x C\n230V_int  | 0.500 A | 0.18 mm | 0.6 mm | 1x C\nF_*       | 2.500 A | 1.62 mm | 2.0 mm | 2x C\n5V        | 2.000 A | 1.19 mm | 1.3 mm | 2x C\n24V       | 0.500 A | 0.18 mm | 0.8 mm | 1x C\nSignals   | 0.100 A | 0.02 mm | 0.3 mm | 1x B\n\nI max: F700, F701-F703 hold current.\n230V_ext/PE wide: RV700 sits ahead of F700."
+	(text "NET CLASS TRACK WIDTHS -- I/O BOARD 24V\n2 layers, 35 um (1 oz), FR4 1.6 mm. IPC-2221 outer layer, dT = 5 K.\n\nNet class | I max   | IPC min | Width  | Via\n----------|---------|---------|--------|------\n230V_ext  | 0.500 A | 0.18 mm | 2.0 mm | 2x C\nPE        | 0.500 A | 0.18 mm | 2.0 mm | 2x C\n230V_int  | 0.500 A | 0.18 mm | 0.6 mm | 1x C\nF_*       | 2.500 A | 1.62 mm | 2.0 mm | 2x C\n5V        | 2.000 A | 1.19 mm | 1.3 mm | 2x C\n24V       | 0.500 A | 0.18 mm | 0.8 mm | 1x C\nSignals   | 0.100 A | 0.02 mm | 0.3 mm | 1x B\n\nI max: F700, F701/F703 hold current (F702: 0.25 A).\n230V_ext/PE wide: RV700 sits ahead of F700."
 		(exclude_from_sim no)
 		(at 140.716 259.08 0)
 		(effects
@@ -29051,7 +29314,7 @@
 		)
 	)
 	(symbol
-		(lib_id "0_Fuse:F_MF-RX250")
+		(lib_id "0_Fuse:F_MF-RX025")
 		(at 57.15 153.67 90)
 		(unit 1)
 		(body_style 1)
@@ -29072,7 +29335,7 @@
 				)
 			)
 		)
-		(property "Value" "2.5A 72VDC"
+		(property "Value" "0.25A 72VDC"
 			(at 57.15 149.86 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29082,7 +29345,7 @@
 				)
 			)
 		)
-		(property "Footprint" "aa_MyParts:F_MF-RX250_BOU"
+		(property "Footprint" "aa_MyParts:F_MF-RX025_BOU"
 			(at 57.15 155.448 90)
 			(hide yes)
 			(show_name no)
@@ -29104,7 +29367,7 @@
 				)
 			)
 		)
-		(property "Description" "PTC RESET FUSE 72V 2.5A RADIAL"
+		(property "Description" "PTC RESET FUSE 72V 250MA RADIAL"
 			(at 57.15 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -29126,7 +29389,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "MF-RX250/72"
+		(property "Manufacturer Part Number" "MF-RX025/72"
 			(at 57.15 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -29148,7 +29411,7 @@
 				)
 			)
 		)
-		(property "Distributor 1 Order Number" "652-MF-RX250/72-0"
+		(property "Distributor 1 Order Number" "652-MF-RX025/72-0"
 			(at 57.15 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -29170,7 +29433,7 @@
 				)
 			)
 		)
-		(property "Distributor 2 Order Number" "118-MF-RX250/72-2CT-ND"
+		(property "Distributor 2 Order Number" "118-MF-RX025/72-2CT-ND"
 			(at 57.15 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -29181,7 +29444,7 @@
 				)
 			)
 		)
-		(property "Current" "2.5A"
+		(property "Current" "0.25A"
 			(at 57.15 157.48 90)
 			(hide yes)
 			(show_name no)

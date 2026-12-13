@@ -53,7 +53,7 @@ gespeist. Die ISO-Insel gehört trotz 3,3-V-Pegeln zur Primärseite.
 | **S:** 3,3 V | `+3V3` | 0,5 mm | **1 × ⌀0,3 mm** | nur 230V |
 | **S:** Signale | Enable, `ISO_EN`, UART, Kabel zum RFID-Board; auf dem 24V-Board Klasse `Signals` | 0,3 mm | **1 × ⌀0,3 mm** | beide |
 | **S:** GND | `GND` | Massefläche | Stitching ⌀0,3 mm, Raster ≤ 10 mm | beide |
-| **F:** Kontaktkanäle | `REL_*`, `ESTOP_*`, `AUX_*` (Klassen `F_REL`, `F_ESTOP`, `F_AUX`), 2,5 A über MF-RX250/72 | 2,0 mm | **2 × ⌀0,6 mm** | nur 24V |
+| **F:** Kontaktkanäle | `REL_*`, `ESTOP_*`, `AUX_*` (Klassen `F_REL`, `F_ESTOP`, `F_AUX`), 2,5 A über MF-RX250/72, Notaus 0,25 A über MF-RX025/72 | 2,0 mm | **2 × ⌀0,6 mm** | nur 24V |
 
 - Lastpfad als Polygon ohne Lagenwechsel; an unvermeidbaren Engstellen
   mindestens 2,65 mm, Bauteilpads ausgenommen.
