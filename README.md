@@ -12,6 +12,15 @@ Firmware, Hardware-Designs, Terminal-Software und Dokumentation für die **easyV
 |---|---|---|---|
 | [RFID_BOX_legacy](firmware/projects/RFID_BOX_legacy/) | ESP32 Dev1 | Legacy | Stabil — [v1.0.0](https://github.com/FREILab/easyVerwaltungHardware/releases/tag/rfid-box-legacy%2Fv1.0.0) |
 | [RFID_BOX_easyVerwaltung](firmware/projects/RFID_BOX_easyVerwaltung/) | ESP32 Dev1 | easyVerwaltung | Getestet — Server noch nicht in Production |
+| [MachineNode_legacy](firmware/projects/MachineNode_legacy/) | ESP32-S3-WROOM-1-N16R8 | Legacy | Stabil |
+| [MachineNode_easyVerwaltung](firmware/projects/MachineNode_easyVerwaltung/) | ESP32-S3-WROOM-1-N16R8 | easyVerwaltung | Geplant |
+
+**Platinen (KiCad)**
+
+| Projekt | Inhalt | Status |
+|---|---|---|
+| [RFID_BOX](hardware/projects/RFID_BOX/) | RFID-Board und IO-Boards (230 V, 24 V) für die neue RFID-Box | In Entwicklung |
+| [RFID_BOX_Legacy](hardware/projects/RFID_BOX_Legacy/) | Platine der bestehenden RFID-Box | Im Betrieb |
 
 ### Tür-Steuerung
 
@@ -29,25 +38,11 @@ Firmware, Hardware-Designs, Terminal-Software und Dokumentation für die **easyV
 | [LASERSAUR_HMI_ESPArdu](firmware/projects/LASERSAUR_HMI_ESPArdu/) | Mega2560 WiFi R3 (ATmega2560 + ESP8266) | Legacy | Implementiert, noch nicht getestet |
 | [LASERSAUR_HMI_easyVerwaltung](firmware/projects/LASERSAUR_HMI_easyVerwaltung/) | Arduino Giga R1 | easyVerwaltung | In Entwicklung |
 
-### Machine Node
-
-| Projekt | Hardware | API | Status |
-|---|---|---|---|
-| [MachineNode_legacy](firmware/projects/MachineNode_legacy/) | ESP32-S3-WROOM-1-N16R8 | Legacy | Stabil |
-| [MachineNode_easyVerwaltung](firmware/projects/MachineNode_easyVerwaltung/) | ESP32-S3-WROOM-1-N16R8 | easyVerwaltung | Geplant |
-
 ### Smart Terminal 3D-Print — Druckfreigabe und Abrechnung
 
 | Projekt | Hardware | API | Status |
 |---|---|---|---|
 | [SmartTerminal_3D_Print](software/SmartTerminal_3D_Print/) | Raspberry Pi 5 + 5" DSI-Touch | easyVerwaltung | Demo-Betrieb auf dem Gerät (`main`, ohne easyVerwaltung) — easyVerwaltung-Anbindung in Entwicklung auf `feature/smartterminal-easyverwaltung-live` (Draft-PR #14) |
-
-### Platinen (KiCad)
-
-| Projekt | Inhalt | Status |
-|---|---|---|
-| [RFID_BOX](hardware/projects/RFID_BOX/) | RFID-Board und IO-Boards (230 V, 24 V) für die neue RFID-Box | In Entwicklung |
-| [RFID_BOX_Legacy](hardware/projects/RFID_BOX_Legacy/) | Platine der bestehenden RFID-Box | Im Betrieb |
 
 ### Externe Projekte
 
