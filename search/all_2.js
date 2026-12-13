@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['easyverwaltung_20hardware_0',['easyVerwaltung Hardware',['../md_README.html',1,'']]],
-  ['einrichtung_1',['Einrichtung',['../md_README.html#autotoc_md10',1,'']]]
+  ['box_20—_20maschinenfreigabe_0',['RFID-Box — Maschinenfreigabe',['../md_README.html#autotoc_md3',1,'']]],
+  ['branches_1',['Branches',['../md_README.html#autotoc_md13',1,'']]]
 ];

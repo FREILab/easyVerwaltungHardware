@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['node_0',['Machine Node',['../md_README.html#autotoc_md6',1,'']]]
+  ['firmware_0',['Voraussetzungen (Firmware)',['../md_README.html#autotoc_md16',1,'']]]
 ];

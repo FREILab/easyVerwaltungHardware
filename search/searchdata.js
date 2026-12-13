@@ -1,8 +1,8 @@
 var indexSectionsWithContent =
 {
-  0: "bcehlmnrstvü—",
+  0: "3abcdefhklmnprstuvü—",
   1: "r",
-  2: "bcehlmnrstvü—"
+  2: "3abcdefhklmnprstuvü—"
 };
 
 var indexSectionNames =

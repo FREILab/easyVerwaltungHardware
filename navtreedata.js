@@ -30,12 +30,16 @@ var NAVTREE =
         [ "RFID-Box — Maschinenfreigabe", "md_README.html#autotoc_md3", null ],
         [ "Tür-Steuerung", "md_README.html#autotoc_md4", null ],
         [ "Lasersaur HMI", "md_README.html#autotoc_md5", null ],
-        [ "Machine Node", "md_README.html#autotoc_md6", null ]
+        [ "Machine Node", "md_README.html#autotoc_md6", null ],
+        [ "Smart Terminal 3D-Print — Druckfreigabe und Abrechnung", "md_README.html#autotoc_md7", null ],
+        [ "Platinen (KiCad)", "md_README.html#autotoc_md8", null ],
+        [ "Externe Projekte", "md_README.html#autotoc_md9", null ]
       ] ],
-      [ "Repository-Struktur", "md_README.html#autotoc_md8", null ],
-      [ "Einrichtung", "md_README.html#autotoc_md10", [
-        [ "Voraussetzungen", "md_README.html#autotoc_md11", null ],
-        [ "Credentials", "md_README.html#autotoc_md12", null ]
+      [ "Repository-Struktur", "md_README.html#autotoc_md11", null ],
+      [ "Branches", "md_README.html#autotoc_md13", null ],
+      [ "Einrichtung", "md_README.html#autotoc_md15", [
+        [ "Voraussetzungen (Firmware)", "md_README.html#autotoc_md16", null ],
+        [ "Credentials", "md_README.html#autotoc_md17", null ]
       ] ]
     ] ]
   ] ]

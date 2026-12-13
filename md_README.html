@@ -93,7 +93,7 @@ $(function(){initNavTree('md_README.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="autotoc_md0"></a></p>
-<p>Firmware und Dokumentation für die <b>easyVerwaltung</b>-Hardware des FREILab. Das System steuert Maschinenzugang, Nutzungsprotokollierung und Sicherheit via RFID-Authentifizierung gegen das easyVerwaltung-Backend.</p>
+<p>Firmware, Hardware-Designs, Terminal-Software und Dokumentation für die <b>easyVerwaltung</b>-Hardware des FREILab. Das System steuert Maschinenzugang, Nutzungsprotokollierung und Sicherheit via RFID-Authentifizierung gegen das easyVerwaltung-Backend.</p>
 <hr  />
 <h1 class="doxsection"><a class="anchor" id="autotoc_md2"></a>
 Hardware-Übersicht</h1>
@@ -141,30 +141,68 @@ Machine Node</h2>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone"><a href="firmware/projects/MachineNode_easyVerwaltung/">MachineNode_easyVerwaltung</a>  </td><td class="markdownTableBodyNone">ESP32-S3-WROOM-1-N16R8  </td><td class="markdownTableBodyNone">easyVerwaltung  </td><td class="markdownTableBodyNone">Geplant  </td></tr>
 </table>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md7"></a>
+Smart Terminal 3D-Print — Druckfreigabe und Abrechnung</h2>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Projekt  </th><th class="markdownTableHeadNone">Hardware  </th><th class="markdownTableHeadNone">API  </th><th class="markdownTableHeadNone">Status  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><a href="software/SmartTerminal_3D_Print/">SmartTerminal_3D_Print</a>  </td><td class="markdownTableBodyNone">Raspberry Pi 5 + 5" DSI-Touch  </td><td class="markdownTableBodyNone">easyVerwaltung  </td><td class="markdownTableBodyNone">Demo-Betrieb auf dem Gerät (<span class="tt">main</span>, ohne easyVerwaltung) — easyVerwaltung-Anbindung in Entwicklung auf <span class="tt">feature/smartterminal-easyverwaltung-live</span> (Draft-PR #14)  </td></tr>
+</table>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
+Platinen (KiCad)</h2>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Projekt  </th><th class="markdownTableHeadNone">Inhalt  </th><th class="markdownTableHeadNone">Status  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><a href="hardware/projects/RFID_BOX/">RFID_BOX</a>  </td><td class="markdownTableBodyNone">RFID-Board und IO-Boards (230 V, 24 V) für die neue RFID-Box  </td><td class="markdownTableBodyNone">In Entwicklung  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone"><a href="hardware/projects/RFID_BOX_Legacy/">RFID_BOX_Legacy</a>  </td><td class="markdownTableBodyNone">Platine der bestehenden RFID-Box  </td><td class="markdownTableBodyNone">Im Betrieb  </td></tr>
+</table>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md9"></a>
+Externe Projekte</h2>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Projekt  </th><th class="markdownTableHeadNone">Hardware  </th><th class="markdownTableHeadNone">Anbindung  </th><th class="markdownTableHeadNone">Beschreibung  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone"><a href="https://github.com/FREILab/3DPrinter_Matrix_Display">3DPrinter_Matrix_Display</a>  </td><td class="markdownTableBodyNone">Adafruit MatrixPortal S3 + 64×32 RGB-LED-Matrix  </td><td class="markdownTableBodyNone">OctoPrint / PrusaLink  </td><td class="markdownTableBodyNone">Druckzeitanzeige: Restzeit, Fortschritt und Temperaturen der FREILab-Drucker  </td></tr>
+</table>
 <hr  />
-<h1 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md11"></a>
 Repository-Struktur</h1>
 <div class="fragment"><div class="line">firmware/</div>
 <div class="line">  projects/          # Firmware-Targets (je ein PlatformIO-Projekt)</div>
 <div class="line">  shared/</div>
 <div class="line">    easyAPI/         # Gemeinsame Backend-Kommunikation (HTTP/JSON)</div>
-</div><!-- fragment --><p>Jedes Projekt in <span class="tt">projects/</span> enthält eine eigene <span class="tt"><a class="el" href="README_8md.html">README.md</a></span> mit Hardware-Details, DIP-Belegung, Flash-Anleitung und Debugging-Hinweisen.</p>
+<div class="line">hardware/</div>
+<div class="line">  projects/          # Platinen und Mechanik (KiCad, CAD)</div>
+<div class="line">software/</div>
+<div class="line">  SmartTerminal_3D_Print/  # Terminal-Software (Docker: Backend, UI, Device-Agent)</div>
+<div class="line">docs/                # Projektübergreifende Doku und Datenblätter</div>
+</div><!-- fragment --><p>Jedes Projekt enthält eine eigene <span class="tt"><a class="el" href="README_8md.html">README.md</a></span> mit Hardware-Details, Einrichtung und Debugging-Hinweisen. Für das Smart Terminal 3D-Print beschreibt <a href="https://github.com/FREILab/easyVerwaltungHardware/blob/feature/smartterminal-easyverwaltung-live/software/SmartTerminal_3D_Print/docs/TESTKONZEPT.md">TESTKONZEPT.md</a> (auf <span class="tt">feature/smartterminal-easyverwaltung-live</span>) die Tests.</p>
 <hr  />
-<h1 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md13"></a>
+Branches</h1>
+<ul>
+<li><span class="tt">main</span> ist der Stand im Betrieb. Er ist per Repository-Ruleset gegen Löschen und Force-Push geschützt.</li>
+<li>Entwickelt wird auf Feature-Branches, die per Pull Request nach <span class="tt">main</span> kommen.</li>
+</ul>
+<hr  />
+<h1 class="doxsection"><a class="anchor" id="autotoc_md15"></a>
 Einrichtung</h1>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md11"></a>
-Voraussetzungen</h2>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md16"></a>
+Voraussetzungen (Firmware)</h2>
 <ul>
 <li>Python ≥ 3.8</li>
 <li>PlatformIO Core (<span class="tt">pip install platformio</span>)</li>
 </ul>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md12"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md17"></a>
 Credentials</h2>
 <p>Jedes Projekt benötigt eine <span class="tt">platformio.secrets.ini</span> (nicht in Git). Vorlage liegt als <span class="tt">.example</span>-Datei bei:</p>
 <div class="fragment"><div class="line">cp platformio.secrets.ini.example platformio.secrets.ini</div>
 <div class="line"># Datei befüllen, dann:</div>
 <div class="line">pio run</div>
-</div><!-- fragment --><p>Details zu den Feldern stehen in der jeweiligen Projekt-README. </p>
+</div><!-- fragment --><p>Details zu den Feldern stehen in der jeweiligen Projekt-README. Das Smart Terminal 3D-Print nutzt stattdessen <span class="tt">config/terminal.env</span> (Vorlage <span class="tt">config/terminal.example.env</span>, siehe README). </p>
 </div></div><!-- contents -->
 </div><!-- PageDoc -->
 </div><!-- doc-content -->

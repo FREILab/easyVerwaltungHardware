@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['credentials_0',['Credentials',['../md_README.html#autotoc_md12',1,'']]]
+  ['abrechnung_0',['Smart Terminal 3D-Print — Druckfreigabe und Abrechnung',['../md_README.html#autotoc_md7',1,'']]]
 ];

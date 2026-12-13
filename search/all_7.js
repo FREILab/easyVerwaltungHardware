@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['readme_2emd_0',['README.md',['../README_8md.html',1,'']]],
-  ['repository_20struktur_1',['Repository-Struktur',['../md_README.html#autotoc_md8',1,'']]],
-  ['rfid_20box_20—_20maschinenfreigabe_2',['RFID-Box — Maschinenfreigabe',['../md_README.html#autotoc_md3',1,'']]]
+  ['hardware_0',['easyVerwaltung Hardware',['../md_README.html',1,'']]],
+  ['hardware_20übersicht_1',['Hardware-Übersicht',['../md_README.html#autotoc_md2',1,'']]],
+  ['hmi_2',['Lasersaur HMI',['../md_README.html#autotoc_md5',1,'']]]
 ];

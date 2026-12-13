@@ -1,5 +1,6 @@
 var searchData=
 [
-  ['machine_20node_0',['Machine Node',['../md_README.html#autotoc_md6',1,'']]],
-  ['maschinenfreigabe_1',['RFID-Box — Maschinenfreigabe',['../md_README.html#autotoc_md3',1,'']]]
+  ['easyverwaltung_20hardware_0',['easyVerwaltung Hardware',['../md_README.html',1,'']]],
+  ['einrichtung_1',['Einrichtung',['../md_README.html#autotoc_md15',1,'']]],
+  ['externe_20projekte_2',['Externe Projekte',['../md_README.html#autotoc_md9',1,'']]]
 ];

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['lasersaur_20hmi_0',['Lasersaur HMI',['../md_README.html#autotoc_md5',1,'']]]
+  ['druckfreigabe_20und_20abrechnung_0',['Smart Terminal 3D-Print — Druckfreigabe und Abrechnung',['../md_README.html#autotoc_md7',1,'']]]
 ];
