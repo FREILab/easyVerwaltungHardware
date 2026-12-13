@@ -46,7 +46,7 @@ F302/R303); die Zeilen oben gelten sinngemäß. Zusätzlich:
 
 | Bauteil | Fehlerart | Auswirkung ohne Maßnahme | Maßnahme |
 |---|---|---|---|
-| D702, D704 (SMBJ64CA, über dem Schließer von K700/K702) | Kurzschluss | Kontakt dauerhaft überbrückt: Schütz bzw. Aux-Ausgang bleibt an, Firmware kann nicht abschalten | V_WM 64 V über Betrieb (24 V) und Fehlerfall (60 V); ein Kurzschluss setzt eine Überspannung über der Belastbarkeit voraus. Keine Erkennung auf dem Board. **Offen**, ob das als Restrisiko akzeptiert wird |
+| D702, D704 (SMBJ64CA, über dem Schließer von K700/K702) | Kurzschluss | Kontakt dauerhaft überbrückt: Schütz bzw. Aux-Ausgang bleibt an, Firmware kann nicht abschalten | V_WM 64 V über Betrieb (24 V) und Fehlerfall (60 V); ein Kurzschluss setzt eine Überspannung über der Belastbarkeit voraus. Keine Erkennung auf dem Board. **Akzeptiertes Restrisiko** (Entscheidung 2026-12-13) |
 | D701 (SMBJ64CA, über dem Öffner von K702) | Kurzschluss | Öffner dauerhaft geschlossen, Aux-NC-Ausgang schaltet nicht mehr | wie oben |
 | Notaus-Kanal K701 | TVS über dem Kontakt kurzgeschlossen | Notaus-Schleife dauerhaft überbrückt | **Kein TVS am Notaus-Kanal**, damit kein Einzelfehler die Schleife überbrückt. Schutz nur über PTC F702 |
 | F701–F703 (MF-RX250/72) | Kurzschluss oder Überlast im Feldkreis | Kontakt, Leiterbahn und Klemme überlastet | PTC je Kanal, 2,5 A Haltestrom, 72 V DC. Bahnen 2,0 mm |
