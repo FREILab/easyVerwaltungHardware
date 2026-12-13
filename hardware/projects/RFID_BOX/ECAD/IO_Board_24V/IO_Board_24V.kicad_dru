@@ -1,0 +1,129 @@
+(version 1)
+
+# >>> JLCPCB Fertigungsgrenzen (apply_jlc_rules.py) >>>
+# Quelle: https://jlcpcb.com/capabilities/pcb-capabilities (abgerufen 2026-11-17)
+# Standard-FR-4, 1 oz aussen, 1-2 Lagen, ohne Aufpreis.
+# Allgemeine Mindestwerte stehen im Board Setup (Constraints).
+
+(rule "JLC: Restring THT-Pad"
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+	(constraint annular_width (min 0.18mm)))
+
+(rule "JLC: PTH-Bohrung zu Kupfer"
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+	(constraint hole_clearance (min 0.28mm)))
+
+(rule "JLC: Pad-Bohrung zu Pad-Bohrung"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad'")
+	(constraint hole_to_hole (min 0.45mm)))
+
+(rule "JLC: NPTH-Bohrung"
+	(condition "A.Type == 'Pad' && !A.isPlated()")
+	(constraint hole_size (min 0.50mm)))
+
+(rule "JLC: Durchkontaktierter Schlitz"
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && A.Hole_Size_X != A.Hole_Size_Y")
+	(constraint hole_size (min 0.50mm)))
+
+(rule "JLC: Groesste Bohrung"
+	(constraint hole_size (max 6.3mm)))
+# <<< JLCPCB Fertigungsgrenzen <<<
+
+# ---------------------------------------------------------------------------
+# Clearance & creepage -- I/O Board 24V
+# IEC 60664-1, OVC II, pollution degree 2, material group IIIa.
+# Each value applies to clearance and creepage unless noted, on both layers.
+#
+# Groups: L, N          mains poles
+#         PE            protective earth
+#         F_REL, F_ESTOP, F_AUX
+#                       relay contact channels to the machine. Working voltage
+#                       <= 60 V DC (fault), insulated for 300 V against each
+#                       other and against SELV
+#         SELV          everything else: class Signals (logic area) and nets
+#                       without class (Default). Written as the complement, so
+#                       an unassigned net keeps the large distances
+#         Assignment: rule areas and netclass flags in the schematic.
+#
+# Conditions are symmetric and disjoint, so rule order does not matter.
+# ---------------------------------------------------------------------------
+
+# -- same pole: 0.5 ---------------------------------------------------------
+(rule "mains_same_pole"
+	(condition "(A.hasNetclass('L') && B.hasNetclass('L')) || (A.hasNetclass('N') && B.hasNetclass('N'))")
+	(constraint clearance (min 0.5mm))
+	(constraint creepage (min 0.5mm)))
+
+# -- across protective elements: 3.0 ----------------------------------------
+#    When R703 or F700 opens, the full mains voltage is across the gap.
+(rule "across_protective_element"
+	(condition "(A.NetName == '/PIN_L' && B.NetName == 'Net-(F700-Pad1)') || (A.NetName == 'Net-(F700-Pad1)' && B.NetName == '/PIN_L') || (A.NetName == 'Net-(F700-Pad1)' && B.NetName == '/PIN_L_CTRL_F') || (A.NetName == '/PIN_L_CTRL_F' && B.NetName == 'Net-(F700-Pad1)')")
+	(constraint clearance (min 3.0mm))
+	(constraint creepage (min 3.0mm)))
+
+# -- opposite poles: 3.0 ----------------------------------------------------
+(rule "mains_opposite_poles"
+	(condition "(A.hasNetclass('L') && B.hasNetclass('N')) || (A.hasNetclass('N') && B.hasNetclass('L'))")
+	(constraint clearance (min 3.0mm))
+	(constraint creepage (min 3.0mm)))
+
+# -- bleeder chain R700-R702, middle nodes against the opposite pole: 1.5 ----
+(rule "bleeder_mid_to_opposite_pole"
+	(condition "(A.hasNetclass('BLEEDER_MID') && ((A.hasNetclass('L') && B.hasNetclass('N')) || (A.hasNetclass('N') && B.hasNetclass('L')))) || (B.hasNetclass('BLEEDER_MID') && ((B.hasNetclass('L') && A.hasNetclass('N')) || (B.hasNetclass('N') && A.hasNetclass('L'))))")
+	(constraint clearance (min 1.5mm))
+	(constraint creepage (min 1.5mm)))
+
+# -- mains against PE: 3.0 --------------------------------------------------
+(rule "mains_to_PE"
+	(condition "((A.hasNetclass('L') || A.hasNetclass('N')) && B.hasNetclass('PE')) || ((B.hasNetclass('L') || B.hasNetclass('N')) && A.hasNetclass('PE'))")
+	(constraint clearance (min 3.0mm))
+	(constraint creepage (min 3.0mm)))
+
+# -- barrier, mains against SELV: 8.0 ---------------------------------------
+(rule "barrier_mains_to_selv"
+	(condition "((A.hasNetclass('L') || A.hasNetclass('N')) && (!(B.hasNetclass('L') || B.hasNetclass('N')) && !B.hasNetclass('PE') && !(B.hasNetclass('F_REL') || B.hasNetclass('F_ESTOP') || B.hasNetclass('F_AUX')))) || ((B.hasNetclass('L') || B.hasNetclass('N')) && (!(A.hasNetclass('L') || A.hasNetclass('N')) && !A.hasNetclass('PE') && !(A.hasNetclass('F_REL') || A.hasNetclass('F_ESTOP') || A.hasNetclass('F_AUX'))))")
+	(constraint clearance (min 8.0mm))
+	(constraint creepage (min 8.0mm)))
+
+# -- barrier, mains against contact channels: 8.0 ----------------------------
+(rule "barrier_mains_to_field"
+	(condition "((A.hasNetclass('L') || A.hasNetclass('N')) && (B.hasNetclass('F_REL') || B.hasNetclass('F_ESTOP') || B.hasNetclass('F_AUX'))) || ((B.hasNetclass('L') || B.hasNetclass('N')) && (A.hasNetclass('F_REL') || A.hasNetclass('F_ESTOP') || A.hasNetclass('F_AUX')))")
+	(constraint clearance (min 8.0mm))
+	(constraint creepage (min 8.0mm)))
+
+# -- PE against contact channels: 8.0 ---------------------------------------
+(rule "PE_to_field"
+	(condition "(A.hasNetclass('PE') && (B.hasNetclass('F_REL') || B.hasNetclass('F_ESTOP') || B.hasNetclass('F_AUX'))) || (B.hasNetclass('PE') && (A.hasNetclass('F_REL') || A.hasNetclass('F_ESTOP') || A.hasNetclass('F_AUX')))")
+	(constraint clearance (min 8.0mm))
+	(constraint creepage (min 8.0mm)))
+
+# -- contact channels against SELV: basic insulation 300 V, OVC II, 2.5 kV --
+#    clearance 1.5, creepage 3.2
+(rule "field_to_selv"
+	(condition "((A.hasNetclass('F_REL') || A.hasNetclass('F_ESTOP') || A.hasNetclass('F_AUX')) && (!(B.hasNetclass('L') || B.hasNetclass('N')) && !B.hasNetclass('PE') && !(B.hasNetclass('F_REL') || B.hasNetclass('F_ESTOP') || B.hasNetclass('F_AUX')))) || ((B.hasNetclass('F_REL') || B.hasNetclass('F_ESTOP') || B.hasNetclass('F_AUX')) && (!(A.hasNetclass('L') || A.hasNetclass('N')) && !A.hasNetclass('PE') && !(A.hasNetclass('F_REL') || A.hasNetclass('F_ESTOP') || A.hasNetclass('F_AUX'))))")
+	(constraint clearance (min 1.5mm))
+	(constraint creepage (min 3.2mm)))
+
+# -- contact channel against another channel: same as against SELV --------
+(rule "field_to_other_field"
+	(condition "(A.hasNetclass('F_REL') || A.hasNetclass('F_ESTOP') || A.hasNetclass('F_AUX')) && (B.hasNetclass('F_REL') || B.hasNetclass('F_ESTOP') || B.hasNetclass('F_AUX')) && !((A.hasNetclass('F_REL') && B.hasNetclass('F_REL')) || (A.hasNetclass('F_ESTOP') && B.hasNetclass('F_ESTOP')) || (A.hasNetclass('F_AUX') && B.hasNetclass('F_AUX')))")
+	(constraint clearance (min 1.5mm))
+	(constraint creepage (min 3.2mm)))
+
+# -- within one channel (C, NO, NC): 1.25 (60 V fault voltage) ------------
+(rule "field_same_channel"
+	(condition "(A.hasNetclass('F_REL') && B.hasNetclass('F_REL')) || (A.hasNetclass('F_ESTOP') && B.hasNetclass('F_ESTOP')) || (A.hasNetclass('F_AUX') && B.hasNetclass('F_AUX'))")
+	(constraint clearance (min 1.25mm))
+	(constraint creepage (min 1.25mm)))
+
+# -- mains copper: 2.0 mm to board edge, cut-outs and holes. Contact channels
+#    keep the default edge clearance, so the milled slots between the channels
+#    at J702 can sit next to the pads. Vias in mains and contact nets at least
+#    0.6 mm drill.
+(rule "mains_to_edge"
+	(condition "(A.hasNetclass('L') || A.hasNetclass('N'))")
+	(constraint edge_clearance (min 2.0mm)))
+
+(rule "mains_field_via_drill"
+	(condition "A.Type == 'Via' && ((A.hasNetclass('L') || A.hasNetclass('N')) || (A.hasNetclass('F_REL') || A.hasNetclass('F_ESTOP') || A.hasNetclass('F_AUX')))")
+	(constraint hole_size (min 0.6mm)))

@@ -1,8 +1,9 @@
 # Machine Node / RFID_BOX — Layoutregeln
 
 Breiten, Via-Größen, Domänen und Abstände. Die
-[Abstandsmatrix](#3-domänen-und-abstände) ist die verbindliche Quelle;
-`ECAD/IO_Board/IO_Board.kicad_dru` bildet sie ab.
+[Abstandsmatrizen](#3-domänen-und-abstände) sind die verbindliche Quelle;
+`ECAD/IO_Board/IO_Board.kicad_dru` und `ECAD/IO_Board_24V/IO_Board_24V.kicad_dru`
+bilden sie ab.
 
 Was das Gerät ist und tut, steht in der [README](README.md), die
 Fehlerbetrachtung in [FMEA.md](FMEA.md).
@@ -42,16 +43,17 @@ gespeist. Die ISO-Insel gehört trotz 3,3-V-Pegeln zur Primärseite.
 | Klasse | Netze | Breite 230V / 24V | Vias | Board |
 |---|---|---:|---|---|
 | **P:** Lastpfad | `PIN_L`, `PIN_N`, `PIN_FUSED_L`, `PIN_*_SWITCHED` | 4,0 mm Polygon | kein Lagenwechsel; unvermeidbar **5 × ⌀1,0 mm** | nur 230V |
-| **P:** PE | `PIN_PE` | 4,0 / 1,0 mm | wie Lastpfad | beide |
-| **P:** Eingang + Steuerzweig | `PIN_CTRL_L/N`, auf dem 24V-Board auch `PIN_L`, `PIN_N` | 0,6 mm | **1 × ⌀0,6 mm** | beide |
+| **P:** PE | `PIN_PE` | 4,0 / 2,0 mm | wie Lastpfad / **2 × ⌀0,6 mm** | beide |
+| **P:** Eingang | `PIN_L`, `PIN_N` (Klasse `230V_ext`) | 2,0 mm | **2 × ⌀0,6 mm** | nur 24V |
+| **P:** Steuerzweig | `PIN_CTRL_L/N` bzw. `PIN_L_CTRL*`, `PIN_N_CTRL` (Klasse `230V_int`) | 0,6 mm | **1 × ⌀0,6 mm** | beide |
 | **P:** ISO-Insel | `+3V3_ISO`, `GND_ISO`, `GND2_ISO`, UART, Shunt-Sense | 0,4 mm | **1 × ⌀0,3 mm** | nur 230V |
 | **P:** GND ISO-Insel | `GND_ISO` | eigene Massefläche | Stitching ⌀0,3 mm | nur 230V |
 | **S:** 24 V | `+24V` | 0,8 mm | **1 × ⌀0,6 mm** | beide |
 | **S:** 5 V | `+5V` | 1,0 / 1,3 mm | **2 × ⌀0,6 mm** | beide |
 | **S:** 3,3 V | `+3V3` | 0,5 mm | **1 × ⌀0,3 mm** | nur 230V |
-| **S:** Signale | Enable, `ISO_EN`, UART, Kabel zum RFID-Board | 0,3 mm | **1 × ⌀0,3 mm** | beide |
+| **S:** Signale | Enable, `ISO_EN`, UART, Kabel zum RFID-Board; auf dem 24V-Board Klasse `Signals` | 0,3 mm | **1 × ⌀0,3 mm** | beide |
 | **S:** GND | `GND` | Massefläche | Stitching ⌀0,3 mm, Raster ≤ 10 mm | beide |
-| **F:** Kontakt K2 | `C`, `NO`, `NC` | 0,5 mm | **1 × ⌀0,3 mm** | nur 24V |
+| **F:** Kontaktkanäle | `REL_*`, `ESTOP_*`, `AUX_*` (Klassen `F_REL`, `F_ESTOP`, `F_AUX`), 2,5 A über MF-RX250/72 | 2,0 mm | **2 × ⌀0,6 mm** | nur 24V |
 
 - Lastpfad als Polygon ohne Lagenwechsel; an unvermeidbaren Engstellen
   mindestens 2,65 mm, Bauteilpads ausgenommen.
@@ -63,10 +65,11 @@ gespeist. Die ISO-Insel gehört trotz 3,3-V-Pegeln zur Primärseite.
   weniger als 1 mm vom Pin**, 0603.
 - Entladekette an C300 aus drei Widerständen in Reihe, je mit Grenzspannung
   ≥ 150 V.
-- Keine ISO-Insel auf dem 24V-Board; der Relaistreiber ist auf beiden Boards
-  redundant aus Q301 und Q300 aufgebaut.
-- Die 8-mm-Barriere gilt auch auf dem 24V-Board, dort nur um Eingangsbereich
-  und U300 herum.
+- Keine ISO-Insel auf dem 24V-Board. Relaistreiber mit High- und Low-Side:
+  K300 (Q300/Q301), K700 (Q700/Q701), K701 (Q702/Q703). K702 (Aux) hat nur
+  den High-Side-Schalter Q704.
+- Die 8-mm-Barriere gilt auch auf dem 24V-Board, dort um Eingangsbereich und
+  U700 herum und zwischen Netzteil und Kontaktkanälen.
 - Die Abschnitte F302 → L300 und Shunt → Lastrelais tragen kein eigenes
   Netzlabel.
 
@@ -108,8 +111,10 @@ Lagen: **L1** Signal + Bauteile · **L2** GND durchgehend · **L3** Flächen
 
 ## 3. Domänen und Abstände
 
-Betrifft nur das I/O-Board; das RFID-Board liegt vollständig in SELV
+Betrifft nur die I/O-Boards; das RFID-Board liegt vollständig in SELV
 (0,2 mm durchgehend).
+
+### 3.1 I/O-Board 230V
 
 | Domäne | umfasst |
 |---|---|
@@ -173,3 +178,32 @@ im Regelsatz:
   die 3,0 mm, bei einem Typwechsel gegenprüfen.
 - Lötstopplack, Bestückungsdruck und Schutzlack zählen nicht zur
   Kriechstrecke.
+
+### 3.2 I/O-Board 24V
+
+| Domäne | umfasst |
+|---|---|
+| **L**, **N** | `PIN_L`, `PIN_N`, Steuerzweig bis U700 |
+| **PE** | `PIN_PE`, über C701/C702 (Y2) gekoppelt |
+| **F_x**, **F_y** | Kontaktkanäle `F_REL`, `F_ESTOP`, `F_AUX` an J702: x = derselbe Kanal, y = ein anderer. Betrieb 24 V, im Fehlerfall bis 60 V; gegeneinander und gegen Signals Basisisolierung für 300 V |
+| **Signals** | 24 V / 5 V, Logik, Relaistreiber, J701. Netze ohne Klasse (Default) bekommen dieselben Regeln |
+
+Normbasis wie 3.1. Abstandsmatrix in mm, ein Wert gilt für Luft- und
+Kriechstrecke, a/b = Luftstrecke a, Kriechstrecke b:
+
+| | L | N | PE | F_x | F_y | Signals |
+|---|---:|---:|---:|---:|---:|---:|
+| **L** | 0,5 | 3,0 | 3,0 | 8,0 | 8,0 | 8,0 |
+| **N** | | 0,5 | 3,0 | 8,0 | 8,0 | 8,0 |
+| **PE** | | | — | 8,0 | 8,0 | 0,2 |
+| **F_x** | | | | 1,25 | 1,5 / 3,2 | 1,5 / 3,2 |
+| **Signals** | | | | | | 0,2 |
+
+- Netzklassen werden im Schaltplan vergeben: gestrichelte Regelflächen um
+  die drei Kontaktkanäle und den Logikteil, Flags an den Netznetzen. Die
+  `.kicad_pro` enthält keine Muster.
+- `BLEEDER_MID` (R700–R702) zum Gegenpol 1,5 mm, über R703/F700 3,0 mm.
+- L/N ≥ 2,0 mm zur Kante; Vias in L, N und F_* mit ≥ 0,6 mm Bohrung.
+- Die 3,2 mm Kriechstrecke zwischen den Kanälen an J702 (Raster 3,5 mm)
+  erreichen Frässchlitze zwischen den Kanälen; sie werden im Layout gezeichnet,
+  nicht im Footprint. Der DRC rechnet die Schlitze bei der Kriechstrecke mit.

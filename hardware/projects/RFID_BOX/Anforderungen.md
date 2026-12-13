@@ -196,6 +196,21 @@ Messnetzteil aus, spart rund 33 € Bauteile und braucht keine 70 µm Kupfer.
 | E6 | Ein normaler Stopp beendet die Arbeitsfreigabe und startet bei Bedarf eine Nachlaufsequenz. | Der Stopp wird sofort als `STOPPED` angezeigt und löst, falls ein E-Stop Extension Board bestückt ist, sofort dessen Notaus-Kontakt aus. Die eigentliche Versorgung (Schaltausgang des I/O-Boards) wird **nicht** hart und sofort getrennt, sondern erst nach Ablauf der je Maschinenprofil konfigurierten Nachlaufzeit abgeschaltet — auch nicht durch den Stopp-Taster. Beispiele: Laser-Abluft 60 Sekunden, Bremse 10 Sekunden für FKS. Ein vorzeitiges hartes Abschalten der Versorgung kann die Maschine an einer eigenen kontrollierten Bremsung hindern und zu Schäden führen. |
 | E7 | Kommunikationsverlust hat ein definiertes, konfigurierbares Verhalten. | Eine laufende Freigabe darf je nach Maschinenprofil und Timeout weiterlaufen; eine neue Freigabe ohne Serverbestätigung ist nie möglich. |
 
+Stand des I/O-Boards 24V: drei potentialfreie Kontaktkanäle an J702,
+**Schütz** (C/NO), **Notaus** (C/NO) und **Aux** (C/NO/NC). Je Kanal ein PTC
+mit 2,5 A Haltestrom und 72 V DC, Betrieb 24 V, im Fehlerfall bis 60 V. Die
+Kanäle sind gegeneinander und gegen die Gerätesteuerung für 300 V isoliert.
+Der Notaus-Kanal hat keinen TVS, damit kein Einzelfehler die Schleife
+überbrückt (siehe [FMEA.md](FMEA.md)).
+
+> **Offen (I/O-Board 24V):**
+> - **E4 / BR1:** Die Anforderung nennt 100 mA, die Kanäle sind auf 2,5 A
+>   ausgelegt. Welcher Wert gilt und auf dem Typenschild steht, ist nicht
+>   entschieden.
+> - **Notaus:** Das Notaus-Relais sitzt als Kanal auf dem I/O-Board 24V,
+>   diese Anforderungen sehen es auf dem E-Stop Extension Board vor (BR1–BR3).
+>   Wo es hingehört, ist nicht entschieden.
+
 Die früheren NAMUR-Ausgänge (vormals E8) sind kein Bestandteil des I/O-Boards
 mehr; sie sind eine Bestückvariante des optionalen **Extension Board**, siehe
 Abschnitt "Extension Board (optional)".

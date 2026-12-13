@@ -1,6 +1,6 @@
 # Pinbelegung ESP32-S3 (IC100)
 
-Stand 2026-12-12, abgeglichen mit `ECAD/RFID_Board/*.kicad_sch` und J302 des I/O-Boards 230V.
+Stand 2026-12-13, abgeglichen mit `ECAD/RFID_Board/*.kicad_sch`, J302 des I/O-Boards 230V und J701 des I/O-Boards 24V.
 
 ## Belegung
 
@@ -13,14 +13,14 @@ R = rechts (27–41), Antenne oben. Stand: ✓ = verdrahtet.
 | 2 | L | — | +3V3 | — | | ✓ |
 | 3 | L | — | EN | in | Reset, R100 10 kΩ / C101 1 µF, SW100 | ✓ |
 | 4 | L | 4 | V24_SENSE | analog | J102.12, ADC1_CH3, C107 100 nF | ✓ |
-| 5 | L | 5 | relay_en_LS | out | J102.11, K300 Low-Side (Q301) | ✓ |
-| 6 | L | 6 | aux_en | out | J102.10, 230V: unbeschaltet, 24V: Aux-Relais | ✓ |
+| 5 | L | 5 | relay_en_LS | out | J102.11, 230V: K300 Low-Side (Q301), 24V: K700 Low-Side (Q701) | ✓ |
+| 6 | L | 6 | aux_en | out | J102.10, 230V: unbeschaltet, 24V: K702 High-Side (Q707 → Q704) | ✓ |
 | 7 | L | 7 | 3V3_IO_SENSE | analog | J102.9, ADC1_CH6, C105 100 nF | ✓ |
-| 8 | L | 15 | UART_MCP2MCU/estop_en_LS | in / out | J102.8, 230V: UART1 RX ← U301, 24V: Notaus-Relais Low-Side | ✓ |
+| 8 | L | 15 | UART_MCP2MCU/estop_en_LS | in / out | J102.8, 230V: UART1 RX ← U301, 24V: K701 Low-Side (Q703) | ✓ |
 | 9 | L | 16 | UART_MCU2MCP | out | J102.7, UART1 TX → U301 | ✓ |
-| 10 | L | 17 | ISO_EN/estop_en_HS | out | J102.6, 230V: Versorgung Messinsel, 24V: Notaus-Relais High-Side | ✓ |
-| 11 | L | 18 | BOARD_ID | i/o | J102.5, AT21CS01 auf dem I/O-Board; HIGH-Glitch beim Einschalten | ✓ |
-| 12 | L | 8 | relay_en_HS | out | J102.2, K300 High-Side (Q302 → Q300) | ✓ |
+| 10 | L | 17 | ISO_EN/estop_en_HS | out | J102.6, 230V: Versorgung Messinsel, 24V: K701 High-Side (Q706 → Q702) | ✓ |
+| 11 | L | 18 | BOARD_ID | i/o | J102.5, AT21CS01 auf dem I/O-Board (IC300 bzw. IC700); HIGH-Glitch beim Einschalten | ✓ |
+| 12 | L | 8 | relay_en_HS | out | J102.2, 230V: K300 High-Side (Q302 → Q300), 24V: K700 High-Side (Q705 → Q700) | ✓ |
 | 13 | L | 19 | ESP_USB_D- | — | J400 über D400 | ✓ |
 | 14 | L | 20 | ESP_USB_D+ | — | J400 über D400 | ✓ |
 | 15 | U | 3 | LCD_RST# | out | M500.6; Strapping (JTAG-Quelle, nur per eFuse aktiv) | ✓ |
@@ -50,26 +50,38 @@ R = rechts (27–41), Antenne oben. Stand: ✓ = verdrahtet.
 
 ## Kabelstecker J102 (RFID-Board)
 
-FFC 1,0 mm, 14-polig (SFW14S-2STE1LF). J302 auf dem I/O-Board ist gespiegelt belegt:
-J302-Pin = 15 − J102-Pin.
+FFC 1,0 mm, 14-polig (SFW14S-2STE1LF). J302 (230V) und J701 (24V) sind gespiegelt belegt:
+J302-/J701-Pin = 15 − J102-Pin.
 
-| J102 | RFID (GPIO) | J302 | I/O-Board 230V | I/O-Board 24V (geplant) |
+| J102 | RFID (GPIO) | J302/J701 | I/O-Board 230V | I/O-Board 24V |
 |---|---|---|---|---|
 | 1, 14 | GND | 14, 1 | GND | GND |
-| 2 | relay_en_HS (8) | 13 | K300 High-Side | Schütz-Relais High-Side |
+| 2 | relay_en_HS (8) | 13 | K300 High-Side | K700 High-Side (Schütz) |
 | 3, 4 | +5V_IO (über D100 auf +5V) | 12, 11 | +5V | +5V |
-| 5 | BOARD_ID (18) | 10 | IC300 AT21CS01 | AT21CS01 |
-| 6 | ISO_EN/estop_en_HS (17) | 9 | ISO_EN Messinsel | Notaus-Relais High-Side |
+| 5 | BOARD_ID (18) | 10 | IC300 AT21CS01 | IC700 AT21CS01 |
+| 6 | ISO_EN/estop_en_HS (17) | 9 | ISO_EN Messinsel | K701 High-Side (Notaus) |
 | 7 | UART_MCU2MCP (16) | 8 | UART TX → U301 | unbeschaltet |
-| 8 | UART_MCP2MCU/estop_en_LS (15) | 7 | UART RX ← U301 | Notaus-Relais Low-Side |
-| 9 | 3V3_IO_SENSE (7) | 6 | Teiler, 1,65 V | 10 kΩ Pulldown, 0 V |
-| 10 | aux_en (6) | 5 | unbeschaltet | Aux-Relais Low-Side |
-| 11 | relay_en_LS (5) | 4 | K300 Low-Side | Schütz-Relais Low-Side |
+| 8 | UART_MCP2MCU/estop_en_LS (15) | 7 | UART RX ← U301 | K701 Low-Side (Notaus) |
+| 9 | 3V3_IO_SENSE (7) | 6 | Teiler, 1,65 V | R729 5,1 kΩ Pulldown, 0 V |
+| 10 | aux_en (6) | 5 | unbeschaltet | K702 High-Side (Aux) |
+| 11 | relay_en_LS (5) | 4 | K300 Low-Side | K700 Low-Side (Schütz) |
 | 12 | V24_SENSE (4) | 3 | Teiler | Teiler |
 | 13 | +24V (Tasterbeleuchtung) | 2 | +24V | +24V |
 
 Teiler auf dem I/O-Board 230V: V24_SENSE R314 47 kΩ / R315 5,1 kΩ (24 V → 2,35 V),
 3V3_IO_SENSE R318 / R319 je 10 kΩ (3,3 V → 1,65 V).
+
+Auf dem I/O-Board 24V: V24_SENSE R704 47 kΩ / R705 5,1 kΩ, 3V3_IO_SENSE nur R729
+5,1 kΩ nach GND (0 V).
+
+Status-LEDs auf dem I/O-Board 24V, alle an +24 V:
+
+| LED | leuchtet, wenn | Ansteuerung |
+|---|---|---|
+| D709 Rot | K700 High-Side durchgeschaltet | Q708 über Teiler R726/R708/R727 an `Coil_RELp` |
+| D709 Grün | K700 Low-Side angesteuert | Q709 am Gate von Q701 (`Coil_RELn_en`) |
+| D708 Grün | Spule K701 bestromt | über R723 parallel zur Spule |
+| D707 Blau | K702 High-Side durchgeschaltet | über R724 an `Coil_AUXp` |
 
 Am Bus BOARD_ID hängt immer genau ein AT21CS01, der des angeschlossenen I/O-Boards.
 

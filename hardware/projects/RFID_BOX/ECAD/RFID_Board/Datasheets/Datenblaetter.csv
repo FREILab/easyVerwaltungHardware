@@ -1,0 +1,50 @@
+Datei;Referenzen;Wert;Hersteller;MPN;Symbol;Bibliothek;Quelle;SHA256;Hinweis
+06031U470FAT2A.pdf;;;KYOCERA AVX;06031U470FAT2A;C_47pF_0603_100V;alternates.json;https://datasheets.kyocera-avx.com/KGQ-Series.pdf;a83b64fbf41db99f;Alternative
+0603B104K101CT.pdf;;;Walsin Technology Corporation;0603B104K101CT;C_100nF_0603_100V;alternates.json;https://www.passivecomponent.com/wp-content/uploads/datasheet/WTC_MLCC_General_Purpose.pdf;772716c3f5223024;Alternative
+10-14-A-0076-C-4-08-4-T.pdf;W100;10-14-A-0076-C-4-08-4-T;GCT;10-14-A-0076-C-4-08-4-T;W_Cable_FFC_14P_76mm;0_Connector;https://www.mouser.com/datasheet/3/1507/1/gct_flat_flex_cable.pdf;9d9fa4885ffb7eb9;
+2N7002NXAKR.pdf;Q500;2N7002NXAKR;Nexperia USA Inc.;2N7002NXAKR;Q_NMOS_2N7002NXAKR;0_Transistor;https://assets.nexperia.com/documents/data-sheet/2N7002NXAK.pdf;b254d5b7627c1e29;
+435151014824.pdf;SW100;435151014824;Würth Elektronik;435151014824;SW_Tact_435151014824;0_Switch;https://www.we-online.com/catalog/datasheet/435151014824.pdf;e8071d984e8edee7;
+742792040.pdf;FB200,FB201;600R@100MHz;Würth Elektronik;742792040;L_Ferrite_742792040;0_Ferrite;https://www.we-online.com/components/products/datasheet/742792040.pdf;1fd3ea91cbf98e8d;
+885012006052.pdf;C200,C201;15pF;Würth Elektronik;885012006052;C_15pF_0603_50V;0_Capacitor_C0G;https://www.we-online.com/components/products/datasheet/885012006052.pdf;e25f62e5aa47d847;
+885012206120.pdf;C103,C105,C107,C109,C203,C206,C208,C211,C300,C301,C302,C303,C304,C305,C306,C307,C501,C600,C601,C602;100nF;Würth Elektronik;885012206120;C_100nF_0603_100V;0_Capacitor_X7R;https://www.we-online.com/catalog/datasheet/885012206120.pdf;01e814f5f8f03861;
+885342208024.pdf;C400;1nF;Würth Elektronik;885342208024;C_1nF_1206_2kV;0_Capacitor_X7R;https://www.we-online.com/components/products/datasheet/885342208024.pdf;0a1e8d34d4a98f32;
+AC0603FR-7W5K1L.pdf;;;YAGEO;AC0603FR-7W5K1L;R_5k1_0603;alternates.json;https://yageogroup.com/content/datasheet/asset/file/PYU-AC_51_ROHS_L;dc6648aefe53a866;Alternative
+CC0805KFX7R6BB106.pdf;C106,C108;10uF;YAGEO;CC0805KFX7R6BB106;C_10uF_0805_10V;0_Capacitor_X7R;https://www.mouser.de/datasheet/3/508/1/UPY_GPHC_X7R_6_3V_TO_250V.pdf;3aa10c5d01fbea28;
+CLRC66303HNY.pdf;IC200;CLRC66303HNY;NXP USA Inc.;CLRC66303HNY;IC_CLRC66303HNY;0_IC;https://www.mouser.de/datasheet/3/118/1/CLRC663.pdf;efbd0c263b4aebe5;
+ESP32-S3-WROOM-1-N16R8.pdf;IC100;ESP32-S3-WROOM-1-N16R8;Espressif Systems;ESP32-S3-WROOM-1-N16R8;IC_ESP32-S3-WROOM-1-N16R8;0_IC;https://www.mouser.de/datasheet/3/1574/1/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf;6d089b58a83e5f50;
+FH12-14S-0.5SH55.pdf;M500;ER-TFT020-3;Hirose Electric Co Ltd;FH12-14S-0.5SH(55);LCD_ER-TFT020-3;0_LCD;https://www.mouser.com/datasheet/3/731/1/FH12_14S_0.5SH_55__CL0586_0533_0_55_2DDrawing_0000987484.pdf;ea9006ff08fa4b8e;
+GCM1885C2A102JA16D.pdf;C207,C209;1nF;Murata Electronics;GCM1885C2A102JA16D;C_1nF_0603_100V;0_Capacitor_C0G;https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A102JA16-01A-EN_PDF_CERAMICCAPACITORSMD;806c5bc0bd35396a;
+GCM1885C2A121FA16J.pdf;C212,C213,C217,C218;120pF;Murata Electronics;GCM1885C2A121FA16J;C_120pF_0603_100V;0_Capacitor_C0G;https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A121FA16-01A-EN_PDF_CERAMICCAPACITORSMD;29dfda3096a5c55f;
+GCM1885C2A121FA16J.pdf;C219,C220;DNP;Murata Electronics;GCM1885C2A121FA16J;C_120pF_0603_100V;0_Capacitor_C0G;https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A121FA16-01A-EN_PDF_CERAMICCAPACITORSMD;29dfda3096a5c55f;
+GCM1885C2A470FA16D.pdf;C215,C216;47pF;Murata Electronics;GCM1885C2A470FA16D;C_47pF_0603_100V;0_Capacitor_C0G;https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A470FA16-01A-EN_PDF_CERAMICCAPACITORSMD;c183741d2c35f8af;
+GRM188R71E474KA12D.pdf;C202,C204;470nF;Murata Electronics;GRM188R71E474KA12D;C_470nF_0603_25V;0_Capacitor_X7R;https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM188R71E474KA12-01A-EN_PDF_CERAMICCAPACITORSMD;13255ca9b7e9c53e;
+GRM188Z71C225KE43J.pdf;C214;2.2uF;Murata Electronics;GRM188Z71C225KE43J;C_2.2uF_0603_16V;0_Capacitor_X7R;https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM188Z71C225KE43-01A-EN_PDF_CERAMICCAPACITORSMD;ce90066463c473d4;
+GRM21BR61A226ME51K.pdf;C100,C102;22uF;Murata Electronics;GRM21BR61A226ME51K;C_22uF_0805_10V;0_Capacitor_X7R;https://www.mouser.com/datasheet/3/76/1/GRM21BR61A226ME51_01A.pdf;0fad7940ad4f8830;
+GRM31CR71E106KA12L.pdf;C210;10uF;Murata Electronics;GRM31CR71E106KA12L;C_10uF_1206_25V;0_Capacitor_X7R;https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM31CR71E106KA12-01CA-EN_PDF_CERAMICCAPACITORSMD;af72f404daeb7e8a;
+IN-PI20TATPRPGPB.pdf;D300,D301,D302,D303,D304,D305,D306,D307;IN-PI20TATPRPGPB;Inolux;IN-PI20TATPRPGPB;LED_IN-PI20TATPRPGPB;0_LED;https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI20TAT(X)R(X)G(X)B_v1.0.pdf;9d54d320c0492b73;
+JST_eKR.pdf;W600;A06KR06KR26E203A;JST Sales America Inc.;A06KR06KR26E203A;W_Cable_JST_PH_6P_203mm;0_Connector;https://www.jst-mfg.com/product/pdf/eng/eKR.pdf;cc604ed1613b9e26;
+JST_ePH.pdf;J600,J601;1x06 JST PH;JST Sales America Inc.;S6B-PH-SM4-TB(LF)(SN);J_01x06_S6B-PH-SM4-TB;0_Connector;https://www.jst-mfg.com/product/pdf/eng/ePH.pdf;447624f4f2f7d37c;
+LQW18CNR47J0HD.pdf;L200,L201;470nH;Murata Electronics;LQW18CNR47J0HD;L_470nH_0603;0_Inductor;https://pim.murata.com/asset/pim4/inductor/JELF243A-9159_PDF_INDUCTOR;4642435681e34abe;
+MSASL21GBB5226MTNA01.pdf;;;Taiyo Yuden;MSASL21GBB5226MTNA01;C_22uF_0805_10V;alternates.json;https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5731/MSR01_e.pdf;d78d596020626ffe;Alternative
+PST1240P02.pdf;BZ100;Piezo;TDK;PST1240P02;BZ_PST1240P02;0_Buzzer;https://product.tdk.com/system/files/dam/doc/product/sw_piezo/sw_piezo/piezo-buzzer/catalog/piezoelectronic_buzzer_pst_en.pdf;3fad766e7f9e219f;
+SFW14S-2STE1LF.pdf;J102;1x14;Amphenol ICC (FCI);SFW14S-2STE1LF;J_01x14_SFW14S-2STE1LF;0_Connector;https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/flex/flexconnectors_100mm_sfw_s.pdf;5f5d6e94ae9c8d5f;
+SFW14S-2STE1LF__Drawing.pdf;J102;1x14;Amphenol ICC (FCI);SFW14S-2STE1LF;J_01x14_SFW14S-2STE1LF;0_Connector;;996320bfd385b5a0;Zusatzdokument
+SFW14S-2STE1LF__Product-Spec.pdf;J102;1x14;Amphenol ICC (FCI);SFW14S-2STE1LF;J_01x14_SFW14S-2STE1LF;0_Connector;;26327c557fad6c3f;Zusatzdokument
+SFW14S-2STE1LF__sc-sfws03.pdf;J102;1x14;Amphenol ICC (FCI);SFW14S-2STE1LF;J_01x14_SFW14S-2STE1LF;0_Connector;;de25f01743f75adb;Zusatzdokument
+SN74AHCT125DR.pdf;IC101;SN74AHCT125DR;Texas Instruments;SN74AHCT125DR;IC_SN74AHCT125DR;0_IC;https://www.ti.com/lit/gpn/sn74ahct125;70f4346e34d9215e;
+STPS1L30A.pdf;D100,D401;STPS1L30A;STMicroelectronics;STPS1L30A;D_STPS1L30A;0_Diode_Schottky;https://www.st.com/content/ccc/resource/technical/document/datasheet/d4/83/f4/ff/dc/cc/48/7f/CD00001323.pdf/files/CD00001323.pdf/jcr:content/translations/en.CD00001323.pdf;ac7653f5bb9ad4aa;
+TDK_mlcc_automotive_general_en.pdf;C101,C205,C500,C502;1uF;TDK;CGA3E1X7R1C105K080AC;C_1uF_0603_16V;0_Capacitor_X7R;https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_general_en.pdf;a2317a03a37282da;
+TLV1117LV33DCYR.pdf;IC102;TLV1117LV33DCYR;Texas Instruments;TLV1117LV33DCYR;IC_TLV1117LV33DCYR;0_IC;https://www.ti.com/lit/gpn/tlv1117lv;84091b2a9521014c;
+TPL7407LPWR.pdf;IC600;TPL7407LPWR;Texas Instruments;TPL7407LPWR;IC_TPL7407LPWR;0_IC;https://www.ti.com/lit/gpn/tpl7407l;8d610edc083388a9;
+TPSMF4L5.0A.pdf;D402;TPSMF4L5.0A;Littelfuse Inc.;TPSMF4L5.0A;D_TVS_TPSMF4L5.0A;0_Diode;https://www.littelfuse.com/assetdocs/littelfuse-tvs-diode-tpsmf4l-datasheet?assetguid=e2e8d778-2620-4550-a19f-3e19d7fb4953;8030aab12dd157a7;
+USB4120-03-C.pdf;J400;USB-C;GCT;USB4120-03-C;J_USB_C_USB4120-03-C;0_Connector;https://gct.co/files/specs/usb4120-spec.pdf;816ea8c0b1db0e02;
+USBLC6-2SC6Y.pdf;D400;USBLC6;STMicroelectronics;USBLC6-2SC6Y;D_USBLC6-2SC6Y;0_Diode;https://www.st.com/resource/en/datasheet/usblc6-2sc6y.pdf;c0352261dede2dc3;
+Vishay_crcwce3.pdf;R202,R203;0R;Vishay Dale;CRCW06030000Z0EBC;R_0R_0603;0_Resistor_1%;https://www.vishay.com/docs/28773/crcwce3.pdf;7071b1a94ab823cc;
+Vishay_crcwce3.pdf;R100,R101,R102,R200,R201,R500,R600,R601,R602,R603,R604,R605,R606;10k;Vishay Dale;CRCW060310K0FKEAC;R_10k_0603;0_Resistor_1%;https://www.vishay.com/docs/28773/crcwce3.pdf;7071b1a94ab823cc;
+Vishay_crcwce3.pdf;R206,R207;12k;Vishay Dale;CRCW060312K0FKEAC;R_12k_0603;0_Resistor_1%;https://www.vishay.com/docs/28773/crcwce3.pdf;7071b1a94ab823cc;
+Vishay_crcwce3.pdf;R103,R104,R105,R106,R204,R205;1k;Vishay Dale;CRCW06031K00FKEAC;R_1k_0603;0_Resistor_1%;https://www.vishay.com/docs/28773/crcwce3.pdf;7071b1a94ab823cc;
+Vishay_dcrcwe3.pdf;R404;1M;Vishay Dale;CRCW12061M00FKEA;R_1M_1206;0_Resistor_1%;https://www.vishay.com/docs/20035/dcrcwe3.pdf;7fd5597eb24d772d;
+Vishay_dcrcwe3.pdf;R208,R209;2R49;Vishay Dale;CRCW12062R49FKEA;R_2R49_1206;0_Resistor_1%;https://www.vishay.com/docs/20035/dcrcwe3.pdf;7fd5597eb24d772d;
+Vishay_dcrcwe3.pdf;R501;43R;Vishay Dale;CRCW080543R0FKEA;R_43R_0805;0_Resistor_1%;https://www.vishay.com/docs/20035/dcrcwe3.pdf;7fd5597eb24d772d;
+Vishay_dcrcwe3.pdf;R402,R403;5k1;Vishay Dale;CRCW06035K10FKEA;R_5k1_0603;0_Resistor_1%;https://www.vishay.com/docs/20035/dcrcwe3.pdf;7fd5597eb24d772d;
+XRCGB27M120F3M10R0.pdf;Y200;27.12MHz;Murata Electronics;XRCGB27M120F3M10R0;Y_27.12MHz;0_Crystal;https://pim.murata.com/asset/pim4/ceramicResonatorCrystalUnit/SPEC_XRCGB27M120F3M10R0_PDF_CERAMICRESONATORCRYSTALUNIT?lastModifiedDatetime=20250707192026;76d81ee5517ca12e;

@@ -1,0 +1,36 @@
+Datei;Referenzen;Wert;Hersteller;MPN;Symbol;Bibliothek;Quelle;SHA256;Hinweis
+150060BS75000.pdf;D707;Blue;Würth Elektronik;150060BS75000;LED_Blue_0603;0_LED;https://www.we-online.com/components/products/datasheet/150060BS75000.pdf;7e3fb6b7d4293096;
+150060GS75000.pdf;D708;Green;Würth Elektronik;150060GS75000;LED_Green_0603;0_LED;https://www.we-online.com/components/products/datasheet/150060GS75000.pdf;4e12ec7220fb4cb4;
+16MLSW030070070.pdf;MP700,MP701;M3 Nylon Washer 1.4mm;Essentra Components;16MLSW030070070;M_Washer_M3_Nylon;0_Mechanic;https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5686/16MLSW030070070.pdf;aa3a9e1368896012;
+2604-1103.pdf;J700;1x3 Screw Terminal;WAGO;2604-1103;J_WAGO_2604-1103;0_Connector;https://wago.priintcloud.com/datasheets/2604-1103/en/;966b1ff1a60adba2;
+2N7002NXAKR.pdf;Q701,Q703,Q705,Q706,Q707,Q708,Q709;2N7002NXAKR;Nexperia USA Inc.;2N7002NXAKR;Q_NMOS_2N7002NXAKR;0_Transistor;https://assets.nexperia.com/documents/data-sheet/2N7002NXAK.pdf;b254d5b7627c1e29;
+860010673012.pdf;C705;47uF;Wurth Elektronik;860010673012;C_Elko_47uF_50V;0_Capacitor_Elko;https://www.we-online.com/components/products/datasheet/860010673012.pdf;b1815e8ea2c31996;
+885012207128.pdf;C704;100nF;Würth Elektronik;885012207128;C_100nF_0805_100V;0_Capacitor_X7R;https://www.we-online.com/components/products/datasheet/885012207128.pdf;2c3b065ed369ae82;
+890334023023CS.pdf;C700;100nF;Wurth Elektronik;890334023023CS;C_X2_100nF_310VAC;0_Capacitor_other;https://www.we-online.com/components/products/datasheet/890334023023CS.pdf;a25eede8f8cf6267;
+890404123001CS.pdf;C703;1nF;Würth Elektronik;890404123001CS;C_Y2_1nF_300VAC;0_Capacitor_other;https://www.we-online.com/components/products/datasheet/890404123001CS.pdf;faf399d889379e07;
+AC0603FR-7W5K1L.pdf;;;YAGEO;AC0603FR-7W5K1L;R_5k1_0603;alternates.json;https://yageogroup.com/content/datasheet/asset/file/PYU-AC_51_ROHS_L;dc6648aefe53a866;Alternative
+AT21CS01-STUM10-T.pdf;IC700;AT21CS01-STUM10-T;Microchip Technology;AT21CS01-STUM10-T;IC_AT21CS01-STUM10-T;0_IC;https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/AT21CS01-AT21CS11-1-Kbit-Serial-EEPROM-Data-Sheet-DS20005857.pdf;704577264c3b6c60;
+B72210S0271K101.pdf;RV700;RVAR_B72210S0271K101;TDK (EPCOS);B72210S0271K101;RVAR_B72210S0271K101;0_Resistor_other;https://www.tdk-electronics.tdk.com/inf/70/db/var/SIOV_Leaded_StandarD.pdf?ref_disty=digikey;0f741b20f56ee3e3;
+BAS16LT1G.pdf;D700,D705,D706;BAS16LT1G;onsemi;BAS16LT1G;D_BAS16LT1G;0_Diode;https://www.onsemi.com/pub/Collateral/BAS16LT1-D.PDF;1cea9144891f6438;
+Bel_ds_cp_mrt_series.pdf;F700;500mA 250VAC;Bel Fuse;MRT 500-BULK;F_MRT_500-BULK;0_Fuse;https://www.mouser.com/datasheet/3/191/1/ds_cp_mrt_series.pdf;2008e6549b55f8f5;
+Bourns_SMBJ.pdf;D701,D702,D704;SMBJ64CA;Bourns Inc.;SMBJ64CA;D_TVS_SMBJ64CA;0_Diode;https://www.bourns.com/docs/Product-Datasheets/smbj.pdf;3303bff29fd46a97;
+BSS84AK215.pdf;Q700,Q702,Q704;BSS84AK;Nexperia USA Inc.;BSS84AK,215;Q_PMOS_BSS84AK;0_Transistor;https://assets.nexperia.com/documents/data-sheet/BSS84AK.pdf;69f7101be46592f4;
+CC0805KFX7R6BB106.pdf;C706;10uF;YAGEO;CC0805KFX7R6BB106;C_10uF_0805_10V;0_Capacitor_X7R;https://www.mouser.de/datasheet/3/508/1/UPY_GPHC_X7R_6_3V_TO_250V.pdf;3aa10c5d01fbea28;
+CRCW1206330KFKEAHP.pdf;R700,R701,R702;330k;Vishay Dale;CRCW1206330KFKEAHP;R_330k_1206;0_Resistor_1%;https://www.vishay.com/docs/20043/crcwhpe3.pdf;d0602851ec34164c;
+LTST-C19HE1WT.pdf;D709;RGB LED;Lite-On Inc.;LTST-C19HE1WT;LED_LTST-C19HE1WT;0_LED;https://www.mouser.com/datasheet/3/281/1/LTST_C19HE1WT.pdf;20ebfbde40938149;
+MEAN_IRM-10-SPEC.pdf;U700;IRM-10-24;MEAN WELL;IRM-10-24;IC_IRM-10-24;0_PowerSupply;https://www.meanwell.com/Upload/PDF/IRM-10/IRM-10-SPEC.PDF;1aab6b3049232881;
+MF-RX250_72.pdf;F701,F702,F703;2.5A 72VDC;Bourns Inc.;MF-RX250/72;F_MF-RX250;0_Fuse;https://www.bourns.com/docs/product-datasheets/mf-rx72.pdf;287b3dcfc4fcf678;
+Omron_G5Q.pdf;K700,K701,K702;K_G5Q-1_DC24;Aratas (Formerly Omron Components);G5Q-1 DC24;K_G5Q-1_DC24;0_Relay;https://www.mouser.com/datasheet/3/39/1/J155-E1.pdf;875fc237b74737ff;
+PR01000101009JA500.pdf;R703;10R;Vishay Beyschlag/Draloric/BC Components;PR01000101009JA500;R_PR01000101009JA500;0_Resistor_other;https://www.vishay.com/doc?28729;1b65216400497850;
+R-78K5.0-2.0.pdf;U701;R-78K5.0-2.0;Recom Power;R-78K5.0-2.0;IC_R-78K5.0-2.0;0_PowerSupply;https://recom-power.com/pdf/Innoline/R-78K-2.0.pdf;83c395920c13b7f9;
+RN102-1-02-3M0.pdf;L700;RN102-1-02-3M0;TE Connectivity Schaffner;RN102-1-02-3M0;L_CMC_RN102-1-02-3M0;0_Inductor;https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=RN_series&DocType=Data%20Sheet&DocLang=English&PartCntxt=816487-SF&DocFormat=pdf;e211ba11afd6c0f7;
+SFW14S-2STE1LF.pdf;J701;1x14;Amphenol ICC (FCI);SFW14S-2STE1LF;J_01x14_SFW14S-2STE1LF;0_Connector;https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/flex/flexconnectors_100mm_sfw_s.pdf;5f5d6e94ae9c8d5f;
+SFW14S-2STE1LF__Drawing.pdf;J701;1x14;Amphenol ICC (FCI);SFW14S-2STE1LF;J_01x14_SFW14S-2STE1LF;0_Connector;;996320bfd385b5a0;Zusatzdokument
+SFW14S-2STE1LF__Product-Spec.pdf;J701;1x14;Amphenol ICC (FCI);SFW14S-2STE1LF;J_01x14_SFW14S-2STE1LF;0_Connector;;26327c557fad6c3f;Zusatzdokument
+SFW14S-2STE1LF__sc-sfws03.pdf;J701;1x14;Amphenol ICC (FCI);SFW14S-2STE1LF;J_01x14_SFW14S-2STE1LF;0_Connector;;de25f01743f75adb;Zusatzdokument
+Vishay_crcwce3.pdf;R709,R710,R720,R721,R722;1k;Vishay Dale;CRCW06031K00FKEAC;R_1k_0603;0_Resistor_1%;https://www.vishay.com/docs/28773/crcwce3.pdf;7071b1a94ab823cc;
+Vishay_crcwce3.pdf;R704,R706,R707,R711,R712,R713,R714,R715,R716,R717,R718,R719,R726;47k;Vishay Dale;CRCW060347K0FKEAC;R_47k_0603;0_Resistor_1%;https://www.vishay.com/docs/28773/crcwce3.pdf;7071b1a94ab823cc;
+Vishay_crcwce3.pdf;R723,R724,R725,R728;5k1;Vishay Dale;CRCW08055K10FKEAC;R_5k1_0805;0_Resistor_1%;https://www.vishay.com/docs/28773/crcwce3.pdf;7071b1a94ab823cc;
+Vishay_dcrcwe3.pdf;R705,R708,R727,R729;5k1;Vishay Dale;CRCW06035K10FKEA;R_5k1_0603;0_Resistor_1%;https://www.vishay.com/docs/20035/dcrcwe3.pdf;7fd5597eb24d772d;
+VY2472M49Y5US63L7.pdf;C701,C702;4.7nF;Vishay BC Components;VY2472M49Y5US63L7;C_Y2_4.7nF_440VAC;0_Capacitor_other;https://www.vishay.com/docs/28535/vy2series.pdf;7ea9ed709b8e1b89;
+WAGO_2601-1107.pdf;J702;1x7 Terminal;WAGO Corporation;2601-1107;J_WAGO_2601-1107;0_Connector;https://www.mouser.com/datasheet/3/6203/1/WAGO_2601_1107en.pdf;ff5fb64d0fb5b737;

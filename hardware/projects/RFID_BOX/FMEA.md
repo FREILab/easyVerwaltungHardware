@@ -9,6 +9,8 @@ Neue Schaltungsteile werden gegen diese Tabelle geprüft, bevor sie ins
 Layout gehen — so steht es in der Sicherheitsleitlinie der
 [README](README.md).
 
+## I/O-Board 230V
+
 | Bauteil | Fehlerart | Auswirkung ohne Maßnahme | Maßnahme |
 |---|---|---|---|
 | C305/C308 (Y2) | Kurzschluss | Netzspannung auf PE → FI löst aus, Gerät und Maschine sind freigeschaltet | Y2-Klasse: für Netz gegen PE zugelassen (IEC 60384-14) und bauartbedingt offen versagend. Keine berührbaren Teile betroffen, da PE geerdet ist |
@@ -35,3 +37,22 @@ sie nur melden: K300 lässt sich dann nur extern freischalten. Ein zweites
 Lastrelais in Reihe wäre die Lösung, ist aber auf 100x100 mm nicht
 unterzubringen und steht zurück — wie der fehlende Hardware-Bypass am
 E-Stop-Relais (BR3).
+
+## I/O-Board 24V
+
+Netzeingang, Y2-Kondensatoren, Varistor und Steuerzweig entsprechen dem
+230V-Board (C701/C702 = C305/C308, C703 = C330, RV700 = RV300, F700/R703 =
+F302/R303); die Zeilen oben gelten sinngemäß. Zusätzlich:
+
+| Bauteil | Fehlerart | Auswirkung ohne Maßnahme | Maßnahme |
+|---|---|---|---|
+| D702, D704 (SMBJ64CA, über dem Schließer von K700/K702) | Kurzschluss | Kontakt dauerhaft überbrückt: Schütz bzw. Aux-Ausgang bleibt an, Firmware kann nicht abschalten | V_WM 64 V über Betrieb (24 V) und Fehlerfall (60 V); ein Kurzschluss setzt eine Überspannung über der Belastbarkeit voraus. Keine Erkennung auf dem Board. **Offen**, ob das als Restrisiko akzeptiert wird |
+| D701 (SMBJ64CA, über dem Öffner von K702) | Kurzschluss | Öffner dauerhaft geschlossen, Aux-NC-Ausgang schaltet nicht mehr | wie oben |
+| Notaus-Kanal K701 | TVS über dem Kontakt kurzgeschlossen | Notaus-Schleife dauerhaft überbrückt | **Kein TVS am Notaus-Kanal**, damit kein Einzelfehler die Schleife überbrückt. Schutz nur über PTC F702 |
+| F701–F703 (MF-RX250/72) | Kurzschluss oder Überlast im Feldkreis | Kontakt, Leiterbahn und Klemme überlastet | PTC je Kanal, 2,5 A Haltestrom, 72 V DC. Bahnen 2,0 mm |
+| Isolation Kontaktkanäle | Fremdspannung im Feldkreis (bis 60 V im Fehlerfall) | Übertritt in einen anderen Kanal oder auf die Logik | Basisisolierung für 300 V: 1,5 mm Luft / 3,2 mm Kriech zu Signals und zwischen den Kanälen, 8 mm zu L/N/PE; Frässchlitze an J702 |
+| Relaistreiber K700, K701 | ein Schalter durchlegiert | Relais bleibt angezogen | High- und Low-Side in Reihe (Q700/Q701, Q702/Q703) an getrennten GPIOs, wie K300 |
+| Relaistreiber K702 (Aux) | Q704 durchlegiert | Aux-Relais bleibt angezogen, nicht erkennbar | Nur der High-Side-Schalter Q704. **Akzeptiertes Restrisiko** (Entscheidung 2026-12-13) |
+| K702 (Aux) | Kontakt verschweißt | Aux-Ausgang bleibt aktiv, nicht erkennbar | **Akzeptiertes Restrisiko** (Entscheidung 2026-12-13) |
+| K700 (Schütz) | Kontakt verschweißt | Schütz-Ausgang bleibt aktiv, nicht erkennbar (keine Lastmessung auf dem 24V-Board) | **Akzeptiertes Restrisiko** (Entscheidung 2026-12-13). Rücklesung nicht möglich: keine freien Pins am B2B-Stecker, und ein erkannter Fehler könnte nichts abschalten |
+| K701 (Notaus) | Kontakt verschweißt | Notaus-Schleife bleibt geschlossen, nicht erkennbar. Widerspricht der bindenden Festlegung „Ein Einzelfehler darf nicht nach außen wirken“ ([README](README.md)) | **Akzeptiertes Restrisiko**, bewusst akzeptiert am 13.12.2026. Rücklesung nicht möglich: keine freien Pins am B2B-Stecker, und ein erkannter Fehler könnte nichts abschalten |

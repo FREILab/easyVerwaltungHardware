@@ -1,0 +1,47 @@
+Datei;Referenzen;Wert;Hersteller;MPN;Symbol;Bibliothek;Quelle;SHA256;Hinweis
+16MLSW030070070.pdf;MP300,MP301;M3 Nylon Washer 1.4mm;Essentra Components;16MLSW030070070;M_Washer_M3_Nylon;0_Mechanic;https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5686/16MLSW030070070.pdf;aa3a9e1368896012;
+2604-1103.pdf;J300,J301;1x3 Screw Terminal;WAGO;2604-1103;J_WAGO_2604-1103;0_Connector;https://wago.priintcloud.com/datasheets/2604-1103/en/;966b1ff1a60adba2;
+2N7002NXAKR.pdf;Q301,Q302;2N7002NXAKR;Nexperia USA Inc.;2N7002NXAKR;Q_NMOS_2N7002NXAKR;0_Transistor;https://assets.nexperia.com/documents/data-sheet/2N7002NXAK.pdf;b254d5b7627c1e29;
+5HT_10-R.pdf;F300;10A 250VAC;Bel Fuse Inc.;5HT 10-R;F_5HT_10-R;0_Fuse;https://www.mouser.com/datasheet/3/191/1/ds_cp_5ht_5htp_series.pdf;79848ac437a42ceb;
+696309001002.pdf;F301;F_696309001002;Wurth Elektronik;696309001002;F_696309001002;0_Mechanic;https://www.we-online.com/catalog/datasheet/696309001002.pdf?ki;44589f42e5105069;
+860010673012.pdf;C313;47uF;Wurth Elektronik;860010673012;C_Elko_47uF_50V;0_Capacitor_Elko;https://www.we-online.com/components/products/datasheet/860010673012.pdf;b1815e8ea2c31996;
+885012207128.pdf;C309;100nF;Würth Elektronik;885012207128;C_100nF_0805_100V;0_Capacitor_X7R;https://www.we-online.com/components/products/datasheet/885012207128.pdf;2c3b065ed369ae82;
+890334023023CS.pdf;C300;100nF;Wurth Elektronik;890334023023CS;C_X2_100nF_310VAC;0_Capacitor_other;https://www.we-online.com/components/products/datasheet/890334023023CS.pdf;a25eede8f8cf6267;
+890404123001CS.pdf;C330;1nF;Würth Elektronik;890404123001CS;C_Y2_1nF_300VAC;0_Capacitor_other;https://www.we-online.com/components/products/datasheet/890404123001CS.pdf;faf399d889379e07;
+AC0603FR-7W5K1L.pdf;;;YAGEO;AC0603FR-7W5K1L;R_5k1_0603;alternates.json;https://yageogroup.com/content/datasheet/asset/file/PYU-AC_51_ROHS_L;dc6648aefe53a866;Alternative
+AT21CS01-STUM10-T.pdf;IC300;AT21CS01-STUM10-T;Microchip Technology;AT21CS01-STUM10-T;IC_AT21CS01-STUM10-T;0_IC;https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/AT21CS01-AT21CS11-1-Kbit-Serial-EEPROM-Data-Sheet-DS20005857.pdf;704577264c3b6c60;
+B72210S0271K101.pdf;RV300;RVAR_B72210S0271K101;TDK (EPCOS);B72210S0271K101;RVAR_B72210S0271K101;0_Resistor_other;https://www.tdk-electronics.tdk.com/inf/70/db/var/SIOV_Leaded_StandarD.pdf?ref_disty=digikey;0f741b20f56ee3e3;
+BAS16LT1G.pdf;D300;BAS16LT1G;onsemi;BAS16LT1G;D_BAS16LT1G;0_Diode;https://www.onsemi.com/pub/Collateral/BAS16LT1-D.PDF;1cea9144891f6438;
+Bel_ds_cp_mrt_series.pdf;F302;500mA 250VAC;Bel Fuse;MRT 500-BULK;F_MRT_500-BULK;0_Fuse;https://www.mouser.com/datasheet/3/191/1/ds_cp_mrt_series.pdf;2008e6549b55f8f5;
+BLM15EX331SN1D.pdf;FB300,FB301,FB303,FB304;330R@100MHz;Murata Electronics;BLM15EX331SN1D;L_Ferrite_BLM15EX331SN1D;0_Ferrite;https://www.murata.com/en-us/products/productdata/8796750970910/ENFA0023.pdf;4c7b054d2606bdc9;
+BSS84AK215.pdf;Q300;BSS84AK;Nexperia USA Inc.;BSS84AK,215;Q_PMOS_BSS84AK;0_Transistor;https://assets.nexperia.com/documents/data-sheet/BSS84AK.pdf;69f7101be46592f4;
+CC0805KFX7R6BB106.pdf;C301,C302,C316,C317,C318,C323,C324,C326;10uF;YAGEO;CC0805KFX7R6BB106;C_10uF_0805_10V;0_Capacitor_X7R;https://www.mouser.de/datasheet/3/508/1/UPY_GPHC_X7R_6_3V_TO_250V.pdf;3aa10c5d01fbea28;
+CRCW1206330KFKEAHP.pdf;R300,R301,R302,R306,R308,R328;330k;Vishay Dale;CRCW1206330KFKEAHP;R_330k_1206;0_Resistor_1%;https://www.vishay.com/docs/20043/crcwhpe3.pdf;d0602851ec34164c;
+CSI2H-2512K-2L00G.pdf;R307;2mR;Bourns Inc.;CSI2H-2512K-2L00G;R_CSI2H-2512K-2L00G;0_Resistor_other;https://www.bourns.com/docs/Product-Datasheets/CSI2H-2512.pdf;0b86d7118e431d6f;
+GCM155R71H104KE02J.pdf;C327,C328,C329;100nF;Murata Electronics;GCM155R71H104KE02J;C_100nF_0402_50V;0_Capacitor_X7R;https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM155R71H104KE02-01A-EN_PDF_CERAMICCAPACITORSMD;1fde962935f54c93;
+GRM188R72A103KA01D.pdf;C306,C307,C310,C311,C312;10nF;Murata Electronics;GRM188R72A103KA01D;C_10nF_0603_100V;0_Capacitor_X7R;https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM188R72A103KA01-01A-EN_PDF_CERAMICCAPACITORSMD;8197b524a7abed1a;
+GRM188R72A103KA01D.pdf;;;Murata Electronics;GRM188R72A103KA01J;C_10nF_0603_100V;alternates.json;https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM188R72A103KA01-01A-EN_PDF_CERAMICCAPACITORSMD;8197b524a7abed1a;Alternative
+GRM2165C1H333JA01J.pdf;C319,C320,C321,C322;33nF;Murata Electronics;GRM2165C1H333JA01J;C_33nF_0805_50V;0_Capacitor_C0G;https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM2165C1H333JA01-01A-EN_PDF_CERAMICCAPACITORSMD;bb06a55b00d8452f;
+MCP39F511AT-E_MQ.pdf;U303;MCP39F511AT-E/MQ;Microchip Technology;MCP39F511AT-E/MQ;IC_MCP39F511A-E_MQ;0_IC;https://www.mouser.com/datasheet/3/282/1/MCP39F511A-Data-Sheet-20006044A.pdf;ffa42d2cb7cceac6;
+MEAN_IRM-10-SPEC.pdf;U300;IRM-10-24;MEAN WELL;IRM-10-24;IC_IRM-10-24;0_PowerSupply;https://www.meanwell.com/Upload/PDF/IRM-10/IRM-10-SPEC.PDF;1aab6b3049232881;
+MH2029-601Y.pdf;FB302,FB305;600R@100MHz;Bourns;MH2029-601Y;L_Ferrite_MH2029-601Y;0_Ferrite;https://www.mouser.com/datasheet/3/40/1/mh.pdf;f69bf75b28f61b1f;
+PR01000101009JA500.pdf;R303;10R;Vishay Beyschlag/Draloric/BC Components;PR01000101009JA500;R_PR01000101009JA500;0_Resistor_other;https://www.vishay.com/doc?28729;1b65216400497850;
+R-78K5.0-2.0.pdf;U302;R-78K5.0-2.0;Recom Power;R-78K5.0-2.0;IC_R-78K5.0-2.0;0_PowerSupply;https://recom-power.com/pdf/Innoline/R-78K-2.0.pdf;83c395920c13b7f9;
+RN102-1-02-3M0.pdf;L300;RN102-1-02-3M0;TE Connectivity Schaffner;RN102-1-02-3M0;L_CMC_RN102-1-02-3M0;0_Inductor;https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=RN_series&DocType=Data%20Sheet&DocLang=English&PartCntxt=816487-SF&DocFormat=pdf;e211ba11afd6c0f7;
+SFW14S-2STE1LF.pdf;J302;1x14;Amphenol ICC (FCI);SFW14S-2STE1LF;J_01x14_SFW14S-2STE1LF;0_Connector;https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/flex/flexconnectors_100mm_sfw_s.pdf;5f5d6e94ae9c8d5f;
+SFW14S-2STE1LF__Drawing.pdf;J302;1x14;Amphenol ICC (FCI);SFW14S-2STE1LF;J_01x14_SFW14S-2STE1LF;0_Connector;;996320bfd385b5a0;Zusatzdokument
+SFW14S-2STE1LF__Product-Spec.pdf;J302;1x14;Amphenol ICC (FCI);SFW14S-2STE1LF;J_01x14_SFW14S-2STE1LF;0_Connector;;26327c557fad6c3f;Zusatzdokument
+SFW14S-2STE1LF__sc-sfws03.pdf;J302;1x14;Amphenol ICC (FCI);SFW14S-2STE1LF;J_01x14_SFW14S-2STE1LF;0_Connector;;de25f01743f75adb;Zusatzdokument
+T92S11D12-24.pdf;K300;T92S11D12-24;TE Connectivity Potter & Brumfield;T92S11D12-24;K_T92S11D12-24;0_Relay;https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1308242_T92&DocType=DS&DocLang=English;6aa2559de6da5c24;
+TDK_mlcc_automotive_general_en.pdf;C303,C304,C314,C315,C325;1uF;TDK;CGA3E1X7R1C105K080AC;C_1uF_0603_16V;0_Capacitor_X7R;https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_general_en.pdf;a2317a03a37282da;
+TDK_mlcc_automotive_general_en.pdf;;;TDK;CGA4J2C0G1H333J125AA;C_33nF_0805_50V;alternates.json;https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_general_en.pdf;a2317a03a37282da;Alternative
+Texas_isow7721.pdf;U301;ISOW7721FDFMR;Texas Instruments;ISOW7721FDFMR;IC_ISOW7721FDFMR;0_IC;https://www.ti.com/lit/ds/symlink/isow7721.pdf;df236d2a09765149;
+TLV1117LV33DCYR.pdf;IC304;TLV1117LV33DCYR;Texas Instruments;TLV1117LV33DCYR;IC_TLV1117LV33DCYR;0_IC;https://www.ti.com/lit/gpn/tlv1117lv;84091b2a9521014c;
+Vishay_crcwce3.pdf;R325,R326;0R;Vishay Dale;CRCW06030000Z0EBC;R_0R_0603;0_Resistor_1%;https://www.vishay.com/docs/28773/crcwce3.pdf;7071b1a94ab823cc;
+Vishay_crcwce3.pdf;R318,R319;10k;Vishay Dale;CRCW060310K0FKEAC;R_10k_0603;0_Resistor_1%;https://www.vishay.com/docs/28773/crcwce3.pdf;7071b1a94ab823cc;
+Vishay_crcwce3.pdf;R305,R311,R312,R313,R317,R324;1k;Vishay Dale;CRCW06031K00FKEAC;R_1k_0603;0_Resistor_1%;https://www.vishay.com/docs/28773/crcwce3.pdf;7071b1a94ab823cc;
+Vishay_crcwce3.pdf;R309,R310,R323;2k;Vishay Dale;CRCW06032K00FKEAC;R_2k_0603;0_Resistor_1%;https://www.vishay.com/docs/28773/crcwce3.pdf;7071b1a94ab823cc;
+Vishay_crcwce3.pdf;R304,R314,R316,R320,R321,R322;47k;Vishay Dale;CRCW060347K0FKEAC;R_47k_0603;0_Resistor_1%;https://www.vishay.com/docs/28773/crcwce3.pdf;7071b1a94ab823cc;
+Vishay_dcrcwe3.pdf;R327;10R;Vishay Dale;CRCW060310R0FKEA;R_10R_0603;0_Resistor_1%;https://www.vishay.com/docs/20035/dcrcwe3.pdf;7fd5597eb24d772d;
+Vishay_dcrcwe3.pdf;R315;5k1;Vishay Dale;CRCW06035K10FKEA;R_5k1_0603;0_Resistor_1%;https://www.vishay.com/docs/20035/dcrcwe3.pdf;7fd5597eb24d772d;
+VY2472M49Y5US63L7.pdf;C305,C308;4.7nF;Vishay BC Components;VY2472M49Y5US63L7;C_Y2_4.7nF_440VAC;0_Capacitor_other;https://www.vishay.com/docs/28535/vy2series.pdf;7ea9ed709b8e1b89;
