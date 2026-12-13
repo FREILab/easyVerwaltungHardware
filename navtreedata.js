@@ -36,7 +36,7 @@ var NAVTREE =
       [ "Repository-Struktur", "md_README.html#autotoc_md9", null ],
       [ "Branches", "md_README.html#autotoc_md11", null ],
       [ "Einrichtung", "md_README.html#autotoc_md13", [
-        [ "Voraussetzungen (Firmware)", "md_README.html#autotoc_md14", null ],
+        [ "Werkzeuge", "md_README.html#autotoc_md14", null ],
         [ "Credentials", "md_README.html#autotoc_md15", null ]
       ] ]
     ] ]
