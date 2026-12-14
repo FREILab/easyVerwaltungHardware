@@ -1,7 +1,7 @@
 Datei;Referenzen;Wert;Hersteller;MPN;Symbol;Bibliothek;Quelle;SHA256;Hinweis
 150060BS75000.pdf;D707;Blue;Würth Elektronik;150060BS75000;LED_Blue_0603;0_LED;https://www.we-online.com/components/products/datasheet/150060BS75000.pdf;7e3fb6b7d4293096;
 150060GS75000.pdf;D708;Green;Würth Elektronik;150060GS75000;LED_Green_0603;0_LED;https://www.we-online.com/components/products/datasheet/150060GS75000.pdf;4e12ec7220fb4cb4;
-16MLSW030070070.pdf;MP700,MP701;M3 Nylon Washer 1.4mm;Essentra Components;16MLSW030070070;M_Washer_M3_Nylon;0_Mechanic;https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5686/16MLSW030070070.pdf;aa3a9e1368896012;
+16MLSW030070070.pdf;MP700;M3 Nylon Washer 1.4mm;Essentra Components;16MLSW030070070;M_Washer_M3_Nylon;0_Mechanic;https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5686/16MLSW030070070.pdf;aa3a9e1368896012;
 2604-1103.pdf;J700;1x3 Screw Terminal;WAGO;2604-1103;J_WAGO_2604-1103;0_Connector;https://wago.priintcloud.com/datasheets/2604-1103/en/;966b1ff1a60adba2;
 2N7002NXAKR.pdf;Q701,Q703,Q705,Q706,Q707,Q708,Q709;2N7002NXAKR;Nexperia USA Inc.;2N7002NXAKR;Q_NMOS_2N7002NXAKR;0_Transistor;https://assets.nexperia.com/documents/data-sheet/2N7002NXAK.pdf;b254d5b7627c1e29;
 860010673012.pdf;C705;47uF;Wurth Elektronik;860010673012;C_Elko_47uF_50V;0_Capacitor_Elko;https://www.we-online.com/components/products/datasheet/860010673012.pdf;b1815e8ea2c31996;
@@ -19,7 +19,8 @@ CC0805KFX7R6BB106.pdf;C706;10uF;YAGEO;CC0805KFX7R6BB106;C_10uF_0805_10V;0_Capaci
 CRCW1206330KFKEAHP.pdf;R700,R701,R702;330k;Vishay Dale;CRCW1206330KFKEAHP;R_330k_1206;0_Resistor_1%;https://www.vishay.com/docs/20043/crcwhpe3.pdf;d0602851ec34164c;
 LTST-C19HE1WT.pdf;D709;RGB LED;Lite-On Inc.;LTST-C19HE1WT;LED_LTST-C19HE1WT;0_LED;https://www.mouser.com/datasheet/3/281/1/LTST_C19HE1WT.pdf;20ebfbde40938149;
 MEAN_IRM-10-SPEC.pdf;U700;IRM-10-24;MEAN WELL;IRM-10-24;IC_IRM-10-24;0_PowerSupply;https://www.meanwell.com/Upload/PDF/IRM-10/IRM-10-SPEC.PDF;1aab6b3049232881;
-MF-RX250_72.pdf;F701,F702,F703;2.5A 72VDC;Bourns Inc.;MF-RX250/72;F_MF-RX250;0_Fuse;https://www.bourns.com/docs/product-datasheets/mf-rx72.pdf;287b3dcfc4fcf678;
+MF-RX250_72.pdf;F702;0.25A 72VDC;Bourns Inc.;MF-RX025/72;F_MF-RX025;0_Fuse;https://www.bourns.com/docs/product-datasheets/mf-rx72.pdf;287b3dcfc4fcf678;
+MF-RX250_72.pdf;F701,F703;2.5A 72VDC;Bourns Inc.;MF-RX250/72;F_MF-RX250;0_Fuse;https://www.bourns.com/docs/product-datasheets/mf-rx72.pdf;287b3dcfc4fcf678;
 Omron_G5Q.pdf;K700,K701,K702;K_G5Q-1_DC24;Aratas (Formerly Omron Components);G5Q-1 DC24;K_G5Q-1_DC24;0_Relay;https://www.mouser.com/datasheet/3/39/1/J155-E1.pdf;875fc237b74737ff;
 PR01000101009JA500.pdf;R703;10R;Vishay Beyschlag/Draloric/BC Components;PR01000101009JA500;R_PR01000101009JA500;0_Resistor_other;https://www.vishay.com/doc?28729;1b65216400497850;
 R-78K5.0-2.0.pdf;U701;R-78K5.0-2.0;Recom Power;R-78K5.0-2.0;IC_R-78K5.0-2.0;0_PowerSupply;https://recom-power.com/pdf/Innoline/R-78K-2.0.pdf;83c395920c13b7f9;

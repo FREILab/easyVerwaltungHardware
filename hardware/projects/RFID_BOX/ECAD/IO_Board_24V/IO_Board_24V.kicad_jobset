@@ -27,7 +27,7 @@
       "description": "BOM",
       "settings": {
         "description": "",
-        "output_filename": "${PROJECTNAME}.csv",
+        "output_filename": "${PROJECTNAME}_BOM.csv",
         "field_delimiter": ",",
         "string_delimiter": "\"",
         "ref_delimiter": ",",
@@ -309,6 +309,88 @@
         "gerber_precision": 6,
         "report_filename": ""
       }
+    },
+    {
+      "id": "6e7d2ba5-8997-5920-8b89-2234e165abb3",
+      "type": "pcb_export_pdf",
+      "description": "Bestueckungsplan",
+      "settings": {
+        "description": "",
+        "output_filename": "${PROJECTNAME}_Bestueckungsplan.pdf",
+        "layers": [
+          "F.Fab",
+          "B.Fab"
+        ],
+        "layers_to_include_on_all_layers": [
+          "Edge.Cuts"
+        ],
+        "mirror": false,
+        "black_and_white": false,
+        "negative": false,
+        "plot_footprint_values": false,
+        "plot_ref_des": true,
+        "plot_drawing_sheet": true,
+        "plot_pad_numbers": false,
+        "sketch_pads_on_fab_layers": false,
+        "hide_dnp_footprints_on_fab_layers": false,
+        "sketch_dnp_footprints_on_fab_layers": true,
+        "crossout_dnp_footprints_on_fab_layers": true,
+        "subtract_solder_mask_from_silk": false,
+        "use_drill_origin": false,
+        "drill_shape": "none",
+        "drawing_sheet": "${MYCSLIB}/KiCad/template/_shared/platinenplan.kicad_wks",
+        "check_zones": true,
+        "variant": "",
+        "scale": 1.0,
+        "pdf_gen_mode": "one-page-per-layer-one-file",
+        "pdf_metadata": true,
+        "pdf_property_popups": false,
+        "pdf_hierarchical_links": false,
+        "single_document": true,
+        "color_theme": "",
+        "background_color": ""
+      }
+    },
+    {
+      "id": "eba817ef-f6ff-55d4-b6a7-04e23eea4ae0",
+      "type": "pcb_export_pdf",
+      "description": "Lackplan",
+      "settings": {
+        "description": "",
+        "output_filename": "${PROJECTNAME}_Lackplan.pdf",
+        "layers": [
+          "User.3",
+          "User.4"
+        ],
+        "layers_to_include_on_all_layers": [
+          "Edge.Cuts"
+        ],
+        "mirror": false,
+        "black_and_white": false,
+        "negative": false,
+        "plot_footprint_values": false,
+        "plot_ref_des": true,
+        "plot_drawing_sheet": true,
+        "plot_pad_numbers": false,
+        "sketch_pads_on_fab_layers": false,
+        "hide_dnp_footprints_on_fab_layers": false,
+        "sketch_dnp_footprints_on_fab_layers": true,
+        "crossout_dnp_footprints_on_fab_layers": true,
+        "subtract_solder_mask_from_silk": false,
+        "use_drill_origin": false,
+        "drill_shape": "full",
+        "drawing_sheet": "${MYCSLIB}/KiCad/template/_shared/platinenplan.kicad_wks",
+        "check_zones": true,
+        "variant": "",
+        "scale": 1.0,
+        "pdf_gen_mode": "one-page-per-layer-one-file",
+        "pdf_metadata": true,
+        "pdf_property_popups": false,
+        "pdf_hierarchical_links": false,
+        "single_document": true,
+        "color_theme": "",
+        "background_color": ""
+      }
     }
   ],
   "meta": {
@@ -322,7 +404,9 @@
       "only": [
         "98a9fef8-0171-55a1-bf26-a61654d7109c",
         "92fdbeea-f037-5396-bf5e-9298b0a85f9f",
-        "96ebccb8-c1fa-52ac-a2f4-15c795c47c3a"
+        "96ebccb8-c1fa-52ac-a2f4-15c795c47c3a",
+        "6e7d2ba5-8997-5920-8b89-2234e165abb3",
+        "eba817ef-f6ff-55d4-b6a7-04e23eea4ae0"
       ],
       "settings": {
         "output_path": "${KIPRJMOD}"

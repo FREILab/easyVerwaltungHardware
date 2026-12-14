@@ -27,7 +27,7 @@
       "description": "BOM",
       "settings": {
         "description": "",
-        "output_filename": "${PROJECTNAME}.csv",
+        "output_filename": "${PROJECTNAME}_BOM.csv",
         "field_delimiter": ",",
         "string_delimiter": "\"",
         "ref_delimiter": ",",

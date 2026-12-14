@@ -17871,7 +17871,7 @@
 		)
 		(uuid "8d80f9d8-bd93-471b-9d8c-9cd197f0e8e2")
 	)
-	(text "Mechanical (BOM only): 2x M3 insulating washers\nfor critical mains-side mounting screws (Top)"
+	(text "Mechanical (BOM only): 1x M3 insulating washers\nfor critical mains-side mounting screws (Top)"
 		(exclude_from_sim no)
 		(at 357.124 238.76 0)
 		(effects
@@ -18154,29 +18154,9 @@
 		(at 392.43 35.56)
 		(uuid "40d168da-a194-4ff1-9b12-7b5a018b2b78")
 	)
-	(label "REL_NC_K"
-		(at 100.33 120.65 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "67671b8b-004c-499d-ab50-ef080d85a44d")
-	)
 	(no_connect
 		(at 283.21 95.25)
 		(uuid "c3c5a368-5f13-4bc2-a113-5ab201c4bb5d")
-	)
-	(label "ESTOP_NC_K"
-		(at 100.33 170.18 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "30598602-4da9-4ee7-a6c4-a270bd4d4c14")
 	)
 	(wire
 		(pts
@@ -20419,6 +20399,16 @@
 		)
 		(uuid "242cda3f-7526-48c6-b398-649a5e46dae7")
 	)
+	(label "ESTOP_NC_K"
+		(at 100.33 170.18 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "30598602-4da9-4ee7-a6c4-a270bd4d4c14")
+	)
 	(label "AUX_C"
 		(at 30.48 114.3 0)
 		(effects
@@ -20458,6 +20448,16 @@
 			(justify left bottom)
 		)
 		(uuid "5b8daa60-c979-43f1-a70a-e61aa95bca71")
+	)
+	(label "REL_NC_K"
+		(at 100.33 120.65 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "67671b8b-004c-499d-ab50-ef080d85a44d")
 	)
 	(label "PIN_PE"
 		(at 27.94 49.53 0)
@@ -24657,157 +24657,6 @@
 			(project "IO_Board_24V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0730")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "0_Mechanic:M_Washer_M3_Nylon")
-		(at 391.16 245.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "282a5bbf-6857-4c5a-8d44-19d102ffc627")
-		(property "Reference" "MP701"
-			(at 391.16 241.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "M3 Nylon Washer 1.4mm"
-			(at 391.16 248.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 391.16 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "${MYCSLIB}/Datasheets/Mechanic/16MLSW030070070.pdf"
-			(at 391.16 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "WASHER SEALING M3 NYLON ID 3.1mm OD 7.0mm T 1.4mm"
-			(at 391.16 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Essentra Components"
-			(at 391.16 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "16MLSW030070070"
-			(at 391.16 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor 1" "Mouser"
-			(at 391.16 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor 1 Order Number" "144-16MLSW030070070"
-			(at 391.16 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor 2" "Digi-Key"
-			(at 391.16 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Distributor 2 Order Number" "RPC9790-ND"
-			(at 391.16 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet URL" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5686/16MLSW030070070.pdf"
-			(at 391.16 245.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "IO_Board_24V"
-				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
-					(reference "MP701")
 					(unit 1)
 				)
 			)

@@ -782,6 +782,9 @@
       "/ESTOP_C_K": [
         "F_ESTOP"
       ],
+      "/ESTOP_NC_K": [
+        "F_ESTOP"
+      ],
       "/ESTOP_NO": [
         "F_ESTOP"
       ],
@@ -809,6 +812,9 @@
         "F_REL"
       ],
       "/REL_C_K": [
+        "F_REL"
+      ],
+      "/REL_NC_K": [
         "F_REL"
       ],
       "/REL_NO": [
@@ -935,12 +941,6 @@
       ],
       "unconnected-(J701-Pin_8-Pad8)": [
         "Signals"
-      ],
-      "unconnected-(K700-Pad4)": [
-        "F_REL"
-      ],
-      "unconnected-(K701-Pad4)": [
-        "F_ESTOP"
       ]
     },
     "netclass_patterns": []

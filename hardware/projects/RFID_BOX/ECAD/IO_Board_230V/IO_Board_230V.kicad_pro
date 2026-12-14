@@ -616,7 +616,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "IO_Board.kicad_pro",
+    "filename": "IO_Board_230V.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -1003,7 +1003,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "IO_Board.step",
+      "step": "IO_Board_230V.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -1469,8 +1469,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "IO_Board.kicad_sch",
-        "name": "IO_Board",
+        "filename": "IO_Board_230V.kicad_sch",
+        "name": "IO_Board_230V",
         "uuid": "925169fe-6f55-4c58-8867-9e65957475e7"
       }
     ],
@@ -1480,7 +1480,7 @@
   "sheets": [
     [
       "925169fe-6f55-4c58-8867-9e65957475e7",
-      "IO_Board"
+      "IO_Board_230V"
     ]
   ],
   "text_variables": {},

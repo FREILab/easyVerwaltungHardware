@@ -268,7 +268,7 @@ wird nur sie getauscht**, alles andere ist fest verlötet. Denkbar wäre noch
 das Display, das über sein FPC steckbar ist.
 
 Die vollständige Liste steht im Schaltplan und in
-`ECAD/IO_Board/IO_Board.csv`, die Preise in `MyCSLib/KiCad/parts_db.json`.
+`ECAD/IO_Board_230V/IO_Board_230V_BOM.csv`, die Preise in `MyCSLib/KiCad/parts_db.json`.
 
 | Funktion | Hersteller / Teilenummer | Warum dieser |
 |---|---|---|
@@ -302,11 +302,6 @@ Die vollständige Liste steht im Schaltplan und in
     dem E-Stop Extension Board (siehe [Anforderungen.md](Anforderungen.md)).
   - Isolation `G5Q` zwischen Spule und Kontakt im Omron-Datenblatt bestätigen.
   - Layout: Board aus dem Schaltplan aktualisieren, Footprints nachziehen.
-  - Jobset `IO_Board_24V.kicad_jobset` erweitern:
-    - Lackmaske `F.Lack`/`B.Lack` (User.3/User.4) als eigene Lagen ins
-      Fertigungspaket, jeweils mit Platinenumriss (`Edge.Cuts`) und Bohrungen.
-    - Bestückungsplan oben und unten als PDF aus `F.Fab`/`B.Fab` mit
-      Designatoren, ebenfalls mit Platinenumriss und Bohrungen.
 - **Board-ID (`BOARD_ID`, GPIO 18):** Hardware fertig (AT21CS01 `IC300` bzw.
   `IC700`, Pull-up `R106` 1 kΩ auf dem RFID-Board). Offen in der Firmware:
   alle Ausgänge ohne gültige Board-ID sperren, Erstbeschreibung beim

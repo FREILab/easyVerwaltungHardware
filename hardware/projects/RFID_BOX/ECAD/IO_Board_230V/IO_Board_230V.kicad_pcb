@@ -8,7 +8,7 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "IO Board")
+		(title "IO Board 230V")
 		(date "2026-12-12")
 		(rev "V1.0")
 		(company "FREILab Freiburg e.V.")
@@ -29829,13 +29829,13 @@
 		)
 	)
 	(gr_text "${TITLE}"
-		(at 154.6 123.645 0)
+		(at 150.6 123.645 0)
 		(layer "F.SilkS")
 		(uuid "8c46aa83-7fbd-4140-9875-194890c75674")
 		(effects
 			(font
-				(size 1.5 1.5)
-				(thickness 0.3)
+				(size 1.25 1.25)
+				(thickness 0.25)
 				(bold yes)
 			)
 			(justify left)

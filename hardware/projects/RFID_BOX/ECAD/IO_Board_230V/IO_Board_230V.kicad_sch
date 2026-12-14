@@ -5,7 +5,7 @@
 	(uuid "925169fe-6f55-4c58-8867-9e65957475e7")
 	(paper "A3")
 	(title_block
-		(title "Schematic I/O Board")
+		(title "Schematic I/O Board 230V")
 		(date "2026-12-12")
 		(rev "V1.0")
 		(company "FREILab Freiburg e.V.")
@@ -20031,7 +20031,7 @@
 			(uuid "181fbf9d-0477-4da3-9d5b-11548a49c388")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "D300")
 					(unit 1)
@@ -20210,7 +20210,7 @@
 			(uuid "58bb2c65-13b1-4174-8316-3dde3ad46ae2")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C323")
 					(unit 1)
@@ -20389,7 +20389,7 @@
 			(uuid "30ba3974-6807-458c-8823-d741e309bdc7")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C317")
 					(unit 1)
@@ -20568,7 +20568,7 @@
 			(uuid "38160fd8-a12f-4fde-9701-65d5701bc273")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C309")
 					(unit 1)
@@ -20745,7 +20745,7 @@
 			(uuid "55803f58-cd57-4fba-bf25-41bd4e77f120")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R325")
 					(unit 1)
@@ -20942,7 +20942,7 @@
 			(uuid "a099f475-f3a6-49bf-8219-00ecdaadf89a")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "U301")
 					(unit 1)
@@ -21121,7 +21121,7 @@
 			(uuid "7058f235-b50e-4f46-ac27-c6ec2611853c")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C312")
 					(unit 1)
@@ -21323,7 +21323,7 @@
 			(uuid "0c9a8470-d2c3-4145-af56-b101a55960a6")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "RV300")
 					(unit 1)
@@ -21466,7 +21466,7 @@
 			(uuid "a7ea3d27-29df-4532-818a-626965f41576")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0328")
 					(unit 1)
@@ -21644,7 +21644,7 @@
 			(uuid "c1802766-5210-40b8-b140-113e73a6d105")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R306")
 					(unit 1)
@@ -21822,7 +21822,7 @@
 			(uuid "2b474fde-ba64-4bfd-993f-e9ce7223ac14")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C310")
 					(unit 1)
@@ -21984,7 +21984,7 @@
 			(uuid "f144269b-d46b-4210-8d59-eb1e60ab45c7")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "Q301")
 					(unit 1)
@@ -22162,7 +22162,7 @@
 			(uuid "b0fa6cd4-a3e5-4957-a76b-aef89c8a06a3")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R312")
 					(unit 1)
@@ -22341,7 +22341,7 @@
 			(uuid "b682df3f-c7df-4148-bf8f-a28340330e9c")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C322")
 					(unit 1)
@@ -22520,7 +22520,7 @@
 			(uuid "0bf3e80e-e41f-4a08-9880-2ae3cd47894b")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C307")
 					(unit 1)
@@ -22697,7 +22697,7 @@
 			(uuid "38861002-0b1f-4e11-ad47-9db767cdbd4e")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "FB303")
 					(unit 1)
@@ -22876,7 +22876,7 @@
 			(uuid "30123a44-268c-4d67-8e6d-dc2d97bd4017")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C301")
 					(unit 1)
@@ -23019,7 +23019,7 @@
 			(uuid "8bd513bb-fd7a-4150-803a-60f5a1d8ae44")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0314")
 					(unit 1)
@@ -23162,7 +23162,7 @@
 			(uuid "f5c7d43f-b0b1-4747-b977-17f0bcc09c44")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0341")
 					(unit 1)
@@ -23321,7 +23321,7 @@
 			(uuid "27fd0ed7-6078-4d48-a875-5ddfc4056c30")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "J300")
 					(unit 1)
@@ -23483,7 +23483,7 @@
 			(uuid "59be1113-51b5-4432-a203-80f85d25d398")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "Q302")
 					(unit 1)
@@ -23623,7 +23623,7 @@
 			)
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "MP301")
 					(unit 1)
@@ -23802,7 +23802,7 @@
 			(uuid "484a413b-a443-435f-8c06-a9a9efbaa10a")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C314")
 					(unit 1)
@@ -23981,7 +23981,7 @@
 			(uuid "cc10f268-1278-42db-8381-6c83d95bff4d")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "F300")
 					(unit 1)
@@ -24124,7 +24124,7 @@
 			(uuid "4e74186b-6a93-4347-aea0-a67a39601575")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0312")
 					(unit 1)
@@ -24267,7 +24267,7 @@
 			(uuid "92a7a250-95a9-4834-b7d7-8b8ae1ea5678")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0301")
 					(unit 1)
@@ -24446,7 +24446,7 @@
 			(uuid "9c3cad90-8ccd-4186-a8cb-153dbb00330a")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C328")
 					(unit 1)
@@ -24624,7 +24624,7 @@
 			(uuid "ca6dc538-291f-4fcb-8abb-45aca8d51c30")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R308")
 					(unit 1)
@@ -24788,7 +24788,7 @@
 			(uuid "61da25dc-86df-484a-a0eb-848375296511")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "U302")
 					(unit 1)
@@ -24964,7 +24964,7 @@
 			(uuid "f37d8975-5bad-4a61-85a0-d1800d18b743")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C330")
 					(unit 1)
@@ -25117,7 +25117,7 @@
 			(uuid "a9d5d346-e0df-4bb2-843c-4d560b3fe293")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "IC300")
 					(unit 1)
@@ -25301,7 +25301,7 @@
 			(uuid "7402b76a-3eec-4468-a690-6cf127d24ed8")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "J302")
 					(unit 1)
@@ -25530,7 +25530,7 @@
 			(uuid "0e03784e-9062-476b-ac75-23f5bda75b2a")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "U303")
 					(unit 1)
@@ -25673,7 +25673,7 @@
 			(uuid "6a654c2b-a007-43d0-a9b0-fd2e2cd28dc0")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0300")
 					(unit 1)
@@ -25851,7 +25851,7 @@
 			(uuid "69d43913-7891-4e9a-8dfd-de4cddcda90f")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "FB305")
 					(unit 1)
@@ -25994,7 +25994,7 @@
 			(uuid "730c7f57-50bf-4e5d-abeb-f86b11c8ee71")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0335")
 					(unit 1)
@@ -26137,7 +26137,7 @@
 			(uuid "c06d7b40-2b52-47e4-8ada-974c09de08e3")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0327")
 					(unit 1)
@@ -26217,7 +26217,7 @@
 			(uuid "1adc2294-a9ab-4655-ac66-bbcc73462cbb")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "NT300")
 					(unit 1)
@@ -26360,7 +26360,7 @@
 			(uuid "10dea46c-981e-4147-a73d-0475628a9569")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0362")
 					(unit 1)
@@ -26539,7 +26539,7 @@
 			(uuid "d4905bf0-79ad-4150-b51e-ac08d832e2d8")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C321")
 					(unit 1)
@@ -26717,7 +26717,7 @@
 			(uuid "14959a4a-8f03-45fa-a03a-b9d56c9d7884")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R302")
 					(unit 1)
@@ -26860,7 +26860,7 @@
 			(uuid "102c4346-6f27-471b-8310-f21fc0ec0dfd")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0353")
 					(unit 1)
@@ -27039,7 +27039,7 @@
 			(uuid "f7439fbb-85ad-4117-8a86-2cdbdcf22622")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C326")
 					(unit 1)
@@ -27216,7 +27216,7 @@
 			(uuid "c4525926-e8ec-4b19-a978-c7d3dee09fa0")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R305")
 					(unit 1)
@@ -27359,7 +27359,7 @@
 			(uuid "f9372815-b436-4f97-ba2a-50976892061f")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0344")
 					(unit 1)
@@ -27538,7 +27538,7 @@
 			(uuid "9e2d629c-d61d-4516-8a62-dce5f6a2065c")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C320")
 					(unit 1)
@@ -27681,7 +27681,7 @@
 			(uuid "64446696-a57b-4c42-bb96-f02aee4fe480")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0337")
 					(unit 1)
@@ -27824,7 +27824,7 @@
 			(uuid "0022f998-de8a-4591-8392-847dcd472da8")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0351")
 					(unit 1)
@@ -27984,7 +27984,7 @@
 			(uuid "b083b7ee-ac8c-4575-89ca-42aff568d2e2")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "J301")
 					(unit 1)
@@ -28127,7 +28127,7 @@
 			(uuid "fb4b1a38-8af3-40e1-97cf-623b0a71393d")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0320")
 					(unit 1)
@@ -28304,7 +28304,7 @@
 			(uuid "d2c7b0c7-6ff7-41d7-996f-6975a0b99f19")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "FB300")
 					(unit 1)
@@ -28447,7 +28447,7 @@
 			(uuid "8b1614a1-9da1-4d4a-b93b-a24b6b672b92")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0331")
 					(unit 1)
@@ -28590,7 +28590,7 @@
 			(uuid "5d6e1272-3c88-440d-b3bf-ad6036234467")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0306")
 					(unit 1)
@@ -28767,7 +28767,7 @@
 			(uuid "b0b36506-d975-4ae7-8133-05e9a57b4ed5")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R317")
 					(unit 1)
@@ -28946,7 +28946,7 @@
 			(uuid "92ab1478-d516-40a0-b51a-9bd80f383db2")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C325")
 					(unit 1)
@@ -29125,7 +29125,7 @@
 			(uuid "d0c7188c-96b2-445a-9688-7d4fbca56462")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C329")
 					(unit 1)
@@ -29303,7 +29303,7 @@
 			(uuid "74fef435-efc4-423f-8d36-757126488e88")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C300")
 					(unit 1)
@@ -29482,7 +29482,7 @@
 			(uuid "af845bd5-3d0c-4cbf-81d3-0d008ac15a86")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C324")
 					(unit 1)
@@ -29658,7 +29658,7 @@
 			(uuid "22210ce9-bf58-41a8-8fc7-83345991c293")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R303")
 					(unit 1)
@@ -29837,7 +29837,7 @@
 			(uuid "13f83eef-f550-458a-9bef-bf6116ac8fff")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R327")
 					(unit 1)
@@ -29980,7 +29980,7 @@
 			(uuid "b846f878-8a17-4ced-90cf-2c84f26cae8f")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0330")
 					(unit 1)
@@ -30123,7 +30123,7 @@
 			(uuid "d1ae4bb7-1c89-457f-8a79-936fee789ff5")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0350")
 					(unit 1)
@@ -30266,7 +30266,7 @@
 			(uuid "ce584ea9-0d3a-4ae7-ac48-9403167bbd51")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0304")
 					(unit 1)
@@ -30444,7 +30444,7 @@
 			(uuid "2cf33fa3-9fdf-48e3-bd57-4b5cc5f04b42")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R314")
 					(unit 1)
@@ -30622,7 +30622,7 @@
 			(uuid "48767e4b-44d8-4085-a792-28fc0e5c335b")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R321")
 					(unit 1)
@@ -30801,7 +30801,7 @@
 			(uuid "892407e7-b4bb-4f3b-9a91-208a05d4d97b")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R310")
 					(unit 1)
@@ -30979,7 +30979,7 @@
 			(uuid "8e62293f-7673-4ce2-8e6c-47be98cf2959")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "FB302")
 					(unit 1)
@@ -31122,7 +31122,7 @@
 			(uuid "9df0804b-5cc9-4ff0-b2ef-fd8f3786e74e")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0317")
 					(unit 1)
@@ -31301,7 +31301,7 @@
 			(uuid "80365770-c3b8-410f-9976-7323e46ad6cb")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R309")
 					(unit 1)
@@ -31444,7 +31444,7 @@
 			(uuid "1fa62722-b6af-4402-a961-79f4e8bed2b3")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0360")
 					(unit 1)
@@ -31587,7 +31587,7 @@
 			(uuid "3f19f8b3-cd30-42e4-9703-36f392015bd0")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0324")
 					(unit 1)
@@ -31730,7 +31730,7 @@
 			(uuid "1a305a07-c22d-4561-8123-f7d513342dcd")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0309")
 					(unit 1)
@@ -31907,7 +31907,7 @@
 			(uuid "4e7c82c2-26be-4a49-92fc-14a67cf09178")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "FB304")
 					(unit 1)
@@ -32058,7 +32058,7 @@
 			(uuid "c8076bde-d1e7-4988-954c-f47183716991")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "U300")
 					(unit 1)
@@ -32201,7 +32201,7 @@
 			(uuid "1f94101b-6742-48fa-aba5-9682b0247df8")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0303")
 					(unit 1)
@@ -32344,7 +32344,7 @@
 			(uuid "daad062b-9514-4a33-961a-683eacf989db")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0352")
 					(unit 1)
@@ -32487,7 +32487,7 @@
 			(uuid "f0dea7ff-4fdd-47c8-a20a-68125a2fd4ff")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0342")
 					(unit 1)
@@ -32631,7 +32631,7 @@
 			(uuid "ca7f9593-b8dc-411d-bd53-b6cdd059f52d")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0343")
 					(unit 1)
@@ -32774,7 +32774,7 @@
 			(uuid "dfcd8e35-529e-4f98-b926-37314551554e")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0347")
 					(unit 1)
@@ -32917,7 +32917,7 @@
 			(uuid "f71b683e-9240-4ddb-9770-966592a52ced")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0302")
 					(unit 1)
@@ -33095,7 +33095,7 @@
 			(uuid "c4b47b16-5909-4c40-85a8-6e91c84a4f1b")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "FB301")
 					(unit 1)
@@ -33238,7 +33238,7 @@
 			(uuid "21fbd599-f16a-4826-86c7-d9039334d398")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0361")
 					(unit 1)
@@ -33381,7 +33381,7 @@
 			(uuid "02bc8526-2ad0-4ac4-a60c-f90647d8ccfb")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0313")
 					(unit 1)
@@ -33524,7 +33524,7 @@
 			(uuid "fd79198f-ebc1-4197-96a5-bda1f84b1f65")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0325")
 					(unit 1)
@@ -33667,7 +33667,7 @@
 			(uuid "969021d2-2b76-4bc9-95b3-59302bd93668")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0319")
 					(unit 1)
@@ -33810,7 +33810,7 @@
 			(uuid "c9fd29fb-14e7-487b-ba2a-ba6eaa7ea154")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0333")
 					(unit 1)
@@ -33953,7 +33953,7 @@
 			(uuid "1c33d0de-02d8-404a-9e69-84cb8fd80506")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0338")
 					(unit 1)
@@ -34132,7 +34132,7 @@
 			(uuid "7dd5a3bf-cf59-4f3c-9e2a-715441377c0b")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C302")
 					(unit 1)
@@ -34275,7 +34275,7 @@
 			(uuid "294100b4-d7f4-4f80-a5e6-81d7ba8cf371")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0332")
 					(unit 1)
@@ -34418,7 +34418,7 @@
 			(uuid "fdc7a7d3-c477-4899-ae6c-3d7d40e1d6cf")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0308")
 					(unit 1)
@@ -34562,7 +34562,7 @@
 			(uuid "f741538a-37cd-45a8-a54c-cf28dde65917")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0356")
 					(unit 1)
@@ -34740,7 +34740,7 @@
 			(uuid "2fefbad7-4f9e-41f3-9cf0-c2d46f86c31f")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C308")
 					(unit 1)
@@ -34908,7 +34908,7 @@
 			(uuid "3d7a45a2-9a62-40a3-8b0f-3a23dc302174")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C313")
 					(unit 1)
@@ -35086,7 +35086,7 @@
 			(uuid "811a356f-80b5-4938-a639-09e6ec6e0a46")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R316")
 					(unit 1)
@@ -35229,7 +35229,7 @@
 			(uuid "02b41bc0-d5cb-427c-838b-1aeebdc61c74")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0322")
 					(unit 1)
@@ -35407,7 +35407,7 @@
 			(uuid "03ba023a-c75b-46e4-8752-15b29cc63f9e")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R322")
 					(unit 1)
@@ -35586,7 +35586,7 @@
 			(uuid "0e637b87-cd83-43cb-a205-4e66cac92b40")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C316")
 					(unit 1)
@@ -35729,7 +35729,7 @@
 			(uuid "a887d07a-f01b-402d-8f6e-9aa0a7bf6a41")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0316")
 					(unit 1)
@@ -35908,7 +35908,7 @@
 			(uuid "46e9ddaa-cbb7-4fdc-9ead-de3d8acebf92")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C311")
 					(unit 1)
@@ -36086,7 +36086,7 @@
 			(uuid "f85b2a7a-bd9a-4f0e-90ae-5d17f3eef595")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R323")
 					(unit 1)
@@ -36229,7 +36229,7 @@
 			(uuid "6c83a56a-9dda-4ed0-95ef-f139034ce4df")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0323")
 					(unit 1)
@@ -36373,7 +36373,7 @@
 			(uuid "eb8abe6b-ade4-45de-b637-641f80f1c011")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0357")
 					(unit 1)
@@ -36631,7 +36631,7 @@
 			(uuid "dda5ca33-9a25-4f8f-8380-4a1f6c375c3a")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "L300")
 					(unit 1)
@@ -36809,7 +36809,7 @@
 			(uuid "449ea7a1-392b-4c3d-a6f1-a4ad46baca01")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R328")
 					(unit 1)
@@ -36952,7 +36952,7 @@
 			(uuid "b6050552-b1f5-42e5-83c2-535fa50a2c1b")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0336")
 					(unit 1)
@@ -37095,7 +37095,7 @@
 			(uuid "02373ef1-6918-4733-9208-9cb55eb6b027")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0315")
 					(unit 1)
@@ -37274,7 +37274,7 @@
 			(uuid "cd26ce8f-169f-4d16-b731-89c89ecd3e7a")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C327")
 					(unit 1)
@@ -37417,7 +37417,7 @@
 			(uuid "0f230566-69a3-41df-acfe-fda9ddd7c23a")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0329")
 					(unit 1)
@@ -37596,7 +37596,7 @@
 			(uuid "79b528d3-2301-4fa3-8811-9fbd9f35523b")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C304")
 					(unit 1)
@@ -37774,7 +37774,7 @@
 			(uuid "7dd79331-d1cd-43f1-8467-36a18a6bc8d7")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R301")
 					(unit 1)
@@ -38019,7 +38019,7 @@
 			(uuid "bdfcd6d1-9dd7-45d5-890c-250304d7df4b")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "F301")
 					(unit 1)
@@ -38185,7 +38185,7 @@
 			(uuid "0a8b6d8b-a714-40f3-8c5a-5062b9579392")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "K300")
 					(unit 1)
@@ -38338,7 +38338,7 @@
 			(uuid "c38b7ffd-52d7-4170-a2a2-ad60003e6563")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "IC304")
 					(unit 1)
@@ -38516,7 +38516,7 @@
 			(uuid "477ae631-b087-4c9c-b742-58fe88c1c2ab")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "F302")
 					(unit 1)
@@ -38656,7 +38656,7 @@
 			)
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "MP300")
 					(unit 1)
@@ -38799,7 +38799,7 @@
 			(uuid "95604a3e-cc9c-4060-952c-0fecb76dd282")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0318")
 					(unit 1)
@@ -38942,7 +38942,7 @@
 			(uuid "fa4125cf-55cc-4450-b60b-e3f6456791f5")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0349")
 					(unit 1)
@@ -39120,7 +39120,7 @@
 			(uuid "1b41e7d6-3a23-4883-b835-45d26873d928")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R313")
 					(unit 1)
@@ -39263,7 +39263,7 @@
 			(uuid "0b4cec11-cdd9-4c46-8f4b-a5e77d2b4c1f")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0326")
 					(unit 1)
@@ -39441,7 +39441,7 @@
 			(uuid "20542048-ad0e-4415-8bab-a533a073f31b")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R311")
 					(unit 1)
@@ -39606,7 +39606,7 @@
 			(uuid "0a8b6d8b-a714-40f3-8c5a-5062b9579390")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "K300")
 					(unit 3)
@@ -39784,7 +39784,7 @@
 			(uuid "e27b4fff-a888-470b-9ed5-81240521d469")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R315")
 					(unit 1)
@@ -39927,7 +39927,7 @@
 			(uuid "aeb12a14-78dd-43c3-8024-9e1832c54283")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0346")
 					(unit 1)
@@ -40070,7 +40070,7 @@
 			(uuid "7c31b608-d265-4914-89db-0740acd0b2cc")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0311")
 					(unit 1)
@@ -40213,7 +40213,7 @@
 			(uuid "42edddc9-a73b-4c9d-ad45-30ea1d7a5dc1")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0307")
 					(unit 1)
@@ -40374,7 +40374,7 @@
 			(uuid "8636884d-4fe5-476a-8410-ec86d6ffab01")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "Q300")
 					(unit 1)
@@ -40553,7 +40553,7 @@
 			(uuid "0b984d12-89cd-4c3e-86d3-3fb6c484979e")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R304")
 					(unit 1)
@@ -40696,7 +40696,7 @@
 			(uuid "b22ad5f9-b0d8-4d08-94d8-f8c2e00318bd")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0345")
 					(unit 1)
@@ -40873,7 +40873,7 @@
 			(uuid "8d8fdec9-484e-4fb7-883e-3d1401252823")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R307")
 					(unit 1)
@@ -41051,7 +41051,7 @@
 			(uuid "9b8e0330-f1f1-43e7-b92f-fd75358ee400")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R300")
 					(unit 1)
@@ -41230,7 +41230,7 @@
 			(uuid "8ceabcc2-02d4-464f-8fa1-3163ac5a9275")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C319")
 					(unit 1)
@@ -41408,7 +41408,7 @@
 			(uuid "1ccac3d5-77d6-4b5c-a4ee-b2d7af5122ef")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R320")
 					(unit 1)
@@ -41551,7 +41551,7 @@
 			(uuid "b0f49cd5-8152-4b19-92b1-188a757c8fcb")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0354")
 					(unit 1)
@@ -41728,7 +41728,7 @@
 			(uuid "e1f8d57c-0657-4ccb-aaca-c19eb7045df8")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R326")
 					(unit 1)
@@ -41906,7 +41906,7 @@
 			(uuid "0ea2921e-794f-4308-88e5-fd085f598bd7")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R319")
 					(unit 1)
@@ -42049,7 +42049,7 @@
 			(uuid "03614316-ea83-43d3-af75-594fa010b76b")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0310")
 					(unit 1)
@@ -42192,7 +42192,7 @@
 			(uuid "239ff8ec-54d1-4480-bad7-680382adbc3f")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0321")
 					(unit 1)
@@ -42370,7 +42370,7 @@
 			(uuid "6c6bf842-5ba8-436f-92b4-8fabf8b2f0d8")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C305")
 					(unit 1)
@@ -42535,7 +42535,7 @@
 			(uuid "0e871883-6864-4e47-a85c-4fd78a862282")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "K300")
 					(unit 2)
@@ -42712,7 +42712,7 @@
 			(uuid "fa461032-9d52-4a71-ab26-497b8291af5b")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R324")
 					(unit 1)
@@ -42891,7 +42891,7 @@
 			(uuid "859293ee-40a9-4c3c-972a-0297fb2ae556")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C318")
 					(unit 1)
@@ -43034,7 +43034,7 @@
 			(uuid "8599f542-9bd7-4c99-95d7-982cbb7e3ea6")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0340")
 					(unit 1)
@@ -43213,7 +43213,7 @@
 			(uuid "e03c24d5-5748-44f1-9ddf-de9136eb5d09")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C306")
 					(unit 1)
@@ -43356,7 +43356,7 @@
 			(uuid "51fe3ac5-3441-4539-aad9-45955e161603")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0339")
 					(unit 1)
@@ -43499,7 +43499,7 @@
 			(uuid "c50265b4-c40e-48ee-86e2-a6bb6ec295f9")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0355")
 					(unit 1)
@@ -43678,7 +43678,7 @@
 			(uuid "1e527692-2e06-41a0-8b39-884d270b8dfc")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C315")
 					(unit 1)
@@ -43856,7 +43856,7 @@
 			(uuid "4edd558c-5801-429d-bc47-c860dbfbec90")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "R318")
 					(unit 1)
@@ -43999,7 +43999,7 @@
 			(uuid "f05d0501-fa90-4a1f-aef3-5feb022845c4")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0359")
 					(unit 1)
@@ -44142,7 +44142,7 @@
 			(uuid "4b99bcb8-9422-4983-b2be-02afa9ba7ccf")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0334")
 					(unit 1)
@@ -44285,7 +44285,7 @@
 			(uuid "d1eedc33-1716-487e-adf1-15b8680b9a4e")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0348")
 					(unit 1)
@@ -44464,7 +44464,7 @@
 			(uuid "dd209166-8ad3-4682-8f81-8cb10f38bb73")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "C303")
 					(unit 1)
@@ -44607,7 +44607,7 @@
 			(uuid "0c498390-5704-4a78-8eda-20e9f9bf1ae2")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0358")
 					(unit 1)
@@ -44750,7 +44750,7 @@
 			(uuid "28febcc7-00c8-4edf-9408-a3808e25057b")
 		)
 		(instances
-			(project "IO_Board"
+			(project "IO_Board_230V"
 				(path "/925169fe-6f55-4c58-8867-9e65957475e7"
 					(reference "#PWR0305")
 					(unit 1)
