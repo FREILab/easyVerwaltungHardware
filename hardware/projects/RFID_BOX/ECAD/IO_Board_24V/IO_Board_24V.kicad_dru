@@ -45,7 +45,8 @@
 #                       an unassigned net keeps the large distances
 #         Assignment: rule areas and netclass flags in the schematic.
 #
-# Conditions are symmetric and disjoint, so rule order does not matter.
+# Conditions are symmetric and disjoint, so rule order does not matter,
+# except for the coated-area rule at the end, which overrides the field rules.
 # ---------------------------------------------------------------------------
 
 # -- same pole: 0.5 ---------------------------------------------------------
@@ -117,13 +118,31 @@
 	(constraint creepage (min 1.25mm)))
 
 # -- mains copper: 2.0 mm to board edge, cut-outs and holes. Contact channels
-#    keep the default edge clearance, so the milled slots between the channels
-#    at J702 can sit next to the pads. Vias in mains and contact nets at least
+#    0.4 mm to the edge, so the 1.0 mm milled slots between the channels at
+#    J702 fit between the pads (1.5 mm wide tracks next to the slots). Vias in mains and contact nets at least
 #    0.6 mm drill.
 (rule "mains_to_edge"
 	(condition "(A.hasNetclass('L') || A.hasNetclass('N'))")
 	(constraint edge_clearance (min 2.0mm)))
 
+(rule "field_to_edge"
+	(condition "A.hasNetclass('F_REL') || A.hasNetclass('F_ESTOP') || A.hasNetclass('F_AUX')")
+	(constraint edge_clearance (min 0.4mm)))
+
 (rule "mains_field_via_drill"
 	(condition "A.Type == 'Via' && ((A.hasNetclass('L') || A.hasNetclass('N')) || (A.hasNetclass('F_REL') || A.hasNetclass('F_ESTOP') || A.hasNetclass('F_AUX')))")
 	(constraint hole_size (min 0.6mm)))
+
+# -- coated area "Lack" (rule area on F.Cu/B.Cu, dashed outline on both silk
+#    layers): IEC 60664-3 protection type 1, both sides lacquered. Under the
+#    coating pollution degree 1 applies: creepage 300 V PD1 = 0.75, raised to
+#    the clearance of 1.5 (creepage >= clearance). Clearance stays 1.5.
+#    Applies to contact channels against each other and against SELV when both
+#    items lie completely inside the area. J702 and the relays K700-K702 stay
+#    uncoated on top (rule areas "Lack_aus" on F.Cu, cut out of F.Lack): there
+#    3.2 applies; at J702 milled slots separate the channels, under the relays
+#    tracks of other channels run on B.Cu only.
+(rule "field_coated"
+	(condition "A.enclosedByArea('Lack') && B.enclosedByArea('Lack') && !A.intersectsArea('Lack_aus') && !B.intersectsArea('Lack_aus') && !((A.hasNetclass('F_REL') && B.hasNetclass('F_REL')) || (A.hasNetclass('F_ESTOP') && B.hasNetclass('F_ESTOP')) || (A.hasNetclass('F_AUX') && B.hasNetclass('F_AUX'))) && (((A.hasNetclass('F_REL') || A.hasNetclass('F_ESTOP') || A.hasNetclass('F_AUX')) && (!(B.hasNetclass('L') || B.hasNetclass('N')) && !B.hasNetclass('PE'))) || ((B.hasNetclass('F_REL') || B.hasNetclass('F_ESTOP') || B.hasNetclass('F_AUX')) && (!(A.hasNetclass('L') || A.hasNetclass('N')) && !A.hasNetclass('PE'))))")
+	(constraint clearance (min 1.5mm))
+	(constraint creepage (min 1.5mm)))

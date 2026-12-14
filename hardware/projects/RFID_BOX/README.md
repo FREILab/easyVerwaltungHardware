@@ -84,7 +84,9 @@ Alle Boards werden **lackiert**, damit Sägemehl und Feuchtigkeit über die
 Lebensdauer keine Kriechpfade bilden. Vom Lack ausgenommen bleiben
 Feldterminals, Sicherungskontakte und die Steckverbinder. Der Lack
 ersetzt keine Abstände: Kriech- und Luftstrecken werden bemessen, als wäre
-kein Lack vorhanden.
+kein Lack vorhanden. Ausnahme ist der Kontaktbereich des I/O-Boards 24V:
+Dort gilt unter dem Lack Verschmutzungsgrad 1 nach IEC 60664-3, Bereich und
+Werte in [Layoutregeln.md](Layoutregeln.md) 3.2.
 
 ## Elektronik
 
@@ -299,8 +301,12 @@ Die vollständige Liste steht im Schaltplan und in
   - E4: 100 mA oder 2,5 A Kontaktbelastung, Notaus auf dem I/O-Board oder auf
     dem E-Stop Extension Board (siehe [Anforderungen.md](Anforderungen.md)).
   - Isolation `G5Q` zwischen Spule und Kontakt im Omron-Datenblatt bestätigen.
-  - Layout: Board aus dem Schaltplan aktualisieren, Footprints nachziehen,
-    Frässchlitze zwischen den Kanälen an `J702`.
+  - Layout: Board aus dem Schaltplan aktualisieren, Footprints nachziehen.
+  - Jobset `IO_Board_24V.kicad_jobset` erweitern:
+    - Lackmaske `F.Lack`/`B.Lack` (User.3/User.4) als eigene Lagen ins
+      Fertigungspaket, jeweils mit Platinenumriss (`Edge.Cuts`) und Bohrungen.
+    - Bestückungsplan oben und unten als PDF aus `F.Fab`/`B.Fab` mit
+      Designatoren, ebenfalls mit Platinenumriss und Bohrungen.
 - **Board-ID (`BOARD_ID`, GPIO 18):** Hardware fertig (AT21CS01 `IC300` bzw.
   `IC700`, Pull-up `R106` 1 kΩ auf dem RFID-Board). Offen in der Firmware:
   alle Ausgänge ohne gültige Board-ID sperren, Erstbeschreibung beim

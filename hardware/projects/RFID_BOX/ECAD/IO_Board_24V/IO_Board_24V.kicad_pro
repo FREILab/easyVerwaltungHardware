@@ -941,9 +941,6 @@
       ],
       "unconnected-(K701-Pad4)": [
         "F_ESTOP"
-      ],
-      "unconnected-(R713-Pad2)": [
-        "Signals"
       ]
     },
     "netclass_patterns": []

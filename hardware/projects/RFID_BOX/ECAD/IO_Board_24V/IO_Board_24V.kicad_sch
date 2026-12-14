@@ -5218,269 +5218,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "0_Fuse:F_MF-RX250"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "F"
-				(at 2.54 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "2.5A 72VDC"
-				(at -2.54 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "aa_MyParts:F_MF-RX250_BOU"
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "${MYCSLIB}/Datasheets/Fuse/MF-RX250_72.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "PTC RESET FUSE 72V 2.5A RADIAL"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Bourns Inc."
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer Part Number" "MF-RX250/72"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Distributor 1" "Mouser"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Distributor 1 Order Number" "652-MF-RX250/72-0"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Distributor 2" "Digi-Key"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Distributor 2 Order Number" "118-MF-RX250/72-2CT-ND"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet URL" "https://www.bourns.com/docs/product-datasheets/mf-rx72.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Current" "2.5A"
-				(at -3.81 0 90)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Speed" "PTC"
-				(at -5.08 0 90)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Voltage Rating" "72VDC"
-				(at -6.35 0 90)
-				(show_name no)
-				(do_not_autoplace yes)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "fuse"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "F_MF-RX250_0_1"
-				(polyline
-					(pts
-						(xy -1.524 2.54) (xy -1.524 1.524) (xy 1.524 -1.524) (xy 1.524 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -0.762 2.54)
-					(end 0.762 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "F_MF-RX250_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "0_Fuse:F_MF-RX025"
 			(pin_numbers
 				(hide yes)
@@ -5705,6 +5442,269 @@
 				)
 			)
 			(symbol "F_MF-RX025_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "0_Fuse:F_MF-RX250"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at 2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "2.5A 72VDC"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "aa_MyParts:F_MF-RX250_BOU"
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Fuse/MF-RX250_72.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "PTC RESET FUSE 72V 2.5A RADIAL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Bourns Inc."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part Number" "MF-RX250/72"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor 1" "Mouser"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor 1 Order Number" "652-MF-RX250/72-0"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor 2" "Digi-Key"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Distributor 2 Order Number" "118-MF-RX250/72-2CT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.bourns.com/docs/product-datasheets/mf-rx72.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Current" "2.5A"
+				(at -3.81 0 90)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Speed" "PTC"
+				(at -5.08 0 90)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage Rating" "72VDC"
+				(at -6.35 0 90)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "F_MF-RX250_0_1"
+				(polyline
+					(pts
+						(xy -1.524 2.54) (xy -1.524 1.524) (xy 1.524 -1.524) (xy 1.524 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -0.762 2.54)
+					(end 0.762 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "F_MF-RX250_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -17859,7 +17859,7 @@
 		)
 		(uuid "667bdc31-89e4-48f8-9b97-58332acc101a")
 	)
-	(text "CLEARANCE & CREEPAGE -- I/O BOARD 24V\nBinding for layout. DRC rules: IO_Board_24V.kicad_dru.\nBasis: IEC 60664-1, 250 VAC, OVC II, pollution degree 2 (IP64), group IIIa.\nF_*: max. 60 V, basic insulation for 300 V to Signals and to each other.\nMinima in mm, both layers. One value = clearance and creepage,\na/b = clearance a, creepage b.\n          |  L   |  N   |  PE  | F_x  |   F_y   | Signals\n----------|------|------|------|------|---------|---------\n  L       | 0.5  | 3.0  | 3.0  | 8.0  |   8.0   |  8.0\n  N       |      | 0.5  | 3.0  | 8.0  |   8.0   |  8.0\n  PE      |      |      |  --  | 8.0  |   8.0   |  0.2\n  F_x     |      |      |      | 1.25 | 1.5/3.2 | 1.5/3.2\n  Signals |      |      |      |      |         |  0.2\nF_x / F_y = same / other contact channel (F_REL, F_ESTOP, F_AUX).\nSignals = 24 V / 5 V logic. Nets without class (Default) get the same rules.\nBLEEDER_MID to opposite pole: 1.5. Across R703 / F700: 3.0.\nL / N to board edge: 2.0. Vias in L, N, F_*: drill min. 0.6."
+	(text "CLEARANCE & CREEPAGE -- I/O BOARD 24V\nBinding for layout. DRC rules: IO_Board_24V.kicad_dru.\nBasis: IEC 60664-1, 250 VAC, OVC II, pollution degree 2 (IP64), group IIIa.\nF_*: max. 60 V, basic insulation for 300 V to Signals and to each other.\nMinima in mm, both layers. One value = clearance and creepage,\na/b = clearance a, creepage b.\n          |  L   |  N   |  PE  | F_x  |   F_y   | Signals\n----------|------|------|------|------|---------|---------\n  L       | 0.5  | 3.0  | 3.0  | 8.0  |   8.0   |  8.0\n  N       |      | 0.5  | 3.0  | 8.0  |   8.0   |  8.0\n  PE      |      |      |  --  | 8.0  |   8.0   |  0.2\n  F_x     |      |      |      | 1.25 | 1.5/3.2 | 1.5/3.2\n  Signals |      |      |      |      |         |  0.2\nF_x / F_y = same / other contact channel (F_REL, F_ESTOP, F_AUX).\nSignals = 24 V / 5 V logic. Nets without class (Default) get the same rules.\nBLEEDER_MID to opposite pole: 1.5. Across R703 / F700: 3.0.\nL / N to board edge: 2.0. Vias in L, N, F_*: drill min. 0.6.\nCoated area \"Lack\" (rule area, dashed outline on both silk layers):\nconformal coating on both sides, IEC 60664-3 type 1 -> pollution degree 1.\nInside: F_x to F_y and F_x to Signals 1.5/1.5 (PD1 300 V: 0.75, raised to clearance).\nTop side of J702 and K700-K702 uncoated (\"Lack_aus\"): 3.2 via milled slots,\nother channels under the relays on B.Cu only."
 		(exclude_from_sim no)
 		(at 15.748 262.382 0)
 		(effects
@@ -17923,12 +17923,6 @@
 		(uuid "12413a50-134a-4da7-bc0e-5023065fdef5")
 	)
 	(junction
-		(at 180.34 147.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "15cbb6f6-a744-4615-8c38-1ed48a8afcb3")
-	)
-	(junction
 		(at 389.89 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -17957,6 +17951,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2a3e7d98-a1fb-4850-96db-1a6273b7e089")
+	)
+	(junction
+		(at 180.34 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3fbf2bb7-a715-437e-b330-39c67fb076d7")
 	)
 	(junction
 		(at 190.5 204.47)
@@ -18154,17 +18154,29 @@
 		(at 392.43 35.56)
 		(uuid "40d168da-a194-4ff1-9b12-7b5a018b2b78")
 	)
-	(no_connect
-		(at 100.33 120.65)
-		(uuid "6b8297a6-7c09-45e8-b388-0522227f5296")
+	(label "REL_NC_K"
+		(at 100.33 120.65 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "67671b8b-004c-499d-ab50-ef080d85a44d")
 	)
 	(no_connect
 		(at 283.21 95.25)
 		(uuid "c3c5a368-5f13-4bc2-a113-5ab201c4bb5d")
 	)
-	(no_connect
-		(at 100.33 170.18)
-		(uuid "ecc2d3b5-e07d-439e-bafc-71ec9e8a92cd")
+	(label "ESTOP_NC_K"
+		(at 100.33 170.18 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "30598602-4da9-4ee7-a6c4-a270bd4d4c14")
 	)
 	(wire
 		(pts
@@ -19269,16 +19281,6 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 146.05) (xy 180.34 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "87c38039-d348-4425-94ad-bddbf8e90a1d")
-	)
-	(wire
-		(pts
 			(xy 257.81 170.18) (xy 245.11 170.18)
 		)
 		(stroke
@@ -19836,6 +19838,16 @@
 			(type default)
 		)
 		(uuid "c7b88d85-2758-4a17-bbb4-9de742d8c994")
+	)
+	(wire
+		(pts
+			(xy 180.34 146.05) (xy 180.34 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ceb20f6a-8a83-4532-9f3c-e781f5d4816f")
 	)
 	(wire
 		(pts

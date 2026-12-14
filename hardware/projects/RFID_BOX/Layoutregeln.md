@@ -203,7 +203,22 @@ Kriechstrecke, a/b = Luftstrecke a, Kriechstrecke b:
   die drei Kontaktkanäle und den Logikteil, Flags an den Netznetzen. Die
   `.kicad_pro` enthält keine Muster.
 - `BLEEDER_MID` (R700–R702) zum Gegenpol 1,5 mm, über R703/F700 3,0 mm.
-- L/N ≥ 2,0 mm zur Kante; Vias in L, N und F_* mit ≥ 0,6 mm Bohrung.
-- Die 3,2 mm Kriechstrecke zwischen den Kanälen an J702 (Raster 3,5 mm)
-  erreichen Frässchlitze zwischen den Kanälen; sie werden im Layout gezeichnet,
-  nicht im Footprint. Der DRC rechnet die Schlitze bei der Kriechstrecke mit.
+- L/N ≥ 2,0 mm zur Kante; F_* ≥ 0,4 mm zur Kante; Vias in L, N und F_* mit
+  ≥ 0,6 mm Bohrung.
+- **Lackbereich `Lack`** (Regelfläche auf F.Cu/B.Cu, Lackmaske auf `F.Lack`/
+  `B.Lack` = User.3/User.4): Schutzlack nach IEC 60664-3 Schutzart 1,
+  darunter Verschmutzungsgrad 1. Dort gilt F_x zu F_y und F_x zu Signals
+  1,5 / 1,5 (Kriechstrecke PD1 300 V 0,75 mm, auf die Luftstrecke angehoben).
+  Regel `field_coated`.
+- **Oben unlackiert** bleiben J702 und K700–K702, weil der Lack unter die
+  Gehäuse nicht sicher hinkommt (Regelflächen `Lack_aus` auf F.Cu, in
+  `F.Lack` ausgespart). Dort gelten die 3,2 mm:
+  - J702: 1,0 mm breite Frässchlitze zwischen REL/E-STOP und E-STOP/AUX,
+    Bahnen neben den Schlitzen 1,5 mm breit.
+  - K700–K702: Bahnen anderer Kanäle unter den Relais nur auf B.Cu;
+    3,5 mm lange Schlitze zwischen K700 Pin 4 / K701 Pin 3 und K701 Pin 4 /
+    K702 Pin 3.
+  - Pin 4 (NC) von K700/K701 liegt im Ruhezustand auf dem Common und gehört
+    zu seinem Kanal (`REL_NC_K`, `ESTOP_NC_K`).
+- Lackierung nach dem Bestücken und Reinigen, beidseitig; Stecker und Klemmen
+  abdecken.
