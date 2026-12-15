@@ -27,6 +27,8 @@ hardware/projects/RFID_BOX_Legacy/eCAD/fp-lib-table
 /hardware/projects/RFID_BOX/ECAD/IO_Board_24V/IO_Board_24V-backups
 /hardware/projects/RFID_BOX/ECAD/MCU_Board/MCU_Board-backups
 /hardware/projects/RFID_BOX/ECAD/RFID_Board/RFID_Board-backups
+# KiCad-Sicherungen aller Projekte
+*-backups/
 
 # KiCad — Lock- und Autosave-Dateien offener Sitzungen
 ~*.lck
