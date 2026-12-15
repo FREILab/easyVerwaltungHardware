@@ -7,7 +7,7 @@ Anforderungsbasis, aus der Schaltplan, PCB-Stack, Gehäuse und erste
 Bestellung abgeleitet werden. Die konkrete technische Auslegung
 (Architekturentscheidung, Blockdiagramm, Teileliste, Schnittstellen,
 Layout-Regeln, Firmware-Zustände, Abnahmetests) steht in
-[README.md](README.md).
+[README.md](../README.md).
 
 ## Changelog
 

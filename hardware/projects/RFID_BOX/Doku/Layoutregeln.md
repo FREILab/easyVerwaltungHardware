@@ -5,7 +5,7 @@ Breiten, Via-Größen, Domänen und Abstände. Die
 `ECAD/IO_Board_230V/IO_Board_230V.kicad_dru` und `ECAD/IO_Board_24V/IO_Board_24V.kicad_dru`
 bilden sie ab.
 
-Was das Gerät ist und tut, steht in der [README](README.md), die
+Was das Gerät ist und tut, steht in der [README](../README.md), die
 Fehlerbetrachtung in [FMEA.md](FMEA.md).
 
 ## 1. Fertigungsbasis

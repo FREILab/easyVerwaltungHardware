@@ -13,18 +13,18 @@
 >   Isolierung** bei 250 V Arbeitsspannung. Eine hohe Prüfspannung in kV
 >   allein genügt nicht — sie sagt über die Isolationsklasse nichts aus.
 > - **Ein Einzelfehler darf nicht nach außen wirken.** Neue Schaltungsteile
->   werden gegen die [FMEA](FMEA.md) geprüft, bevor sie ins Layout gehen.
+>   werden gegen die [FMEA](Doku/FMEA.md) geprüft, bevor sie ins Layout gehen.
 > - **Beim geöffneten Gerät ist nichts Netzführendes berührbar.** Feste
 >   Abdeckplatten über dem I/O-Board geben nur die Feldterminals und den
 >   Sicherungshalter frei. Das RFID-Board führt kein 230 V und darf
 >   angefasst werden.
 >
 > Breiten, Abstände und Domänen stehen in
-> [Layoutregeln.md](Layoutregeln.md), die Anforderungen in
-> [Anforderungen.md](Anforderungen.md). Wo das Gerät teuer ist und was eine
-> Alternative kosten würde, führt [Kostenoptimierung.md](Kostenoptimierung.md)
+> [Layoutregeln.md](Doku/Layoutregeln.md), die Anforderungen in
+> [Anforderungen.md](Doku/Anforderungen.md). Wo das Gerät teuer ist und was eine
+> Alternative kosten würde, führt [Kostenoptimierung.md](Doku/Kostenoptimierung.md)
 > mit — keine der Positionen dort hebt eine der vier Festlegungen auf.
-> Material- und Leiterplattenkosten je Board stehen in [Kosten.md](Kosten.md).
+> Material- und Leiterplattenkosten je Board stehen in [Kosten.md](Doku/Kosten.md).
 
 ## Einleitung
 
@@ -86,7 +86,7 @@ Feldterminals, Sicherungskontakte und die Steckverbinder. Der Lack
 ersetzt keine Abstände: Kriech- und Luftstrecken werden bemessen, als wäre
 kein Lack vorhanden. Ausnahme ist der Kontaktbereich des I/O-Boards 24V:
 Dort gilt unter dem Lack Verschmutzungsgrad 1 nach IEC 60664-3, Bereich und
-Werte in [Layoutregeln.md](Layoutregeln.md) 3.2.
+Werte in [Layoutregeln.md](Doku/Layoutregeln.md) 3.2.
 
 ## Elektronik
 
@@ -165,7 +165,7 @@ keine Gehäusemasse.
 **Sicherungen.** Die Lastausgangssicherung (F300) ist gesockelt und nach dem
 Öffnen des Gehäuses ohne Löten tauschbar; eine Ersatzsicherung wird im
 Gehäuse mitgeführt. Die Gerätesicherung (F302) ist als dokumentierte
-Ausnahme fest verlötet (siehe [Anforderungen.md](Anforderungen.md), S5). Vor
+Ausnahme fest verlötet (siehe [Anforderungen.md](Doku/Anforderungen.md), S5). Vor
 F302 liegt R303, ein Sicherungswiderstand mit 10 Ω, der den Kurzschlussstrom
 im Steuerzweig auf rund 25 A begrenzt — unter das Ausschaltvermögen von 35 A
 der MRT.
@@ -282,16 +282,16 @@ Die vollständige Liste steht im Schaltplan und in
 ## TODO
 
 - **Delta-Review I/O-Board (Marc Ihle):** Alle 9 Punkte aus
-  [Review_IO_Board.md](Review_IO_Board.md) umgesetzt, Exporte erzeugt und
+  [Review_IO_Board.md](Review/Review_IO_Board.md) umgesetzt, Exporte erzeugt und
   Rückmeldung in [Review_Marc_Ihle.xlsx](Review/Review_Marc_Ihle.xlsx)
   eingetragen — bereit zur Delta-Review.
 - **Review RFID-Board (Marc Ihle):** Stand in
-  [Review_RFID_Board.md](Review_RFID_Board.md) nachgezogen (2026-12-08) —
+  [Review_RFID_Board.md](Review/Review_RFID_Board.md) nachgezogen (2026-12-08) —
   RFID-04, -07, -10, -12, -13, -14 umgesetzt; offen bzw. nicht umgesetzt
   sind RFID-01 (Buzzer an zwei GPIOs), RFID-03 (keine Stroko) und RFID-08;
   RFID-02, -09 und -11 teilweise bzw. durch Umbauten überholt.
 - **Review vor Bestellung:** Befunde in
-  [Review_2026-12-08.md](Review_2026-12-08.md).
+  [Review_2026-12-08.md](Review/Review_2026-12-08.md).
 
 ### Offen aus der Bauteilplanung
 

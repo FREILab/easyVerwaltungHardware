@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>A2 Poster (Hell): RFID Box / Machine Node V1.0 (FREILab Freiburg e.V.)</title>
+<style>
+  @page {
+    size: 420mm 594mm;
+    margin: 0;
+  }
+
+  :root {
+    --bg-deep: #F4F6F8;
+    --bg-card: #FFFFFF;
+    --bg-card-2: #F7F9FB;
+    --border: #D5DCE4;
+    --border-gold: #C99A2E;
+    --gold: #9A6F0A;
+    --gold-soft: #855E06;
+    --wago: #E85D04;
+    --v230: #C2410C;
+    --v24: #0E7490;
+    --selv: #15803D;
+    --iso: #7E22CE;
+    --red: #DC2626;
+    --ink: #111418;
+    --muted: #4B5563;
+    --dim: #6B7280;
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  body {
+    background: #E5E9EF;
+    font-family: var(--font-sans);
+    color: var(--ink);
+  }
+
+  .poster {
+    width: 420mm;
+    height: 594mm;
+    background: linear-gradient(160deg, #FAFBFC 0%, #F2F5F8 55%, #EBEEF3 100%);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 13mm 14mm 11mm 14mm;
+    gap: 7mm;
+  }
+
+  /* Subtle background topographic contours */
+  .bg-topo {
+    position: absolute;
+    inset: 0;
+    opacity: 0.13;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .poster > *:not(.bg-topo) {
+    position: relative;
+    z-index: 2;
+  }
+
+  /* ── HEADER ───────────────────────────────────────────── */
+  .poster-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding-bottom: 5.5mm;
+    border-bottom: 1.5pt solid var(--gold);
+  }
+
+  .ph-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-mono);
+    font-size: 11pt;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 2.5mm;
+  }
+
+  .ph-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--wago);
+  }
+
+  .ph-title {
+    font-size: 40pt;
+    font-weight: 900;
+    letter-spacing: -0.025em;
+    line-height: 0.98;
+    color: #111418;
+  }
+
+  .ph-title span {
+    color: var(--gold);
+    font-weight: 500;
+    font-size: 24pt;
+    margin-left: 10px;
+  }
+
+  .ph-sub {
+    margin-top: 2.5mm;
+    font-size: 13pt;
+    color: #374151;
+    font-weight: 400;
+  }
+
+  .ph-right {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 3mm;
+  }
+
+  .coord-pill {
+    font-family: var(--font-mono);
+    font-size: 9.5pt;
+    color: var(--gold-soft);
+    border: 0.8pt solid var(--border-gold);
+    background: rgba(201, 154, 46, 0.10);
+    padding: 3px 10px;
+    border-radius: 4px;
+    letter-spacing: 0.06em;
+  }
+
+  .variant-pills {
+    display: flex;
+    gap: 6px;
+  }
+
+  .vpill {
+    font-family: var(--font-mono);
+    font-size: 8.8pt;
+    font-weight: 700;
+    padding: 3.5px 9px;
+    border-radius: 4px;
+    white-space: nowrap;
+  }
+
+  .vpill.p230 { background: #FFF4EC; border: 1pt solid var(--v230); color: #9A3412; }
+  .vpill.p24  { background: #ECFEFF; border: 1pt solid var(--v24);  color: #155E75; }
+  .vpill.pselv{ background: #F0FDF4; border: 1pt solid var(--selv); color: #166534; }
+
+  /* ── TOP SECTION: INFO RAIL + 24-DEGREE EXPLODED HERO ── */
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 102mm 1fr;
+    gap: 7mm;
+    height: 274mm;
+  }
+
+  .left-rail {
+    display: flex;
+    flex-direction: column;
+    gap: 5.5mm;
+  }
+
+  .card {
+    background: var(--bg-card);
+    border: 0.8pt solid var(--border);
+    border-radius: 8px;
+    padding: 5mm 5.5mm;
+  }
+
+  .card-title {
+    font-family: var(--font-mono);
+    font-size: 9.5pt;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 3.5mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .card-title span.ct-tag {
+    font-size: 8pt;
+    color: var(--muted);
+    font-weight: 500;
+  }
+
+  /* Key metrics 2x3 */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3mm;
+  }
+
+  .kpi {
+    background: var(--bg-card-2);
+    border: 0.7pt solid var(--border);
+    border-top: 2pt solid var(--gold);
+    border-radius: 5px;
+    padding: 3mm 3.5mm;
+  }
+
+  .kpi.k-orange { border-top-color: var(--wago); }
+  .kpi.k-cyan   { border-top-color: var(--v24); }
+  .kpi.k-purple { border-top-color: var(--iso); }
+  .kpi.k-green  { border-top-color: var(--selv); }
+
+  .kpi-val {
+    font-family: var(--font-mono);
+    font-size: 16pt;
+    font-weight: 800;
+    color: #111418;
+    line-height: 1.05;
+  }
+
+  .kpi-lbl {
+    font-size: 8.2pt;
+    color: var(--muted);
+    margin-top: 1.2mm;
+    line-height: 1.2;
+  }
+
+  /* Device + Live UI Card */
+  .ui-showcase {
+    display: grid;
+    grid-template-columns: 0.92fr 1.15fr;
+    gap: 3.5mm;
+    align-items: center;
+  }
+
+  .enclosure-frame {
+    background: #FFFFFF;
+    border: 0.7pt solid var(--border);
+    border-radius: 6px;
+    padding: 2mm;
+    text-align: center;
+  }
+
+  .enclosure-frame img {
+    width: 100%;
+    height: 36mm;
+    object-fit: contain;
+    display: block;
+  }
+
+  .lcd-bezel {
+    background: #06080C;
+    border: 1.6pt solid #374151;
+    border-radius: 6px;
+    padding: 2mm;
+  }
+
+  .ui-note {
+    margin-top: 2.5mm;
+    font-size: 8.2pt;
+    color: var(--muted);
+    line-height: 1.32;
+  }
+
+  /* Safety & Timing compact card */
+  .safety-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 2.2mm;
+    font-size: 8.4pt;
+    color: #374151;
+  }
+
+  .safety-list li {
+    padding-left: 11px;
+    position: relative;
+    line-height: 1.28;
+  }
+
+  .safety-list li::before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: var(--wago);
+    font-weight: 800;
+  }
+
+  .safety-list strong { color: #111418; }
+
+  /* ── HERO STAGE: 24-DEGREE GERBER EXPLOSION ───────────── */
+  .hero-stage {
+    background: linear-gradient(180deg, #FFFFFF 0%, #F7F9FC 100%);
+    border: 1pt solid var(--border-gold);
+    border-radius: 10px;
+    padding: 5.5mm 6mm 5mm 6mm;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .stage-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2mm;
+  }
+
+  .stage-title {
+    font-family: var(--font-mono);
+    font-size: 10.5pt;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  .stage-badge {
+    font-family: var(--font-mono);
+    font-size: 8.5pt;
+    color: #1F2937;
+    background: #F1F5F9;
+    border: 0.6pt solid var(--border);
+    padding: 2.5px 8px;
+    border-radius: 4px;
+  }
+
+  .exploded-twin {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 4mm;
+    align-items: stretch;
+  }
+
+  .stack-col {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .stack-col-head {
+    font-family: var(--font-mono);
+    font-size: 9pt;
+    font-weight: 700;
+    color: #111418;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 1mm;
+  }
+
+  .stack-col-head .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+  }
+
+  .stack-svg-wrap {
+    flex: 1;
+    position: relative;
+  }
+
+  /* ── LOWER SECTION: COMPONENT ANATOMY CALLOUTS ────────── */
+  .anatomy-section {
+    flex: 1;
+    background: var(--bg-card);
+    border: 0.8pt solid var(--border);
+    border-radius: 10px;
+    padding: 5.5mm 6.5mm 5mm 6.5mm;
+    display: flex;
+    flex-direction: column;
+    gap: 4.5mm;
+  }
+
+  .anatomy-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1pt solid var(--border);
+    padding-bottom: 2.5mm;
+  }
+
+  .anatomy-head h2 {
+    font-size: 14pt;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #111418;
+  }
+
+  .anatomy-head h2 span {
+    color: var(--gold);
+    margin-left: 8px;
+    font-weight: 500;
+    font-size: 11pt;
+  }
+
+  .anatomy-head .ah-sub {
+    font-family: var(--font-mono);
+    font-size: 8.8pt;
+    color: var(--muted);
+  }
+
+  .boards-4grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5mm;
+  }
+
+  .board-callout-card {
+    background: #F7F9FB;
+    border: 0.8pt solid var(--border);
+    border-radius: 7px;
+    padding: 3mm 3mm 2.5mm 3mm;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .board-callout-card.bc-selv { border-top: 2.2pt solid var(--selv); }
+  .board-callout-card.bc-230  { border-top: 2.2pt solid var(--v230); }
+  .board-callout-card.bc-24   { border-top: 2.2pt solid var(--v24); }
+
+  .bc-label {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2mm;
+    font-family: var(--font-mono);
+    font-size: 8.4pt;
+    font-weight: 700;
+    color: #111418;
+  }
+
+  .bc-label span {
+    font-size: 7.4pt;
+    font-weight: 500;
+    color: var(--muted);
+  }
+
+  .bc-svg-box {
+    width: 100%;
+    height: 82mm;
+  }
+
+  /* 4-column Component Legend */
+  .legend-4grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5mm;
+    flex: 1;
+  }
+
+  .leg-col {
+    display: flex;
+    flex-direction: column;
+    gap: 2.3mm;
+  }
+
+  .leg-item {
+    display: grid;
+    grid-template-columns: 18px 1fr;
+    gap: 5px;
+    align-items: start;
+    font-size: 8.1pt;
+    line-height: 1.28;
+    color: #374151;
+  }
+
+  .leg-num {
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-mono);
+    font-size: 7.6pt;
+    font-weight: 800;
+    color: #FFFFFF;
+    margin-top: 1px;
+  }
+
+  .ln-selv { background: var(--selv); }
+  .ln-230  { background: var(--v230); }
+  .ln-24   { background: var(--v24); }
+
+  .leg-item strong {
+    color: #111418;
+    font-weight: 700;
+  }
+
+  .leg-item .ref {
+    font-family: var(--font-mono);
+    font-size: 7.5pt;
+    color: var(--gold-soft);
+  }
+
+  /* ── FOOTER ───────────────────────────────────────────── */
+  .poster-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 3mm;
+    border-top: 0.8pt solid var(--border);
+    font-family: var(--font-mono);
+    font-size: 8.5pt;
+    color: var(--muted);
+  }
+
+  .poster-footer strong { color: var(--gold); }
+</style>
+</head>
+<body>
+
+<div class="poster">
+  <!-- Subtile Schauinsland-Höhenlinien im Hintergrund -->
+  <svg class="bg-topo" viewBox="0 0 1200 1700" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none" stroke="#E5B94E" stroke-width="1.4">
+      <path d="M-50,240 C180,150 380,310 620,210 C860,110 1020,260 1260,160"/>
+      <path d="M-50,320 C210,220 420,390 660,290 C900,190 1050,330 1260,240"/>
+      <path d="M-50,410 C240,300 460,470 700,370 C940,270 1080,410 1260,330"/>
+      <path d="M-50,920 C160,840 360,990 590,880 C820,770 1010,940 1260,830"/>
+      <path d="M-50,1010 C190,930 390,1080 620,970 C850,860 1040,1020 1260,920"/>
+      <path d="M-50,1480 C200,1390 420,1540 680,1440 C920,1350 1080,1500 1260,1410"/>
+      <path d="M-50,1570 C230,1480 450,1620 710,1530 C950,1440 1100,1580 1260,1500"/>
+    </g>
+  </svg>
+
+  <!-- ════════════════════════════════════════════════════════
+       HEADER
+       ════════════════════════════════════════════════════════ -->
+  <header class="poster-header">
+    <div>
+      <div class="ph-brand"><span class="ph-dot"></span> FREILab Freiburg e.V. · Open Hardware Engineering</div>
+      <div class="ph-title">RFID BOX <span>Machine Node V1.0</span></div>
+      <div class="ph-sub">Sichere Maschinenfreischaltung per RFID, Live-Lastmessung &amp; zweistufige Abschaltung</div>
+    </div>
+    <div class="ph-right">
+      <div class="coord-pill">SCHAUINSLAND 1284 m · 47°54'43"N 07°53'55"E</div>
+      <div class="variant-pills">
+        <span class="vpill p230">230 V AC · 8 A / 800 W Motor</span>
+        <span class="vpill p24">24 V DC · 3× Pot.-Frei</span>
+        <span class="vpill pselv">4-Lagen SELV · 13,56 MHz</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ════════════════════════════════════════════════════════
+       UPPER HALF: INFO RAIL + 24° GERBER EXPLOSION HERO
+       ════════════════════════════════════════════════════════ -->
+  <section class="hero-grid">
+    <!-- Left Rail -->
+    <div class="left-rail">
+      <!-- Key Specs -->
+      <div class="card">
+        <div class="card-title">System-Kennwerte <span class="ct-tag">REV 1.0</span></div>
+        <div class="kpi-grid">
+          <div class="kpi k-purple">
+            <div class="kpi-val">8,0 mm</div>
+            <div class="kpi-lbl">Luft- &amp; Kriechstrecke Netz ↔ SELV</div>
+          </div>
+          <div class="kpi k-orange">
+            <div class="kpi-val">800 W</div>
+            <div class="kpi-lbl">Motorlast direkt trennbar (230 V)</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-val">1500 A</div>
+            <div class="kpi-lbl">Ausschaltvermögen Keramiksicherung</div>
+          </div>
+          <div class="kpi k-cyan">
+            <div class="kpi-val">24V / 1A</div>
+            <div class="kpi-lbl">bzw. 12V / 2A pot.-freie Schützkontakte</div>
+          </div>
+          <div class="kpi k-green">
+            <div class="kpi-val">13,56 MHz</div>
+            <div class="kpi-lbl">Berührungslose Always-On-Prüfung</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-val">70 µm Cu</div>
+            <div class="kpi-lbl">2 oz Kupfer im 8-A-Lastpfad (230 V)</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Enclosure + Real LCD UI -->
+      <div class="card">
+        <div class="card-title">Gerät &amp; Display-UI <span class="ct-tag">2,0″ IPS · 320×240</span></div>
+        <div class="ui-showcase">
+          <div class="enclosure-frame">
+            <img src="assets/rfid_box_enclosure.jpg" alt="RFID Box Gehäuse">
+          </div>
+          <div class="lcd-bezel">
+            <!-- Pixelgenaues SVG des echten LCD-Tests (test/display-er-tft020-nucleo) -->
+            <svg viewBox="0 0 320 240" width="100%" xmlns="http://www.w3.org/2000/svg">
+              <rect width="320" height="240" fill="#0C101A"/>
+              <rect width="320" height="40" fill="#204078"/>
+              <text x="14" y="27" font-family="sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Max Mustermann</text>
+              <rect x="10" y="48" width="300" height="88" rx="12" fill="#2ECC60"/>
+              <text x="160" y="99" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="800" fill="#082814">Relais aktiv</text>
+              <rect x="26" y="120" width="268" height="6" rx="2" fill="#1E9646"/>
+              <rect x="122" y="120" width="60" height="6" rx="2" fill="#DCFFE6"/>
+              <text x="16" y="168" font-family="sans-serif" font-size="14" fill="#8C96A5">Dauer</text>
+              <text x="168" y="168" font-family="sans-serif" font-size="14" fill="#8C96A5">Leistung</text>
+              <text x="16" y="208" font-family="sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">00:42:18</text>
+              <text x="168" y="208" font-family="sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">1,3 kW</text>
+            </svg>
+          </div>
+        </div>
+        <div class="ui-note">
+          3D-gedrucktes Gehäuse (IP5x angestrebt), 8× RGB-Statusleiste über dem Display, beleuchtete Stopp- &amp; Aux-Taster und Live-Anzeige von Nutzername, Laufzeit und Leistung.
+        </div>
+      </div>
+
+      <!-- Safety & Two-stage Shutdown -->
+      <div class="card" style="flex:1; display:flex; flex-direction:column; justify-content:space-between;">
+        <div>
+          <div class="card-title">Sicherheitsarchitektur <span class="ct-tag">IEC 60664-1</span></div>
+          <ul class="safety-list">
+            <li><strong>8-mm-Barriere fix:</strong> Verstärkte Isolierung Netz ↔ SELV auf allen Lagen und am Kabel.</li>
+            <li><strong>Einzelfehlersicher:</strong> High-Side-PMOS + Low-Side-NMOS in Reihe an getrennten GPIOs.</li>
+            <li><strong>Berührschutz (IP20):</strong> Feste Abdeckplatten über dem I/O-Board; RFID-Board komplett SELV.</li>
+            <li><strong>Zweistufiger Stopp:</strong> E-Stop öffnet sofort (&lt;100 ms) für Bremsung; Hauptversorgung trennt erst nach Nachlaufzeit (10 s / 60 s).</li>
+          </ul>
+        </div>
+        <!-- Mini Timing Bar -->
+        <svg viewBox="0 0 280 56" width="100%" style="margin-top:3mm;" xmlns="http://www.w3.org/2000/svg">
+          <rect x="64" y="6" width="60" height="36" fill="rgba(52,211,153,0.1)"/>
+          <rect x="124" y="6" width="90" height="36" fill="rgba(249,115,22,0.12)"/>
+          <rect x="214" y="6" width="62" height="36" fill="#F1F5F9"/>
+          <line x1="124" y1="6" x2="124" y2="44" stroke="#EF4444" stroke-width="1.2" stroke-dasharray="3,2"/>
+          <line x1="214" y1="6" x2="214" y2="44" stroke="#9CA3AF" stroke-width="1" stroke-dasharray="3,2"/>
+          <text x="2" y="19" font-family="ui-monospace,monospace" font-size="7.5" font-weight="700" fill="#EF4444">E-STOP</text>
+          <polyline points="64,21 68,12 125,12 125,21 274,21" fill="none" stroke="#EF4444" stroke-width="1.8"/>
+          <text x="2" y="36" font-family="ui-monospace,monospace" font-size="7.5" font-weight="700" fill="#F97316">POWER</text>
+          <polyline points="64,38 68,29 214,29 214,38 274,38" fill="none" stroke="#F97316" stroke-width="1.8"/>
+          <text x="124" y="53" text-anchor="middle" font-family="sans-serif" font-size="7" font-weight="700" fill="#EF4444">Stopp (&lt;100 ms)</text>
+          <text x="214" y="53" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#4B5563">Nachlauf Ende</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════════════════════
+         HERO STAGE: 24° GERBER-LAYER-EXPLOSION + SCHWEBENDE 3D-BOARDS
+         ══════════════════════════════════════════════════════ -->
+    <div class="hero-stage">
+      <div class="stage-header">
+        <div class="stage-title">24°-Explosionsansicht: Gerber-Lagenaufbau &amp; 3D-Baugruppen</div>
+        <div class="stage-badge">ELEVATION 24° · ECHTE KICAD-GERBER &amp; RAYTRACING-RENDERS</div>
+      </div>
+
+      <div class="exploded-twin">
+        <!-- ── LEFT STACK: RFID-BOARD (4-LAGEN + 3D IN DER LUFT) ── -->
+        <div class="stack-col">
+          <div class="stack-col-head">
+            <span class="dot" style="background:var(--selv);"></span>
+            RFID-Board (4-Lagen SELV · im Deckel)
+          </div>
+          <div class="stack-svg-wrap">
+            <svg viewBox="0 0 430 695" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <filter id="glow-soft" x="-15%" y="-15%" width="130%" height="130%">
+                  <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.22"/>
+                </filter>
+              </defs>
+
+              <!-- Vertikale goldene Ausrichtungslinien (verbinden 3D-Board & alle 5 Gerber-Layer) -->
+              <line x1="88"  y1="125" x2="88"  y2="585" stroke="#E5B94E" stroke-width="0.9" stroke-dasharray="4,4" opacity="0.45"/>
+              <line x1="255" y1="125" x2="255" y2="585" stroke="#E5B94E" stroke-width="0.9" stroke-dasharray="4,4" opacity="0.45"/>
+              <line x1="175" y1="175" x2="175" y2="635" stroke="#E5B94E" stroke-width="0.9" stroke-dasharray="4,4" opacity="0.45"/>
+
+              <!-- L4: B.Cu (Bottom Copper, Cyan) -->
+              <g transform="translate(175, 588) scale(1, 0.407) rotate(-30)" filter="url(#glow-soft)">
+                <rect x="-86" y="-96" width="172" height="192" rx="8" fill="#0B131B" fill-opacity="0.92" stroke="#38BDF8" stroke-width="1.6"/>
+                <image href="assets/gerber_colored/rfid_B.Cu.svg" x="-86" y="-96" width="172" height="192" opacity="0.95"/>
+              </g>
+              <line x1="292" y1="588" x2="318" y2="588" stroke="#38BDF8" stroke-width="1.2"/>
+              <circle cx="292" cy="588" r="2.8" fill="#38BDF8"/>
+              <text x="323" y="585" font-family="ui-monospace,monospace" font-size="11.5" font-weight="800" fill="#0369A1">L4 · B.Cu</text>
+              <text x="323" y="599" font-family="sans-serif" font-size="9.5" fill="#4B5563">NFC-IC, USB-C, Taster</text>
+
+              <!-- L3: In2.Cu (Power Plane +3V3/+5V, Orange) -->
+              <g transform="translate(175, 502) scale(1, 0.407) rotate(-30)" filter="url(#glow-soft)">
+                <rect x="-86" y="-96" width="172" height="192" rx="8" fill="#14100C" fill-opacity="0.92" stroke="#FB923C" stroke-width="1.6"/>
+                <image href="assets/gerber_colored/rfid_In2.Cu.svg" x="-86" y="-96" width="172" height="192" opacity="0.92"/>
+              </g>
+              <line x1="292" y1="502" x2="318" y2="502" stroke="#FB923C" stroke-width="1.2"/>
+              <circle cx="292" cy="502" r="2.8" fill="#FB923C"/>
+              <text x="323" y="499" font-family="ui-monospace,monospace" font-size="11.5" font-weight="800" fill="#C2410C">L3 · Power</text>
+              <text x="323" y="513" font-family="sans-serif" font-size="9.5" fill="#4B5563">+3V3 &amp; +5V Flächen</text>
+
+              <!-- L2: In1.Cu (GND Plane mit Antennen-Keepout, Smaragd) -->
+              <g transform="translate(175, 416) scale(1, 0.407) rotate(-30)" filter="url(#glow-soft)">
+                <rect x="-86" y="-96" width="172" height="192" rx="8" fill="#0B1712" fill-opacity="0.92" stroke="#34D399" stroke-width="1.6"/>
+                <image href="assets/gerber_colored/rfid_In1.Cu.svg" x="-86" y="-96" width="172" height="192" opacity="0.92"/>
+              </g>
+              <line x1="292" y1="416" x2="318" y2="416" stroke="#34D399" stroke-width="1.2"/>
+              <circle cx="292" cy="416" r="2.8" fill="#34D399"/>
+              <text x="323" y="413" font-family="ui-monospace,monospace" font-size="11.5" font-weight="800" fill="#15803D">L2 · GND</text>
+              <text x="323" y="427" font-family="sans-serif" font-size="9.5" fill="#4B5563">Keepout unter Antenne</text>
+
+              <!-- L1: F.Cu (Top Copper, Gold) -->
+              <g transform="translate(175, 330) scale(1, 0.407) rotate(-30)" filter="url(#glow-soft)">
+                <rect x="-86" y="-96" width="172" height="192" rx="8" fill="#15130C" fill-opacity="0.92" stroke="#E5B94E" stroke-width="1.6"/>
+                <image href="assets/gerber_colored/rfid_F.Cu.svg" x="-86" y="-96" width="172" height="192" opacity="0.95"/>
+              </g>
+              <line x1="292" y1="330" x2="318" y2="330" stroke="#E5B94E" stroke-width="1.2"/>
+              <circle cx="292" cy="330" r="2.8" fill="#E5B94E"/>
+              <text x="323" y="327" font-family="ui-monospace,monospace" font-size="11.5" font-weight="800" fill="#9A6F0A">L1 · F.Cu</text>
+              <text x="323" y="341" font-family="sans-serif" font-size="9.5" fill="#4B5563">13,56-MHz-Spule, 90Ω</text>
+
+              <!-- F.Silkscreen (Schauinsland-Höhenlinien, Weiß) -->
+              <g transform="translate(175, 246) scale(1, 0.407) rotate(-30)" filter="url(#glow-soft)">
+                <rect x="-86" y="-96" width="172" height="192" rx="8" fill="#0E1116" fill-opacity="0.88" stroke="#374151" stroke-width="1.1" stroke-dasharray="3,2"/>
+                <image href="assets/gerber_colored/rfid_F.Silkscreen.svg" x="-86" y="-96" width="172" height="192" opacity="0.98"/>
+              </g>
+              <line x1="292" y1="246" x2="318" y2="246" stroke="#374151" stroke-width="1.1"/>
+              <circle cx="292" cy="246" r="2.5" fill="#374151"/>
+              <text x="323" y="243" font-family="ui-monospace,monospace" font-size="11.5" font-weight="800" fill="#111418">Silkscreen</text>
+              <text x="323" y="257" font-family="sans-serif" font-size="9.5" fill="#4B5563">Schauinsland-Topo</text>
+
+              <!-- SCHWEBENDES 3D-BOARD IN DER LUFT (Raytraced 24°) -->
+              <image href="assets/rfid_board_24deg.png" x="-10" y="-8" width="375" height="235" filter="url(#glow-soft)"/>
+              <text x="323" y="96" font-family="ui-monospace,monospace" font-size="11.5" font-weight="800" fill="#111418">3D-Baugruppe</text>
+              <text x="323" y="110" font-family="sans-serif" font-size="9.5" fill="#4B5563">Display, ESP32-S3,</text>
+              <text x="323" y="122" font-family="sans-serif" font-size="9.5" fill="#4B5563">8× RGB-LED, Antenne</text>
+            </svg>
+          </div>
+        </div>
+
+        <!-- ── RIGHT STACK: I/O-BOARD 230V (2-LAGEN 70µm + 3D) + 24V TWIN ── -->
+        <div class="stack-col">
+          <div class="stack-col-head">
+            <span class="dot" style="background:var(--v230);"></span>
+            I/O-Board 230V (70 µm Cu) &amp; 24V-Schwester
+          </div>
+          <div class="stack-svg-wrap">
+            <svg viewBox="0 0 410 695" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+              <!-- Ausrichtungslinien 230V -->
+              <line x1="90"  y1="145" x2="90"  y2="450" stroke="#F97316" stroke-width="0.9" stroke-dasharray="4,4" opacity="0.45"/>
+              <line x1="242" y1="145" x2="242" y2="450" stroke="#F97316" stroke-width="0.9" stroke-dasharray="4,4" opacity="0.45"/>
+
+              <!-- L2: B.Cu (70µm, Violett) -->
+              <g transform="translate(166, 442) scale(1, 0.407) rotate(-30)" filter="url(#glow-soft)">
+                <rect x="-82" y="-86" width="164" height="172" rx="6" fill="#130E1C" fill-opacity="0.92" stroke="#A78BFA" stroke-width="1.6"/>
+                <image href="assets/gerber_colored/io230_B.Cu.svg" x="-82" y="-86" width="164" height="172" opacity="0.95"/>
+              </g>
+              <line x1="274" y1="442" x2="298" y2="442" stroke="#A78BFA" stroke-width="1.2"/>
+              <circle cx="274" cy="442" r="2.8" fill="#A78BFA"/>
+              <text x="303" y="439" font-family="ui-monospace,monospace" font-size="11.5" font-weight="800" fill="#6D28D9">L2 · B.Cu</text>
+              <text x="303" y="453" font-family="sans-serif" font-size="9.5" fill="#4B5563">70 µm, ISO-Insel</text>
+
+              <!-- L1: F.Cu (70µm, Amber/Gold) -->
+              <g transform="translate(166, 355) scale(1, 0.407) rotate(-30)" filter="url(#glow-soft)">
+                <rect x="-82" y="-86" width="164" height="172" rx="6" fill="#19130A" fill-opacity="0.92" stroke="#F59E0B" stroke-width="1.6"/>
+                <image href="assets/gerber_colored/io230_F.Cu.svg" x="-82" y="-86" width="164" height="172" opacity="0.95"/>
+              </g>
+              <line x1="274" y1="355" x2="298" y2="355" stroke="#F59E0B" stroke-width="1.2"/>
+              <circle cx="274" cy="355" r="2.8" fill="#F59E0B"/>
+              <text x="303" y="352" font-family="ui-monospace,monospace" font-size="11.5" font-weight="800" fill="#B45309">L1 · F.Cu</text>
+              <text x="303" y="366" font-family="sans-serif" font-size="9.5" fill="#4B5563">4-mm-Lastpfad, 8mm</text>
+
+              <!-- F.Silkscreen -->
+              <g transform="translate(166, 272) scale(1, 0.407) rotate(-30)" filter="url(#glow-soft)">
+                <rect x="-82" y="-86" width="164" height="172" rx="6" fill="#0E1116" fill-opacity="0.88" stroke="#374151" stroke-width="1.1" stroke-dasharray="3,2"/>
+                <image href="assets/gerber_colored/io230_F.Silkscreen.svg" x="-82" y="-86" width="164" height="172" opacity="0.96"/>
+              </g>
+              <line x1="274" y1="272" x2="298" y2="272" stroke="#374151" stroke-width="1.1"/>
+              <circle cx="274" cy="272" r="2.5" fill="#374151"/>
+              <text x="303" y="269" font-family="ui-monospace,monospace" font-size="11.5" font-weight="800" fill="#111418">Silkscreen</text>
+              <text x="303" y="283" font-family="sans-serif" font-size="9.5" fill="#4B5563">8-mm-Barriere</text>
+
+              <!-- SCHWEBENDES 3D-BOARD 230V IN DER LUFT -->
+              <image href="assets/io_230v_24deg.png" x="-26" y="-2" width="318" height="224" filter="url(#glow-soft)"/>
+              <line x1="274" y1="100" x2="298" y2="100" stroke="#C2410C" stroke-width="1.1"/>
+              <circle cx="274" cy="100" r="2.5" fill="#C2410C"/>
+              <text x="303" y="96" font-family="ui-monospace,monospace" font-size="11.5" font-weight="800" fill="#C2410C">3D · 230 V</text>
+              <text x="303" y="110" font-family="sans-serif" font-size="9.5" fill="#4B5563">Lastrelais 30 A,</text>
+              <text x="303" y="122" font-family="sans-serif" font-size="9.5" fill="#4B5563">WAGO, 10 A Fuse</text>
+
+              <!-- Trennlinie zur 24V-Variante -->
+              <line x1="12" y1="504" x2="398" y2="504" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4,3"/>
+
+              <!-- 24V-SCHWESTER IN 24° -->
+              <image href="assets/io_24v_24deg.png" x="-2" y="505" width="275" height="190" filter="url(#glow-soft)"/>
+              <rect x="268" y="534" width="136" height="132" rx="6" fill="#ECFEFF" stroke="#0E7490" stroke-width="0.9"/>
+              <text x="278" y="555" font-family="ui-monospace,monospace" font-size="11" font-weight="800" fill="#0E7490">VARIANTE 24 V</text>
+              <text x="278" y="575" font-family="sans-serif" font-size="9.5" fill="#1F2937">• 3× Relais pot.-frei</text>
+              <text x="278" y="592" font-family="sans-serif" font-size="9.5" fill="#1F2937">• 24V/1A · 12V/2A</text>
+              <text x="278" y="609" font-family="sans-serif" font-size="9.5" fill="#1F2937">• E-Stop fail-safe</text>
+              <text x="278" y="626" font-family="sans-serif" font-size="9.5" fill="#1F2937">• 35 µm Cu + Lack</text>
+              <text x="278" y="643" font-family="sans-serif" font-size="9.5" fill="#1F2937">• für 400-V-Schütze</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       LOWER HALF: BAUTEIL-ANATOMIE (ALLE 4 ANSICHTEN + 19 CALLOUTS)
+       ════════════════════════════════════════════════════════ -->
+  <section class="anatomy-section">
+    <div class="anatomy-head">
+      <h2>Bauteil-Anatomie <span>Was macht welches Bauteil?</span></h2>
+      <div class="ah-sub">Mattschwarze 3D-Renders (Top &amp; Bottom) · Alle Kernfunktionen erklärt</div>
+    </div>
+
+    <!-- 4 Boards mit nummerierten Callout-Pins -->
+    <div class="boards-4grid">
+      <!-- 1. RFID Board TOP -->
+      <div class="board-callout-card bc-selv">
+        <div class="bc-label">RFID-Board (Top) <span>SELV · Deckel</span></div>
+        <div class="bc-svg-box">
+          <svg viewBox="0 0 300 300" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+            <image href="assets/rfid_board_top.png" x="6" y="4" width="288" height="292"/>
+            <!-- 1: 8x RGB LEDs -->
+            <circle cx="148" cy="24" r="11" fill="#16A34A" stroke="#FFFFFF" stroke-width="2"/>
+            <text x="148" y="28" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" font-weight="800" fill="#FFFFFF">1</text>
+            <!-- 2: 2" IPS Display -->
+            <circle cx="132" cy="96" r="11" fill="#16A34A" stroke="#FFFFFF" stroke-width="2"/>
+            <text x="132" y="100" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" font-weight="800" fill="#FFFFFF">2</text>
+            <!-- 3: ESP32-S3 -->
+            <circle cx="242" cy="96" r="11" fill="#16A34A" stroke="#FFFFFF" stroke-width="2"/>
+            <text x="242" y="100" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" font-weight="800" fill="#FFFFFF">3</text>
+            <!-- 4: 13.56 MHz Antenne -->
+            <circle cx="150" cy="215" r="11" fill="#16A34A" stroke="#FFFFFF" stroke-width="2"/>
+            <text x="150" y="219" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" font-weight="800" fill="#FFFFFF">4</text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- 2. RFID Board BOTTOM -->
+      <div class="board-callout-card bc-selv">
+        <div class="bc-label">RFID-Board (Bottom) <span>NFC · USB · I/O</span></div>
+        <div class="bc-svg-box">
+          <svg viewBox="0 0 300 300" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+            <image href="assets/rfid_board_bot.png" x="6" y="4" width="288" height="292"/>
+            <!-- 5: 14-pol FFC -->
+            <circle cx="66" cy="64" r="11" fill="#16A34A" stroke="#FFFFFF" stroke-width="2"/>
+            <text x="66" y="68" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" font-weight="800" fill="#FFFFFF">5</text>
+            <!-- 6: Piezo Buzzer -->
+            <circle cx="160" cy="54" r="11" fill="#16A34A" stroke="#FFFFFF" stroke-width="2"/>
+            <text x="160" y="58" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" font-weight="800" fill="#FFFFFF">6</text>
+            <!-- 7: USB-C + Schottky -->
+            <circle cx="254" cy="46" r="11" fill="#16A34A" stroke="#FFFFFF" stroke-width="2"/>
+            <text x="254" y="50" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" font-weight="800" fill="#FFFFFF">7</text>
+            <!-- 8: 3.3V Regler -->
+            <circle cx="58" cy="158" r="11" fill="#16A34A" stroke="#FFFFFF" stroke-width="2"/>
+            <text x="58" y="162" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" font-weight="800" fill="#FFFFFF">8</text>
+            <!-- 9: CLRC663 NFC -->
+            <circle cx="56" cy="202" r="11" fill="#16A34A" stroke="#FFFFFF" stroke-width="2"/>
+            <text x="56" y="206" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" font-weight="800" fill="#FFFFFF">9</text>
+            <!-- 10: STOP / AUX JST -->
+            <circle cx="240" cy="218" r="11" fill="#16A34A" stroke="#FFFFFF" stroke-width="2"/>
+            <text x="240" y="222" text-anchor="middle" font-family="ui-monospace,monospace" font-size="10.5" font-weight="800" fill="#FFFFFF">10</text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- 3. IO Board 230V TOP -->
+      <div class="board-callout-card bc-230">
+        <div class="bc-label">I/O-Board 230V <span>8 A · Lastmessung</span></div>
+        <div class="bc-svg-box">
+          <svg viewBox="0 0 300 300" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+            <image href="assets/io_board_230v_top.png" x="6" y="4" width="288" height="292"/>
+            <!-- 11: IRM-10-24 + 5V -->
+            <circle cx="115" cy="48" r="11" fill="#EA580C" stroke="#FFFFFF" stroke-width="2"/>
+            <text x="115" y="52" text-anchor="middle" font-family="ui-monospace,monospace" font-size="10.5" font-weight="800" fill="#FFFFFF">11</text>
+            <!-- 12: EMV / Drossel / Varistor -->
+            <circle cx="92" cy="140" r="11" fill="#EA580C" stroke="#FFFFFF" stroke-width="2"/>
+            <text x="92" y="144" text-anchor="middle" font-family="ui-monospace,monospace" font-size="10.5" font-weight="800" fill="#FFFFFF">12</text>
+            <!-- 13: 10A Keramiksicherung -->
+            <circle cx="54" cy="176" r="11" fill="#EA580C" stroke="#FFFFFF" stroke-width="2"/>
+            <text x="54" y="180" text-anchor="middle" font-family="ui-monospace,monospace" font-size="10.5" font-weight="800" fill="#FFFFFF">13</text>
+            <!-- 14: Lastrelais T92 -->
+            <circle cx="164" cy="166" r="11" fill="#EA580C" stroke="#FFFFFF" stroke-width="2"/>
+            <text x="164" y="170" text-anchor="middle" font-family="ui-monospace,monospace" font-size="10.5" font-weight="800" fill="#FFFFFF">14</text>
+            <!-- 15: ISOW7721 + MCP39F511A -->
+            <circle cx="246" cy="148" r="11" fill="#EA580C" stroke="#FFFFFF" stroke-width="2"/>
+            <text x="246" y="152" text-anchor="middle" font-family="ui-monospace,monospace" font-size="10.5" font-weight="800" fill="#FFFFFF">15</text>
+            <!-- 16: WAGO Klemmen IN/OUT -->
+            <circle cx="52" cy="252" r="11" fill="#EA580C" stroke="#FFFFFF" stroke-width="2"/>
+            <text x="52" y="256" text-anchor="middle" font-family="ui-monospace,monospace" font-size="10.5" font-weight="800" fill="#FFFFFF">16</text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- 4. IO Board 24V TOP -->
+      <div class="board-callout-card bc-24">
+        <div class="bc-label">I/O-Board 24V <span>3× Pot.-Frei</span></div>
+        <div class="bc-svg-box">
+          <svg viewBox="0 0 300 300" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+            <image href="assets/io_board_24v_top.png" x="6" y="4" width="288" height="292"/>
+            <!-- 17: 3x Omron Relais -->
+            <circle cx="166" cy="126" r="11" fill="#0891B2" stroke="#FFFFFF" stroke-width="2"/>
+            <text x="166" y="130" text-anchor="middle" font-family="ui-monospace,monospace" font-size="10.5" font-weight="800" fill="#FFFFFF">17</text>
+            <!-- 18: PTCs + TVS -->
+            <circle cx="144" cy="196" r="11" fill="#0891B2" stroke="#FFFFFF" stroke-width="2"/>
+            <text x="144" y="200" text-anchor="middle" font-family="ui-monospace,monospace" font-size="10.5" font-weight="800" fill="#FFFFFF">18</text>
+            <!-- 19: WAGO 7-polig -->
+            <circle cx="144" cy="252" r="11" fill="#0891B2" stroke="#FFFFFF" stroke-width="2"/>
+            <text x="144" y="256" text-anchor="middle" font-family="ui-monospace,monospace" font-size="10.5" font-weight="800" fill="#FFFFFF">19</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4-spaltige Bauteil-Legende -->
+    <div class="legend-4grid">
+      <!-- Col 1: 1-4 -->
+      <div class="leg-col">
+        <div class="leg-item"><span class="leg-num ln-selv">1</span><div><strong>8× RGB-LED-Leiste</strong> <span class="ref">D300-D307</span><br>Weithin sichtbare Statusanzeige &amp; dynamisches Always-On-Muster über dem Display.</div></div>
+        <div class="leg-item"><span class="leg-num ln-selv">2</span><div><strong>2,0″ IPS TFT-Display</strong> <span class="ref">ER-TFT020-3</span><br>Zeigt Klarnamen, Relaisstatus mit Laufbalken, Betriebsdauer &amp; Live-Leistung (240×320, SPI).</div></div>
+        <div class="leg-item"><span class="leg-num ln-selv">3</span><div><strong>Mikrocontroller</strong> <span class="ref">ESP32-S3</span><br>Gehirn der Box: WLAN-Abgleich mit <em>easyVerwaltung</em>, Ablaufsteuerung &amp; OTA-Updates.</div></div>
+        <div class="leg-item"><span class="leg-num ln-selv">4</span><div><strong>13,56-MHz-PCB-Antenne</strong><br>Direkt ins Kupfer geroutete Spule mit 4-Lagen-Keepout für zuverlässiges Kartenlesen.</div></div>
+      </div>
+
+      <!-- Col 2: 5-10 -->
+      <div class="leg-col">
+        <div class="leg-item"><span class="leg-num ln-selv">5</span><div><strong>14-pol. Systemverbinder</strong> <span class="ref">J102</span><br>Flachbandkabel zum I/O-Board: führt 5 V, 24 V (Taster-LEDs), Relais-Enable, UART &amp; Board-ID.</div></div>
+        <div class="leg-item"><span class="leg-num ln-selv">6</span><div><strong>Piezo-Buzzer</strong> <span class="ref">BZ100</span><br>Akustisches Feedback (&lt;100 ms) für Freigabe, Warnung, Fehler &amp; Stopp.</div></div>
+        <div class="leg-item"><span class="leg-num ln-selv">7</span><div><strong>USB-C &amp; Schottky-ORing</strong> <span class="ref">J400</span><br>Interner Service-/Programmierport; Schottky-Dioden verhindern Rückspeisung ins Netzteil.</div></div>
+        <div class="leg-item"><span class="leg-num ln-selv">8</span><div><strong>3,3-V-Spannungsregler</strong> <span class="ref">IC102</span><br>Lokale Logikversorgung für ESP32, NFC &amp; Display mit ≥100 mm² Kupfer-Kühlfläche.</div></div>
+        <div class="leg-item"><span class="leg-num ln-selv">9</span><div><strong>NFC-Frontend</strong> <span class="ref">CLRC663</span><br>Liest RFID-Karten berührungslos und überwacht im Always-On-Modus die Kartenpräsenz.</div></div>
+        <div class="leg-item"><span class="leg-num ln-selv">10</span><div><strong>Tasterbuchsen STOP / AUX</strong> <span class="ref">J600/601</span><br>6-polige Anschlüsse für externe Bedientaster inkl. 24-V-RGB-Ringbeleuchtung.</div></div>
+      </div>
+
+      <!-- Col 3: 11-16 -->
+      <div class="leg-col">
+        <div class="leg-item"><span class="leg-num ln-230">11</span><div><strong>AC/DC 24 V &amp; DC/DC 5 V</strong> <span class="ref">IRM-10-24</span><br>Verstärkt isoliertes Schaltnetzteil (4,2 kV) speist Relaisspulen und den 5-V-Abwärtswandler.</div></div>
+        <div class="leg-item"><span class="leg-num ln-230">12</span><div><strong>EMV-Filter &amp; Schutz</strong> <span class="ref">L300 · RV300</span><br>Varistor, X2-Kondensator mit Entladekette (&lt;60 V in 0,17 s), 500-mA-Sicherung &amp; Gleichtaktdrossel.</div></div>
+        <div class="leg-item"><span class="leg-num ln-230">13</span><div><strong>10-A-Keramiksicherung</strong> <span class="ref">5HT 10-R</span><br>Sandgefüllt (1500 A Ausschaltvermögen) im berührsicheren Sockel; einziges Feld-Tauschteil.</div></div>
+        <div class="leg-item"><span class="leg-num ln-230">14</span><div><strong>2-pol. Lastrelais</strong> <span class="ref">T92S11D12-24</span><br>Trennt L + N gemeinsam (8 A Dauerlast, 800-W-Motoren, 110 A LRA); Dual-MOSFET-Treiber.</div></div>
+        <div class="leg-item"><span class="leg-num ln-230">15</span><div><strong>Lastmessung &amp; Isolator</strong> <span class="ref">MCP39F511A</span><br>2-mΩ-Kelvin-Shunt auf eigener ISO-Insel; <span class="ref">ISOW7721</span> überbrückt die 8-mm-Barriere galvanisch.</div></div>
+        <div class="leg-item"><span class="leg-num ln-230">16</span><div><strong>WAGO Hebelklemmen</strong> <span class="ref">2604-1103</span><br>Werkzeuglose, berührsichere 3-polige Feldterminals für Netz-IN und geschaltete 230 V OUT.</div></div>
+      </div>
+
+      <!-- Col 4: 17-19 + Board-ID -->
+      <div class="leg-col">
+        <div class="leg-item"><span class="leg-num ln-24">17</span><div><strong>3× Potentialfreie Relais</strong> <span class="ref">G5Q-1 DC24</span><br>Getrennte Kanäle für externes Schütz (REL), sofortige Notaus-Schleife (E-STOP, fail-safe) &amp; Zusatzkontakt (AUX).</div></div>
+        <div class="leg-item"><span class="leg-num ln-24">18</span><div><strong>PTC- &amp; TVS-Kanalschutz</strong> <span class="ref">F701-F703</span><br>Selbstrückstellende Sicherungen (2,5 A / 0,25 A) &amp; Überspannungsschutz; E-STOP gemäß FMEA bewusst ohne TVS.</div></div>
+        <div class="leg-item"><span class="leg-num ln-24">19</span><div><strong>7-pol. Steuerklemme</strong> <span class="ref">WAGO 2601-1107</span><br>Kompakte Hebelklemme für REL (C/NO), E-STOP (C/NO) und AUX (C/NO/NC) bis 24 V/1 A bzw. 12 V/2 A.</div></div>
+        <div style="margin-top:auto; background:rgba(229,185,78,0.08); border:0.7pt solid var(--border-gold); border-radius:6px; padding:3mm 3.5mm; font-size:7.8pt; color:#374151; line-height:1.3;">
+          <strong style="color:var(--gold); font-family:var(--font-mono); font-size:8pt;">HARDWARE BOARD-ID (AT21CS01)</strong><br>
+          Jedes I/O-Board trägt eine eindeutige ID. Ohne gültige Erkennung sperrt die Firmware sämtliche Ausgänge. Alle 24V-Kontaktbereiche sind zudem schutzlackiert (PD 1).
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════════════════
+       FOOTER
+       ════════════════════════════════════════════════════════ -->
+  <footer class="poster-footer">
+    <div><strong>FREILab Freiburg e.V.</strong> · easyVerwaltungHardware · RFID Box / Machine Node V1.0</div>
+    <div>Designed by Marius Tetard · A2 Technikposter (420 × 594 mm) · Stand 2026-12</div>
+  </footer>
+</div>
+
+</body>
+</html>

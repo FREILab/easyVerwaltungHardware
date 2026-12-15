@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Technisches Datenblatt: RFID-Box V1.0 (230 V AC / 24 V DC)</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+
+  :root {
+    --ink: #111418;
+    --ink-soft: #2E343B;
+    --muted: #5C6570;
+    --line: #C9D0D8;
+    --line-strong: #1C2127;
+    --bg-head: #1C2127;
+    --bg-sub: #F2F4F7;
+    --bg-zebra: #F8F9FB;
+    --dim-red: #C62828;
+    --accent-230: #B73E0E;
+    --accent-24: #0B5E73;
+    --warn-bg: #FFF5F5;
+    --warn-border: #C62828;
+    --white: #FFFFFF;
+    --font-sans: "Helvetica Neue", Helvetica, Arial, -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    color: var(--ink);
+    background: #D8DCE0;
+    font-size: 7.7pt;
+    line-height: 1.32;
+  }
+
+  .page {
+    width: 210mm;
+    height: 297mm;
+    background: var(--white);
+    margin: 12px auto;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+  }
+
+  @media print {
+    body { background: var(--white); }
+    .page {
+      margin: 0;
+      box-shadow: none;
+      page-break-after: always;
+    }
+    .page:last-child { page-break-after: auto; }
+  }
+
+  /* ── INDUSTRIAL DOCUMENT HEADER (PAGE 1) ──────────────── */
+  .doc-header {
+    flex-shrink: 0;
+    padding: 5.5mm 12mm 3.5mm 12mm;
+    border-top: 4pt solid var(--line-strong);
+    border-bottom: 1.4pt solid var(--line-strong);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 8mm;
+  }
+
+  .doc-header-left .doc-type {
+    font-size: 7.5pt;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 1.5mm;
+  }
+
+  .doc-header-left h1 {
+    font-size: 16.5pt;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+    line-height: 1.1;
+  }
+
+  .doc-header-left .doc-sub {
+    font-size: 8.6pt;
+    color: var(--ink-soft);
+    margin-top: 1.5mm;
+  }
+
+  .doc-meta-box {
+    border: 0.7pt solid var(--line);
+    border-collapse: collapse;
+    font-size: 7pt;
+    min-width: 62mm;
+  }
+
+  .doc-meta-box td {
+    padding: 1mm 2.2mm;
+    border: 0.5pt solid var(--line);
+  }
+
+  .doc-meta-box td.mk {
+    background: var(--bg-sub);
+    font-weight: 700;
+    color: var(--ink-soft);
+    width: 24mm;
+  }
+
+  .doc-meta-box td.mv {
+    font-family: var(--font-mono);
+    color: var(--ink);
+  }
+
+  /* ── PAGE 2 RUNNING HEADER ────────────────────────────── */
+  .running-header {
+    flex-shrink: 0;
+    padding: 5.5mm 12mm 3mm 12mm;
+    border-top: 3pt solid var(--line-strong);
+    border-bottom: 1pt solid var(--line-strong);
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 7.5pt;
+  }
+
+  .running-header .rh-title {
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--ink);
+  }
+
+  .running-header .rh-meta {
+    font-family: var(--font-mono);
+    font-size: 7pt;
+    color: var(--muted);
+  }
+
+  /* ── CONTENT AREA ─────────────────────────────────────── */
+  .content {
+    padding: 3.8mm 12mm 3mm 12mm;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 3mm;
+  }
+
+  /* ── SECTION HEADINGS ─────────────────────────────────── */
+  .sec-h {
+    font-size: 8.4pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--ink);
+    border-bottom: 1pt solid var(--line-strong);
+    padding-bottom: 1mm;
+    margin-bottom: 2.2mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+
+  .sec-h span.sec-unit {
+    font-family: var(--font-mono);
+    font-size: 6.7pt;
+    font-weight: 500;
+    text-transform: none;
+    color: var(--muted);
+  }
+
+  /* ── PRODUCT OVERVIEW ─────────────────────────────────── */
+  .overview-grid {
+    display: grid;
+    grid-template-columns: 1.55fr 0.72fr;
+    gap: 5mm;
+    align-items: center;
+  }
+
+  .overview-text p {
+    font-size: 7.7pt;
+    color: var(--ink-soft);
+    text-align: justify;
+    margin-bottom: 2mm;
+  }
+
+  .overview-bullets {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2mm 3mm;
+    font-size: 7.2pt;
+    color: var(--ink);
+  }
+
+  .overview-bullets li {
+    padding-left: 8px;
+    position: relative;
+  }
+
+  .overview-bullets li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: var(--muted);
+  }
+
+  .device-figure {
+    border: 0.7pt solid var(--line);
+    background: var(--white);
+    padding: 2mm 2mm 1.5mm 2mm;
+    text-align: center;
+  }
+
+  .device-figure img {
+    width: 100%;
+    height: 30mm;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 1mm;
+  }
+
+  .device-figure .df-cap {
+    font-size: 6.4pt;
+    color: var(--muted);
+    font-family: var(--font-mono);
+  }
+
+  /* ── INDUSTRIAL SPEC TABLES ───────────────────────────── */
+  table.spec {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 7.05pt;
+    line-height: 1.26;
+    border-top: 1.2pt solid var(--line-strong);
+    border-bottom: 1.2pt solid var(--line-strong);
+  }
+
+  table.spec thead th {
+    background: var(--bg-head);
+    color: var(--white);
+    text-align: left;
+    padding: 1.6mm 2.2mm;
+    font-weight: 700;
+    font-size: 7.3pt;
+    border-right: 0.6pt solid #3E4650;
+  }
+
+  table.spec thead th:last-child { border-right: none; }
+
+  table.spec thead th.th-230 {
+    border-top: 2.5pt solid var(--accent-230);
+  }
+
+  table.spec thead th.th-24 {
+    border-top: 2.5pt solid var(--accent-24);
+  }
+
+  table.spec thead th .th-note {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 6.2pt;
+    font-weight: 400;
+    color: #C7CFD8;
+    margin-top: 0.5mm;
+  }
+
+  table.spec tbody td {
+    padding: 1.25mm 2.2mm;
+    vertical-align: top;
+    border-bottom: 0.5pt solid var(--line);
+    border-right: 0.5pt solid var(--line);
+  }
+
+  table.spec tbody td:last-child { border-right: none; }
+  table.spec tbody tr:last-child td { border-bottom: none; }
+  table.spec tbody tr:nth-child(even) td { background: var(--bg-zebra); }
+
+  table.spec tbody td.k {
+    font-weight: 700;
+    color: var(--ink);
+    width: 24%;
+    background: var(--bg-sub);
+  }
+
+  table.spec tbody tr:nth-child(even) td.k {
+    background: #EAECEF;
+  }
+
+  .val-strong {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 7.1pt;
+    color: var(--ink);
+  }
+
+  .mono {
+    font-family: var(--font-mono);
+    font-size: 6.9pt;
+  }
+
+  /* ── GENERAL SPEC 2-COL TABLE ─────────────────────────── */
+  table.gen-spec {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 6.95pt;
+    line-height: 1.25;
+    border-top: 1pt solid var(--line-strong);
+    border-bottom: 1pt solid var(--line-strong);
+  }
+
+  table.gen-spec td {
+    padding: 1.1mm 2mm;
+    border-bottom: 0.45pt solid var(--line);
+    vertical-align: top;
+  }
+
+  table.gen-spec tr:last-child td { border-bottom: none; }
+  table.gen-spec td.gk {
+    width: 18%;
+    font-weight: 700;
+    color: var(--ink);
+    background: var(--bg-sub);
+    border-right: 0.5pt solid var(--line);
+  }
+  table.gen-spec td.gv {
+    width: 32%;
+    color: var(--ink-soft);
+    border-right: 0.8pt solid var(--line);
+  }
+  table.gen-spec td.gv:last-child { border-right: none; }
+
+  /* ── PAGE 2: CAD CONNECTOR ILLUSTRATIONS ──────────────── */
+  .cad-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4.5mm;
+  }
+
+  .cad-panel {
+    border: 0.7pt solid var(--line);
+    background: var(--white);
+    display: flex;
+    flex-direction: column;
+  }
+
+  .cad-panel-head {
+    background: var(--bg-sub);
+    border-bottom: 0.7pt solid var(--line);
+    padding: 1.5mm 2.5mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 7.4pt;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .cad-panel-head.p230 { border-left: 3pt solid var(--accent-230); }
+  .cad-panel-head.p24  { border-left: 3pt solid var(--accent-24); }
+
+  .cad-panel-head span.dim-tag {
+    font-family: var(--font-mono);
+    font-size: 6.5pt;
+    font-weight: 500;
+    color: var(--muted);
+  }
+
+  .cad-svg-wrap {
+    padding: 2mm 1.5mm 1mm 1.5mm;
+    background: var(--white);
+  }
+
+  table.pinout {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 6.85pt;
+    border-top: 0.7pt solid var(--line);
+  }
+
+  table.pinout th {
+    background: var(--bg-sub);
+    text-align: left;
+    padding: 1mm 1.8mm;
+    font-size: 6.4pt;
+    text-transform: uppercase;
+    color: var(--muted);
+    border-bottom: 0.6pt solid var(--line);
+  }
+
+  table.pinout td {
+    padding: 0.75mm 1.6mm;
+    border-bottom: 0.4pt solid #E6E9ED;
+    vertical-align: top;
+  }
+
+  table.pinout tr:last-child td { border-bottom: none; }
+
+  /* ── PAGE 2: PINMAPPING BLOCK ─────────────────────────── */
+  .pinmap-grid {
+    display: grid;
+    grid-template-columns: 1.55fr 0.72fr;
+    gap: 3.5mm;
+    margin-top: 2mm;
+  }
+
+  table.pinmap-s1 {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 6.35pt;
+    line-height: 1.2;
+    border: 0.7pt solid var(--line);
+  }
+
+  table.pinmap-s1 th {
+    background: var(--bg-sub);
+    color: var(--ink);
+    font-weight: 700;
+    text-align: left;
+    padding: 0.85mm 1.5mm;
+    border-bottom: 0.7pt solid var(--line);
+    border-right: 0.45pt solid var(--line);
+    font-size: 6.2pt;
+    text-transform: uppercase;
+  }
+
+  table.pinmap-s1 th:last-child,
+  table.pinmap-s1 td:last-child { border-right: none; }
+
+  table.pinmap-s1 td {
+    padding: 0.55mm 1.4mm;
+    border-bottom: 0.4pt solid #E6E9ED;
+    border-right: 0.45pt solid var(--line);
+    vertical-align: top;
+  }
+
+  table.pinmap-s1 tr:last-child td { border-bottom: none; }
+  table.pinmap-s1 tr:nth-child(even) td { background: var(--bg-zebra); }
+
+  /* ── PAGE 2: LOWER 2-COLUMN GRID ──────────────────────── */
+  .lower-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 5mm;
+  }
+
+  table.iso-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 7pt;
+    border-top: 0.9pt solid var(--line-strong);
+    border-bottom: 0.9pt solid var(--line-strong);
+    margin-bottom: 2.2mm;
+  }
+
+  table.iso-table td {
+    padding: 1.2mm 2mm;
+    border-bottom: 0.45pt solid var(--line);
+    vertical-align: top;
+  }
+
+  table.iso-table tr:last-child td { border-bottom: none; }
+  table.iso-table td.ik {
+    width: 42%;
+    font-weight: 700;
+    background: var(--bg-sub);
+    border-right: 0.5pt solid var(--line);
+  }
+
+  .warn-industrial {
+    border: 0.9pt solid var(--warn-border);
+    border-left: 3pt solid var(--warn-border);
+    background: var(--warn-bg);
+    padding: 1.8mm 2.5mm;
+    font-size: 6.95pt;
+    color: #5C1010;
+    line-height: 1.3;
+  }
+
+  .warn-industrial strong {
+    color: var(--warn-border);
+    text-transform: uppercase;
+  }
+
+  .timing-box {
+    border: 0.7pt solid var(--line);
+    padding: 2mm 2.5mm;
+    background: var(--white);
+  }
+
+  .timing-text {
+    font-size: 6.95pt;
+    color: var(--ink-soft);
+    margin-top: 1.5mm;
+    text-align: justify;
+  }
+
+  /* ── BOTTOM NOTES ─────────────────────────────────────── */
+  .notes-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4.5mm;
+  }
+
+  .note-box {
+    border: 0.6pt solid var(--line);
+    background: var(--bg-zebra);
+    padding: 1.5mm 2.4mm;
+    font-size: 6.8pt;
+    line-height: 1.26;
+    color: var(--ink-soft);
+  }
+
+  .note-box h4 {
+    font-size: 7.2pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin-bottom: 1mm;
+    letter-spacing: 0.03em;
+  }
+
+  .note-box ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8mm;
+  }
+
+  .note-box li {
+    padding-left: 7px;
+    position: relative;
+  }
+
+  .note-box li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: var(--ink);
+  }
+
+  /* ── FOOTER ───────────────────────────────────────────── */
+  .doc-footer {
+    flex-shrink: 0;
+    margin-top: auto;
+    padding: 2.5mm 12mm;
+    border-top: 0.8pt solid var(--line-strong);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 6.7pt;
+    color: var(--muted);
+  }
+
+  .doc-footer .df-mono {
+    font-family: var(--font-mono);
+    color: var(--ink);
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SEITE 1: PRODUKTÜBERSICHT & TECHNISCHE KENNWERTE
+     ═══════════════════════════════════════════════════════════ -->
+<section class="page">
+  <header class="doc-header">
+    <div class="doc-header-left">
+      <div class="doc-type">Technisches Datenblatt · FREILab Freiburg e.V.</div>
+      <h1>RFID-Box (Machine Node)</h1>
+      <div class="doc-sub">Elektronisches Maschinenfreischaltgerät mit RFID-Authentifizierung (Ausführungen 230 V AC und 24 V DC)</div>
+    </div>
+    <table class="doc-meta-box">
+      <tr><td class="mk">Dokument-Nr.</td><td class="mv">DB-RFIDBOX-1.0</td></tr>
+      <tr><td class="mk">Hardware-Rev.</td><td class="mv">V1.0</td></tr>
+      <tr><td class="mk">Ausgabedatum</td><td class="mv">2026-12</td></tr>
+      <tr><td class="mk">Schutzart</td><td class="mv">IP5x (angestrebt)</td></tr>
+    </table>
+  </header>
+
+  <main class="content">
+    <!-- 1. Produktübersicht -->
+    <div>
+      <div class="sec-h">1. Produktübersicht &amp; Einsatzbereich</div>
+      <div class="overview-grid">
+        <div class="overview-text">
+          <p>
+            Die <strong>RFID-Box</strong> ist ein kompaktes Steuergerät zur benutzerbezogenen Freischaltung elektrischer Werkstattmaschinen. Nach berührungsloser Authentifizierung per RFID-Karte und Online-Prüfung gegen das Verwaltungssystem (<em>easyVerwaltung</em>) gibt das Gerät den jeweiligen Schaltausgang frei. Das System besteht aus einer einheitlichen Bedien- und RFID-Baugruppe im Gehäusedeckel sowie einer von zwei ausführungsspezifischen Leistungs-/I/O-Baugruppen im Gehäuseunterteil.
+          </p>
+          <ul class="overview-bullets">
+            <li>2 Ausführungen: 230 V AC direkt oder 24 V DC potentialfrei</li>
+            <li>Zweistufige Abschaltung mit konfigurierbarem Nachlauf</li>
+            <li>Verstärkte Isolierung Netz ↔ SELV (≥ 8,0 mm)</li>
+            <li>Berührschutz (IP20) auch bei geöffnetem Gehäusedeckel</li>
+          </ul>
+        </div>
+        <figure class="device-figure">
+          <img src="assets/rfid_box_enclosure.jpg" alt="RFID-Box Geräteansicht">
+          <figcaption class="df-cap">Abb. 1: Geräteansicht (identisches Gehäuse für 230 V AC &amp; 24 V DC)</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <!-- 2. Elektrische Kennwerte (Variantenvergleich) -->
+    <div>
+      <div class="sec-h">2. Elektrische Kennwerte: Variantenvergleich <span class="sec-unit">Alle Angaben bei T_amb = 25 °C sofern nicht abweichend</span></div>
+      <table class="spec">
+        <thead>
+          <tr>
+            <th style="width:24%;">Kenngröße</th>
+            <th class="th-230" style="width:38%;">
+              Ausführung 230 V AC
+              <span class="th-note">Direktschaltung mit integrierter Lastmessung</span>
+            </th>
+            <th class="th-24" style="width:38%;">
+              Ausführung 24 V DC
+              <span class="th-note">Potentialfreie Kontakte für externe Schütze</span>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="k">Schaltprinzip</td>
+            <td>Direktschaltung der Netzspannung, <strong>2-polig (L + N)</strong> über elektromechanisches Lastrelais</td>
+            <td><strong>3 unabhängige potentialfreie Relaiskontakte</strong> für externe Steuerkreise (keine eigene 24-V-Ausgangsspeisung)</td>
+          </tr>
+          <tr>
+            <td class="k">Bemessungsschaltleistung / Nennstrom</td>
+            <td>
+              <span class="val-strong">230 V AC · max. 8 A Dauerlast (ca. 1,84 kW, ohmsch)</span><br>
+              <span class="val-strong">Motorlast (induktiv): bis 800 W direkt schalt- und trennbar</span><br>
+              Schaltvermögen Schaltkontakt: 30 A (ohmsch), bis 110 A LRA (induktiv)
+            </td>
+            <td>
+              <strong>Schütz (REL) &amp; Zusatz (AUX):</strong> <span class="val-strong">max. 24 V DC / 1 A</span> bzw. <span class="val-strong">12 V DC / 2 A</span><br>
+              <strong>Interlock (E-STOP):</strong> <span class="val-strong">max. 24 V DC / 0,25 A</span> (Fehlerfall max. 60 V DC)
+            </td>
+          </tr>
+          <tr>
+            <td class="k">Kontaktbestückung Ausgang</td>
+            <td>1× Schaltausgang 230 V AC (<span class="mono">L', N'</span> geschaltet; <span class="mono">PE</span> durchgeschleift)</td>
+            <td>
+              <strong>REL:</strong> Schließer (<span class="mono">C / NO</span>) · <strong>E-STOP:</strong> Schließer (<span class="mono">C / NO</span>, fail-safe stromlos offen) · <strong>AUX:</strong> Wechsler (<span class="mono">C / NO / NC</span>)
+            </td>
+          </tr>
+          <tr>
+            <td class="k">Zulässige Lastarten / Anwendungen</td>
+            <td>Ohmsche Lasten, Schaltnetzteile sowie Einphasen-Motoren bis <strong>800 W</strong> (z. B. Standfräse, kleine Drehmaschine, Desktop-CNC, 3D-Drucker)</td>
+            <td>Steuerspulen externer Leistungsschütze (z. B. 400-V-Drehstrommaschinen, Formatkreissäge, Bandsäge, Motoren mit hohem Anlaufstrom)</td>
+          </tr>
+          <tr>
+            <td class="k">Last- und Betriebserfassung</td>
+            <td><strong>Serienmäßig integriert:</strong> galvanisch getrennte Strom- und Leistungsmessung im N-Rückweg vor dem Relais (Status <span class="mono">LAST_AKTIV / LAST_AUS</span>)</td>
+            <td>Nicht vorhanden (Leistungskreis wird extern über das Maschinenschütz geführt)</td>
+          </tr>
+          <tr>
+            <td class="k">Ausgangsabsicherung</td>
+            <td>Feinsicherung 5 × 20 mm, <strong>10 A träge</strong> (Keramik, sandgefüllt, Ausschaltvermögen 1500 A), gesockelt im berührsicheren Halter (IP20), Ersatzsicherung im Gehäuse</td>
+            <td>Selbstrückstellende Überstromsicherungen (72 V DC) je Kanal: 2,5 A (REL, AUX) bzw. 0,25 A (E-STOP); Überspannungsschutz auf REL/AUX</td>
+          </tr>
+          <tr>
+            <td class="k">Feldanschlussklemmen</td>
+            <td>2× 3-polige Federkraft-Hebelklemme (berührsicher, werkzeuglos) für Netz-Eingang (<span class="mono">X1</span>) und Lastausgang (<span class="mono">X2</span>)</td>
+            <td>1× 3-polige Hebelklemme Netz-Eingang (<span class="mono">X1</span>) + 1× 7-polige Federkraft-Hebelklemme Steuerausgänge (<span class="mono">X2</span>)</td>
+          </tr>
+          <tr>
+            <td class="k">Leiterplattenausführung I/O</td>
+            <td>FR4, 2-lagig, 1,6 mm, <strong>70 µm (2 oz) Kupfer</strong> (Kriech- und Luftstrecken ohne Schutzlack bemessen)</td>
+            <td>FR4, 2-lagig, 1,6 mm, <strong>35 µm (1 oz) Kupfer</strong>, <strong>Schutzlackierung</strong> im Kontaktbereich (PD 1 nach IEC 60664-3; Klemmen/Stecker ausgespart)</td>
+          </tr>
+          <tr>
+            <td class="k">Isolationskoordination Ausgang</td>
+            <td>Verstärkte Isolierung Netz/Messinsel ↔ SELV, Luft- und Kriechstrecke <strong>≥ 8,0 mm</strong> (250 V AC, OVC II, PD 2)</td>
+            <td>Verstärkte Isolierung Netz ↔ SELV/Feld <strong>≥ 8,0 mm</strong>; Basisisolierung <strong>300 V</strong> zwischen den Kanälen sowie zu SELV</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 3. Allgemeine System- und Umgebungsdaten -->
+    <div>
+      <div class="sec-h">3. Allgemeine System- und Umgebungsdaten (beide Ausführungen)</div>
+      <table class="gen-spec">
+        <tr>
+          <td class="gk">Versorgungsspannung</td>
+          <td class="gv">230 V AC, 50 Hz (internes isoliertes Netzteil, Prüfspannung 4,2 kV AC; Gerätesicherung 500 mA träge, EMV-Gleichtaktfilter mit PE-Bezug)</td>
+          <td class="gk">RFID / NFC-Schnittstelle</td>
+          <td class="gv">13,56 MHz, berührungslos, integrierte Leiterplattenantenne; zyklische Präsenzprüfung im Always-On-Kartenfach ohne mechanischen Schalter</td>
+        </tr>
+        <tr>
+          <td class="gk">Kommunikation &amp; Updates</td>
+          <td class="gv">WLAN 2,4 GHz (Verbindung zu <em>easyVerwaltung</em>), drahtlose Firmware-Updates (OTA), eindeutige Hardware-Identifikation</td>
+          <td class="gk">Anzeige &amp; Bedienung</td>
+          <td class="gv">2,0″ IPS-Farbdisplay (240 × 320 px, Klarnamen-Anzeige), 8× RGB-Status-LED, akustischer Signalgeber (&lt; 100 ms), externer Stopp- &amp; Aux-Taster</td>
+        </tr>
+        <tr>
+          <td class="gk">Schutzart &amp; Gehäuse</td>
+          <td class="gv">Angestrebt <strong>IP5x</strong> (staubgeschützt, 3D-gedrucktes Kunststoffgehäuse mit Plexiglas-Front; Kartenkanal mit Staubdrainage nach unten)</td>
+          <td class="gk">Service-Schnittstelle</td>
+          <td class="gv">Interne USB-C-Buchse auf der SELV-Baugruppe ausschließlich für Erstinbetriebnahme und Diagnose (rückspeisefrei entkoppelt)</td>
+        </tr>
+        <tr>
+          <td class="gk">Abmessungen Platinen</td>
+          <td class="gv">I/O-Baugruppe: <span class="mono">94,0 × 98,5 mm</span> · RFID-Baugruppe (4-lagig, SELV): <span class="mono">77,5 × 134,0 mm</span></td>
+          <td class="gk">Einbaulage &amp; Wartung</td>
+          <td class="gv">Beliebige Einbaulage (Display-Orientierung konfigurierbar); Befestigung allseitig außer Front; modulares Platinenkonzept</td>
+        </tr>
+      </table>
+    </div>
+  </main>
+
+  <footer class="doc-footer">
+    <div><span class="df-mono">FREILab Freiburg e.V.</span> · Technisches Datenblatt RFID-Box V1.0 · Technische Änderungen vorbehalten</div>
+    <div class="df-mono">Seite 1 von 2</div>
+  </footer>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SEITE 2: ANSCHLUSSBILD (CAD), SICHERHEIT & SCHALTVERHALTEN
+     ═══════════════════════════════════════════════════════════ -->
+<section class="page">
+  <header class="running-header">
+    <div class="rh-title">Technisches Datenblatt: RFID-Box V1.0 (Ausführungen 230 V AC / 24 V DC)</div>
+    <div class="rh-meta">DB-RFIDBOX-1.0 · Rev 1.0</div>
+  </header>
+
+  <main class="content">
+    <!-- 4. CAD-Anschlussbild & Lage der Steckverbinder -->
+    <div>
+      <div class="sec-h">4. Anschlussbild &amp; Lage der Steckverbinder <span class="sec-unit">Maße in mm · Draufsicht (Bestückungsseite)</span></div>
+      <div class="cad-grid">
+
+        <!-- ── CAD-ZEICHNUNG 230 V AC ── -->
+        <div class="cad-panel">
+          <div class="cad-panel-head p230">
+            <span>Ausführung 230 V AC (I/O-Leiterplatte)</span>
+            <span class="dim-tag">94,0 × 98,5 mm</span>
+          </div>
+          <div class="cad-svg-wrap">
+            <svg viewBox="-44 -14 186 126" width="100%" style="max-height:54mm;" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <marker id="arr-r" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse">
+                  <path d="M0,1 L6,3 L0,5 Z" fill="#C62828"/>
+                </marker>
+              </defs>
+
+              <!-- Echte KiCad CAD-Silhouette (Edge.Cuts + F.Courtyard) -->
+              <image href="assets/io_230v_cad.svg" x="0" y="0" width="94.0" height="98.5" opacity="0.62"/>
+
+              <!-- Hervorgehobene Steckverbinder exakt an den PCB-Koordinaten -->
+              <!-- S1: Systemverbinder (top-right, 14-polig FFC) -->
+              <rect x="67.5" y="2.2" width="23.5" height="6.8" rx="0.8" fill="#E8ECEF" stroke="#111418" stroke-width="0.75"/>
+              <line x1="70" y1="5.6" x2="88.5" y2="5.6" stroke="#111418" stroke-width="0.5" stroke-dasharray="1.2,0.8"/>
+
+              <!-- F1: Sicherungshalter 10 A (mid-left) -->
+              <circle cx="13.5" cy="56.5" r="7.2" fill="#FFF3E0" stroke="#B73E0E" stroke-width="0.8"/>
+              <circle cx="13.5" cy="56.5" r="4.6" fill="none" stroke="#B73E0E" stroke-width="0.5"/>
+              <line x1="10.2" y1="56.5" x2="16.8" y2="56.5" stroke="#B73E0E" stroke-width="0.7"/>
+              <text x="13.5" y="54.5" text-anchor="middle" font-family="ui-monospace,monospace" font-size="3.6" font-weight="700" fill="#B73E0E">F1</text>
+
+              <!-- X1: Netz-IN 3-polig (bottom-left) -->
+              <rect x="5.8" y="79.2" width="17.8" height="17.2" rx="1" fill="#FFF4EC" stroke="#B73E0E" stroke-width="0.85"/>
+              <rect x="7.2" y="83.5" width="4.2" height="9.2" rx="0.5" fill="#FF6B00"/>
+              <rect x="12.6" y="83.5" width="4.2" height="9.2" rx="0.5" fill="#FF6B00"/>
+              <rect x="18.0" y="83.5" width="4.2" height="9.2" rx="0.5" fill="#FF6B00"/>
+              <text x="9.3" y="95.4" text-anchor="middle" font-family="ui-monospace,monospace" font-size="3.2" font-weight="700" fill="#111418">L</text>
+              <text x="14.7" y="95.4" text-anchor="middle" font-family="ui-monospace,monospace" font-size="3.2" font-weight="700" fill="#111418">N</text>
+              <text x="20.1" y="95.4" text-anchor="middle" font-family="ui-monospace,monospace" font-size="3.0" font-weight="700" fill="#111418">PE</text>
+
+              <!-- X2: Last-OUT 3-polig (bottom-right) -->
+              <rect x="74.8" y="79.2" width="17.8" height="17.2" rx="1" fill="#FFF4EC" stroke="#B73E0E" stroke-width="0.85"/>
+              <rect x="76.2" y="83.5" width="4.2" height="9.2" rx="0.5" fill="#FF6B00"/>
+              <rect x="81.6" y="83.5" width="4.2" height="9.2" rx="0.5" fill="#FF6B00"/>
+              <rect x="87.0" y="83.5" width="4.2" height="9.2" rx="0.5" fill="#FF6B00"/>
+              <text x="78.3" y="95.4" text-anchor="middle" font-family="ui-monospace,monospace" font-size="3.0" font-weight="700" fill="#111418">N'</text>
+              <text x="83.7" y="95.4" text-anchor="middle" font-family="ui-monospace,monospace" font-size="3.0" font-weight="700" fill="#111418">L'</text>
+              <text x="89.1" y="95.4" text-anchor="middle" font-family="ui-monospace,monospace" font-size="3.0" font-weight="700" fill="#111418">PE</text>
+
+              <!-- Rote CAD-Bemaßungslinien (94,0 mm oben, 98,5 mm rechts) -->
+              <line x1="0" y1="-1.5" x2="0" y2="-11" stroke="#C62828" stroke-width="0.45"/>
+              <line x1="94" y1="-1.5" x2="94" y2="-11" stroke="#C62828" stroke-width="0.45"/>
+              <line x1="1" y1="-8.5" x2="93" y2="-8.5" stroke="#C62828" stroke-width="0.55" marker-start="url(#arr-r)" marker-end="url(#arr-r)"/>
+              <rect x="38.5" y="-12.5" width="17" height="6.5" fill="#FFFFFF"/>
+              <text x="47" y="-7.8" text-anchor="middle" font-family="ui-monospace,monospace" font-size="4.6" font-weight="700" fill="#C62828">94,0</text>
+
+              <line x1="95.5" y1="0" x2="105" y2="0" stroke="#C62828" stroke-width="0.45"/>
+              <line x1="95.5" y1="98.5" x2="105" y2="98.5" stroke="#C62828" stroke-width="0.45"/>
+              <line x1="102.5" y1="1" x2="102.5" y2="97.5" stroke="#C62828" stroke-width="0.55" marker-start="url(#arr-r)" marker-end="url(#arr-r)"/>
+              <rect x="99" y="42" width="7" height="15" fill="#FFFFFF"/>
+              <text x="104" y="49.5" text-anchor="middle" font-family="ui-monospace,monospace" font-size="4.6" font-weight="700" fill="#C62828" transform="rotate(90 104 49.5)">98,5</text>
+
+              <!-- Technische Führungslinien & Callouts (Stil Referenzbild 1) -->
+              <!-- F1 Callout links -->
+              <polyline points="6.5,56.5 -5,56.5 -9,52" fill="none" stroke="#111418" stroke-width="0.55"/>
+              <circle cx="6.5" cy="56.5" r="1.1" fill="#B73E0E"/>
+              <text x="-10" y="49.5" text-anchor="end" font-family="ui-monospace,monospace" font-size="4.4" font-weight="700" fill="#111418">F1 · 10 A T</text>
+              <text x="-10" y="54.2" text-anchor="end" font-family="sans-serif" font-size="3.6" fill="#5C6570">5×20 Keramik</text>
+
+              <!-- X1 Callout unten-links -->
+              <polyline points="14.7,96.5 14.7,106 4,106" fill="none" stroke="#111418" stroke-width="0.55"/>
+              <circle cx="14.7" cy="96.5" r="1.1" fill="#B73E0E"/>
+              <text x="2.5" y="105" text-anchor="end" font-family="ui-monospace,monospace" font-size="4.4" font-weight="700" fill="#111418">X1 · NETZ-IN</text>
+              <text x="2.5" y="109.8" text-anchor="end" font-family="ui-monospace,monospace" font-size="3.5" fill="#5C6570">1:L  2:N  3:PE</text>
+
+              <!-- X2 Callout unten-rechts -->
+              <polyline points="83.7,96.5 83.7,106 94,106" fill="none" stroke="#111418" stroke-width="0.55"/>
+              <circle cx="83.7" cy="96.5" r="1.1" fill="#B73E0E"/>
+              <text x="95.5" y="105" text-anchor="start" font-family="ui-monospace,monospace" font-size="4.4" font-weight="700" fill="#B73E0E">X2 · LAST-OUT</text>
+              <text x="95.5" y="109.8" text-anchor="start" font-family="ui-monospace,monospace" font-size="3.5" fill="#5C6570">1:N' 2:L' 3:PE</text>
+
+              <!-- S1 Callout oben-rechts -->
+              <polyline points="91,5.6 108,5.6 112,11" fill="none" stroke="#111418" stroke-width="0.55"/>
+              <circle cx="91" cy="5.6" r="1.1" fill="#111418"/>
+              <text x="113" y="11" text-anchor="start" font-family="ui-monospace,monospace" font-size="4.2" font-weight="700" fill="#111418">S1 · SELV</text>
+              <text x="113" y="15.5" text-anchor="start" font-family="sans-serif" font-size="3.5" fill="#5C6570">14-pol. FFC</text>
+              <text x="113" y="19.5" text-anchor="start" font-family="sans-serif" font-size="3.5" fill="#5C6570">Bedienteil</text>
+            </svg>
+          </div>
+          <table class="pinout">
+            <thead><tr><th>Anschl.</th><th>Polzahl / Belegung</th><th>Funktion</th></tr></thead>
+            <tbody>
+              <tr><td class="mono"><strong>X1</strong></td><td class="mono">3-pol: 1:L · 2:N · 3:PE</td><td>Netz-Eingang 230 V AC</td></tr>
+              <tr><td class="mono"><strong>X2</strong></td><td class="mono">3-pol: 1:N' · 2:L' · 3:PE</td><td>Geschalteter Ausgang (max. 8 A)</td></tr>
+              <tr><td class="mono"><strong>F1</strong></td><td class="mono">5 × 20 mm (IP20)</td><td>Lastsicherung 10 A träge, 1500 A</td></tr>
+              <tr><td class="mono"><strong>S1</strong></td><td class="mono">14-pol. FFC (SELV)</td><td>Systemverbindung zur RFID-Baugruppe</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- ── CAD-ZEICHNUNG 24 V DC ── -->
+        <div class="cad-panel">
+          <div class="cad-panel-head p24">
+            <span>Ausführung 24 V DC (I/O-Leiterplatte)</span>
+            <span class="dim-tag">94,0 × 98,5 mm</span>
+          </div>
+          <div class="cad-svg-wrap">
+            <svg viewBox="-44 -14 186 126" width="100%" style="max-height:54mm;" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <marker id="arr-r2" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse">
+                  <path d="M0,1 L6,3 L0,5 Z" fill="#C62828"/>
+                </marker>
+              </defs>
+
+              <!-- Echte KiCad CAD-Silhouette (Edge.Cuts + F.Courtyard) -->
+              <image href="assets/io_24v_cad.svg" x="0" y="0" width="94.0" height="98.5" opacity="0.62"/>
+
+              <!-- S1: Systemverbinder (top-right, 14-polig FFC) -->
+              <rect x="67.5" y="2.2" width="23.5" height="6.8" rx="0.8" fill="#E8ECEF" stroke="#111418" stroke-width="0.75"/>
+              <line x1="70" y1="5.6" x2="88.5" y2="5.6" stroke="#111418" stroke-width="0.5" stroke-dasharray="1.2,0.8"/>
+
+              <!-- X1: Netz-IN 3-polig (bottom-left) -->
+              <rect x="5.8" y="79.2" width="17.8" height="17.2" rx="1" fill="#FFF4EC" stroke="#B73E0E" stroke-width="0.85"/>
+              <rect x="7.2" y="83.5" width="4.2" height="9.2" rx="0.5" fill="#FF6B00"/>
+              <rect x="12.6" y="83.5" width="4.2" height="9.2" rx="0.5" fill="#FF6B00"/>
+              <rect x="18.0" y="83.5" width="4.2" height="9.2" rx="0.5" fill="#FF6B00"/>
+              <text x="9.3" y="95.4" text-anchor="middle" font-family="ui-monospace,monospace" font-size="3.2" font-weight="700" fill="#111418">L</text>
+              <text x="14.7" y="95.4" text-anchor="middle" font-family="ui-monospace,monospace" font-size="3.2" font-weight="700" fill="#111418">N</text>
+              <text x="20.1" y="95.4" text-anchor="middle" font-family="ui-monospace,monospace" font-size="3.0" font-weight="700" fill="#111418">PE</text>
+
+              <!-- 8 mm Barriere-Markierung zwischen X1 und X2 -->
+              <line x1="28.5" y1="76" x2="28.5" y2="97.5" stroke="#6A1B9A" stroke-width="0.65" stroke-dasharray="1.6,1.1"/>
+              <text x="28.5" y="74.2" text-anchor="middle" font-family="ui-monospace,monospace" font-size="3.1" font-weight="700" fill="#6A1B9A">≥8mm</text>
+
+              <!-- X2: 7-polige Klemme (bottom-center) -->
+              <rect x="33.5" y="79.2" width="28.2" height="15.8" rx="1" fill="#EDF7FA" stroke="#0B5E73" stroke-width="0.85"/>
+              <!-- 7 pole levers -->
+              <rect x="34.8" y="82.8" width="3.0" height="8.2" rx="0.4" fill="#FF6B00"/>
+              <rect x="38.6" y="82.8" width="3.0" height="8.2" rx="0.4" fill="#FF6B00"/>
+              <rect x="42.4" y="82.8" width="3.0" height="8.2" rx="0.4" fill="#C62828"/>
+              <rect x="46.2" y="82.8" width="3.0" height="8.2" rx="0.4" fill="#C62828"/>
+              <rect x="50.0" y="82.8" width="3.0" height="8.2" rx="0.4" fill="#0B5E73"/>
+              <rect x="53.8" y="82.8" width="3.0" height="8.2" rx="0.4" fill="#0B5E73"/>
+              <rect x="57.6" y="82.8" width="3.0" height="8.2" rx="0.4" fill="#0B5E73"/>
+              <text x="38.2" y="94.1" text-anchor="middle" font-family="ui-monospace,monospace" font-size="2.7" font-weight="700" fill="#B73E0E">REL</text>
+              <text x="45.8" y="94.1" text-anchor="middle" font-family="ui-monospace,monospace" font-size="2.6" font-weight="700" fill="#C62828">ESTP</text>
+              <text x="55.3" y="94.1" text-anchor="middle" font-family="ui-monospace,monospace" font-size="2.7" font-weight="700" fill="#0B5E73">AUX</text>
+
+              <!-- Rote CAD-Bemaßungslinien -->
+              <line x1="0" y1="-1.5" x2="0" y2="-11" stroke="#C62828" stroke-width="0.45"/>
+              <line x1="94" y1="-1.5" x2="94" y2="-11" stroke="#C62828" stroke-width="0.45"/>
+              <line x1="1" y1="-8.5" x2="93" y2="-8.5" stroke="#C62828" stroke-width="0.55" marker-start="url(#arr-r2)" marker-end="url(#arr-r2)"/>
+              <rect x="38.5" y="-12.5" width="17" height="6.5" fill="#FFFFFF"/>
+              <text x="47" y="-7.8" text-anchor="middle" font-family="ui-monospace,monospace" font-size="4.6" font-weight="700" fill="#C62828">94,0</text>
+
+              <line x1="95.5" y1="0" x2="105" y2="0" stroke="#C62828" stroke-width="0.45"/>
+              <line x1="95.5" y1="98.5" x2="105" y2="98.5" stroke="#C62828" stroke-width="0.45"/>
+              <line x1="102.5" y1="1" x2="102.5" y2="97.5" stroke="#C62828" stroke-width="0.55" marker-start="url(#arr-r2)" marker-end="url(#arr-r2)"/>
+              <rect x="99" y="42" width="7" height="15" fill="#FFFFFF"/>
+              <text x="104" y="49.5" text-anchor="middle" font-family="ui-monospace,monospace" font-size="4.6" font-weight="700" fill="#C62828" transform="rotate(90 104 49.5)">98,5</text>
+
+              <!-- Callouts -->
+              <polyline points="14.7,96.5 14.7,106 4,106" fill="none" stroke="#111418" stroke-width="0.55"/>
+              <circle cx="14.7" cy="96.5" r="1.1" fill="#B73E0E"/>
+              <text x="2.5" y="105" text-anchor="end" font-family="ui-monospace,monospace" font-size="4.4" font-weight="700" fill="#111418">X1 · NETZ-IN</text>
+              <text x="2.5" y="109.8" text-anchor="end" font-family="ui-monospace,monospace" font-size="3.5" fill="#5C6570">1:L  2:N  3:PE</text>
+
+              <polyline points="47.6,95.2 47.6,106 62,106" fill="none" stroke="#111418" stroke-width="0.55"/>
+              <circle cx="47.6" cy="95.2" r="1.1" fill="#0B5E73"/>
+              <text x="63.5" y="105" text-anchor="start" font-family="ui-monospace,monospace" font-size="4.3" font-weight="700" fill="#0B5E73">X2 · 7-POL. POT.-FREI</text>
+              <text x="63.5" y="109.8" text-anchor="start" font-family="ui-monospace,monospace" font-size="3.4" fill="#5C6570">1-2:REL  3-4:E-STOP  5-7:AUX</text>
+
+              <polyline points="91,5.6 108,5.6 112,11" fill="none" stroke="#111418" stroke-width="0.55"/>
+              <circle cx="91" cy="5.6" r="1.1" fill="#111418"/>
+              <text x="113" y="11" text-anchor="start" font-family="ui-monospace,monospace" font-size="4.2" font-weight="700" fill="#111418">S1 · SELV</text>
+              <text x="113" y="15.5" text-anchor="start" font-family="sans-serif" font-size="3.5" fill="#5C6570">14-pol. FFC</text>
+              <text x="113" y="19.5" text-anchor="start" font-family="sans-serif" font-size="3.5" fill="#5C6570">Bedienteil</text>
+            </svg>
+          </div>
+          <table class="pinout">
+            <thead><tr><th>Anschl.</th><th>Pinbelegung</th><th>Funktion &amp; Nennwerte</th></tr></thead>
+            <tbody>
+              <tr><td class="mono"><strong>X1</strong></td><td class="mono">1:L · 2:N · 3:PE</td><td>Netz-Eingang 230 V AC (Steuerteil)</td></tr>
+              <tr><td class="mono"><strong>X2.1–2</strong></td><td class="mono">REL (1:C / 2:NO)</td><td>Schütz-Freigabe (24 V/1 A · 12 V/2 A)</td></tr>
+              <tr><td class="mono"><strong>X2.3–4</strong></td><td class="mono">E-STOP (3:C / 4:NO)</td><td>Interlock (24 V/0,25 A, fail-safe)</td></tr>
+              <tr><td class="mono"><strong>X2.5–7</strong></td><td class="mono">AUX (5:C / 6:NO / 7:NC)</td><td>Zusatzkontakt (24 V/1 A · 12 V/2 A)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Pinmapping Systemverbinder S1 (14-polig) & Taster-Stecker (6-polig) -->
+      <div class="pinmap-grid">
+        <table class="pinmap-s1">
+          <thead>
+            <tr>
+              <th style="width:7%;">Pin</th>
+              <th style="width:43%;">S1 Systemverbinder (I/O-Seite, 14-pol. FFC)</th>
+              <th style="width:7%;">Pin</th>
+              <th style="width:43%;">S1 Systemverbinder (Fortsetzung)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="mono"><strong>1</strong></td><td><span class="mono">GND</span> (Bezugspotential SELV)</td><td class="mono"><strong>8</strong></td><td><span class="mono">UART_TX</span> (230V) / <span class="mono">NC</span> (24V)</td></tr>
+            <tr><td class="mono"><strong>2</strong></td><td><span class="mono">+24 V</span> (Tasterbeleuchtung)</td><td class="mono"><strong>9</strong></td><td><span class="mono">ISO_EN</span> (230V) / <span class="mono">ESTOP_EN_HS</span> (24V)</td></tr>
+            <tr><td class="mono"><strong>3</strong></td><td><span class="mono">V24_SENSE</span> (Spannungsüberwachung 24 V)</td><td class="mono"><strong>10</strong></td><td><span class="mono">BOARD_ID</span> (Hardware-Identifikation)</td></tr>
+            <tr><td class="mono"><strong>4</strong></td><td><span class="mono">REL_EN_LS</span> (Relais-Freigabe Low-Side)</td><td class="mono"><strong>11</strong></td><td><span class="mono">+5 V</span> (Systemversorgung SELV)</td></tr>
+            <tr><td class="mono"><strong>5</strong></td><td><span class="mono">AUX_EN</span> (Steuersignal Zusatzrelais)</td><td class="mono"><strong>12</strong></td><td><span class="mono">+5 V</span> (Systemversorgung SELV)</td></tr>
+            <tr><td class="mono"><strong>6</strong></td><td><span class="mono">3V3_SENSE</span> (Spannungsüberwachung 3,3 V)</td><td class="mono"><strong>13</strong></td><td><span class="mono">REL_EN_HS</span> (Relais-Freigabe High-Side)</td></tr>
+            <tr><td class="mono"><strong>7</strong></td><td><span class="mono">UART_RX</span> (230V) / <span class="mono">ESTOP_EN_LS</span> (24V)</td><td class="mono"><strong>14</strong></td><td><span class="mono">GND</span> (Bezugspotential SELV)</td></tr>
+          </tbody>
+        </table>
+
+        <table class="pinmap-s1">
+          <thead>
+            <tr>
+              <th style="width:16%;">Pin</th>
+              <th>Taster STOP / AUX (6-pol., RFID-Board)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="mono"><strong>1</strong></td><td><span class="mono">+24 V</span> (LED-Anode)</td></tr>
+            <tr><td class="mono"><strong>2</strong></td><td><span class="mono">LED_R</span> (Status-LED Rot)</td></tr>
+            <tr><td class="mono"><strong>3</strong></td><td><span class="mono">LED_G</span> (Status-LED Grün)</td></tr>
+            <tr><td class="mono"><strong>4</strong></td><td><span class="mono">LED_B</span> (Status-LED Blau)</td></tr>
+            <tr><td class="mono"><strong>5</strong></td><td><span class="mono">BTN</span> (Tastereingang)</td></tr>
+            <tr><td class="mono"><strong>6</strong></td><td><span class="mono">GND</span> (Bezugspotential SELV)</td></tr>
+            <tr><td colspan="2" style="color:var(--muted);font-size:5.9pt;">Beide Tasterbuchsen (STOP &amp; AUX) pin-identisch</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- 5. Isolationskoordination & 6. Schaltverhalten -->
+    <div class="lower-grid">
+      <div>
+        <div class="sec-h">5. Isolationskoordination &amp; Sicherheit</div>
+        <table class="iso-table">
+          <tr><td class="ik">Normative Grundlage</td><td>IEC 60664-1, 250 V AC, Überspannungskategorie II, Verschmutzungsgrad 2, Werkstoffgruppe IIIa</td></tr>
+          <tr><td class="ik">Barriere Netz ↔ SELV</td><td><strong>≥ 8,0 mm</strong> Luft- und Kriechstrecke durchgehend (verstärkte / doppelte Isolierung auf allen Lagen und am Verbindungskabel)</td></tr>
+          <tr><td class="ik">Einzelfehlersicherheit</td><td>Zweikanalige Relaisansteuerung (High-Side + Low-Side in Reihe); definierter Aus-Zustand bei Reset oder Systemfehler</td></tr>
+          <tr><td class="ik">Berührschutz (geöffnet)</td><td>Feste, nur mit Werkzeug lösbare Abdeckplatten über dem I/O-Bereich; freigegeben sind nur berührsichere Klemmen und Sicherungshalter (IP20)</td></tr>
+        </table>
+
+        <div class="warn-industrial">
+          <strong>Sicherheitshinweis: Kein Not-Aus / Not-Halt:</strong> Der Stopp-Taster sowie der Kanal <span class="mono">E-STOP</span> sind ausschließlich betriebsmäßige Schaltfunktionen (Firmware-gesteuert) und <strong>keine Sicherheitsbauteile im Sinne der EN ISO 13850</strong>. Anschluss und Inbetriebnahme an Netzspannung dürfen ausschließlich durch Elektrofachkräfte erfolgen.
+        </div>
+      </div>
+
+      <div>
+        <div class="sec-h">6. Schaltverhalten &amp; Nachlaufsequenz</div>
+        <div class="timing-box">
+          <svg viewBox="0 0 300 124" width="100%" xmlns="http://www.w3.org/2000/svg">
+            <rect x="72" y="12" width="60" height="94" fill="#F2F6F3"/>
+            <rect x="132" y="12" width="100" height="94" fill="#FDF7EC"/>
+            <rect x="232" y="12" width="64" height="94" fill="#F4F5F7"/>
+
+            <text x="102" y="9" text-anchor="middle" font-family="sans-serif" font-size="6.8" font-weight="700" fill="#1C2127">FREIGABE</text>
+            <text x="182" y="9" text-anchor="middle" font-family="sans-serif" font-size="6.8" font-weight="700" fill="#B73E0E">NACHLAUF (t_nach)</text>
+            <text x="264" y="9" text-anchor="middle" font-family="sans-serif" font-size="6.8" font-weight="700" fill="#5C6570">AUS</text>
+
+            <line x1="132" y1="12" x2="132" y2="109" stroke="#C62828" stroke-width="1" stroke-dasharray="2.5,2"/>
+            <line x1="232" y1="12" x2="232" y2="109" stroke="#5C6570" stroke-width="0.9" stroke-dasharray="2.5,2"/>
+
+            <text x="2" y="30" font-family="sans-serif" font-size="6.8" font-weight="700" fill="#111418">Freigabe</text>
+            <polyline points="72,34 77,20 132,20 132,34 296,34" fill="none" stroke="#1C2127" stroke-width="1.6"/>
+
+            <text x="2" y="59" font-family="sans-serif" font-size="6.8" font-weight="700" fill="#C62828">E-STOP</text>
+            <polyline points="72,64 77,50 134,50 134,64 296,64" fill="none" stroke="#C62828" stroke-width="1.6"/>
+            <text x="139" y="58" font-family="ui-monospace,monospace" font-size="6.1" font-weight="700" fill="#C62828">sofort AUS (&lt; 100 ms)</text>
+
+            <text x="2" y="88" font-family="sans-serif" font-size="6.8" font-weight="700" fill="#B73E0E">Hauptausgang</text>
+            <text x="2" y="96" font-family="sans-serif" font-size="6.2" fill="#5C6570">(230 V / REL)</text>
+            <polyline points="72,96 77,79 232,79 232,96 296,96" fill="none" stroke="#B73E0E" stroke-width="1.6"/>
+            <text x="182" y="88.5" text-anchor="middle" font-family="ui-monospace,monospace" font-size="6.0" font-weight="700" fill="#B73E0E">EIN für Bremse / Abluft</text>
+
+            <text x="132" y="119" text-anchor="middle" font-family="sans-serif" font-size="6.3" font-weight="700" fill="#C62828">Stopp / Kartenentzug</text>
+            <text x="232" y="119" text-anchor="middle" font-family="sans-serif" font-size="6.3" font-weight="700" fill="#5C6570">Ablauf t_nach</text>
+          </svg>
+          <p class="timing-text">
+            Bei Betätigung des Stopp-Tasters oder Entnahme der RFID-Karte im Always-On-Modus öffnet der <span class="mono">E-STOP</span>-Kontakt unverzögert (&lt; 100 ms), sodass die Maschine ihre kontrollierte Bremsung einleitet. Der Hauptausgang (230 V AC bzw. <span class="mono">REL</span>) trennt erst nach Ablauf der profilabhängigen Nachlaufzeit (z. B. <strong>10 s</strong> Motorbremse, <strong>60 s</strong> Absaugung).
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7. Montage, Kennzeichnung & Service -->
+    <div class="notes-grid">
+      <div class="note-box">
+        <h4>7. Montage, Kabelführung &amp; Kennzeichnung</h4>
+        <ul>
+          <li>Einseitige Kabeleinführung von links nach rechts: Netz 230 V → Schaltausgang (230 V Last bzw. 24 V Steuerleitungen); ungenutzte Öffnungen staubdicht verschließen.</li>
+          <li>Dauerhafte Gehäusekennzeichnung erforderlich: <em>„Bedienung nur nach Einweisung“</em>, <em>„Achtung: 230 V AC“</em>, <em>„Stopp-Taster ist kein Not-Aus“</em> sowie jeweilige Ausgangsnennwerte.</li>
+        </ul>
+      </div>
+      <div class="note-box">
+        <h4>8. Inbetriebnahme, Wartung &amp; Service</h4>
+        <ul>
+          <li><strong>Inbetriebnahme &amp; Updates:</strong> Erstprogrammierung und Diagnose über interne USB-C-Servicebuchse (SELV); laufende Firmware-Updates kabellos per OTA über WLAN.</li>
+          <li><strong>Wartung:</strong> Einziges Feld-Verschleißteil ist die gesockelte 10-A-Lastsicherung (Ausführung 230 V AC); Ersatzsicherung im Gehäuse, Baugruppen modular tauschbar.</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="doc-footer">
+    <div><span class="df-mono">FREILab Freiburg e.V.</span> · Dokument-Nr. DB-RFIDBOX-1.0 · Stand 2026-12</div>
+    <div class="df-mono">Seite 2 von 2</div>
+  </footer>
+</section>
+
+</body>
+</html>

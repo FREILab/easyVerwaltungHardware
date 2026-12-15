@@ -7,7 +7,7 @@ aufgeführt.
 
 Neue Schaltungsteile werden gegen diese Tabelle geprüft, bevor sie ins
 Layout gehen — so steht es in der Sicherheitsleitlinie der
-[README](README.md).
+[README](../README.md).
 
 ## I/O-Board 230V
 
@@ -55,4 +55,4 @@ F302/R303); die Zeilen oben gelten sinngemäß. Zusätzlich:
 | Relaistreiber K702 (Aux) | Q704 durchlegiert | Aux-Relais bleibt angezogen, nicht erkennbar | Nur der High-Side-Schalter Q704. **Akzeptiertes Restrisiko** (Entscheidung 2026-12-13) |
 | K702 (Aux) | Kontakt verschweißt | Aux-Ausgang bleibt aktiv, nicht erkennbar | **Akzeptiertes Restrisiko** (Entscheidung 2026-12-13) |
 | K700 (Schütz) | Kontakt verschweißt | Schütz-Ausgang bleibt aktiv, nicht erkennbar (keine Lastmessung auf dem 24V-Board) | **Akzeptiertes Restrisiko** (Entscheidung 2026-12-13). Rücklesung nicht möglich: keine freien Pins am B2B-Stecker, und ein erkannter Fehler könnte nichts abschalten |
-| K701 (Notaus) | Kontakt verschweißt | Notaus-Schleife bleibt geschlossen, nicht erkennbar. Widerspricht der bindenden Festlegung „Ein Einzelfehler darf nicht nach außen wirken“ ([README](README.md)) | **Akzeptiertes Restrisiko**, bewusst akzeptiert am 13.12.2026. Rücklesung nicht möglich: keine freien Pins am B2B-Stecker, und ein erkannter Fehler könnte nichts abschalten |
+| K701 (Notaus) | Kontakt verschweißt | Notaus-Schleife bleibt geschlossen, nicht erkennbar. Widerspricht der bindenden Festlegung „Ein Einzelfehler darf nicht nach außen wirken“ ([README](../README.md)) | **Akzeptiertes Restrisiko**, bewusst akzeptiert am 13.12.2026. Rücklesung nicht möglich: keine freien Pins am B2B-Stecker, und ein erkannter Fehler könnte nichts abschalten |

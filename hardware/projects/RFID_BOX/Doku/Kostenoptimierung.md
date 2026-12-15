@@ -9,7 +9,7 @@ günstigere Distributor bei **25 Stück**. Die erste Serie sind 30 Geräte.
 
 > **Sicherheit geht vor Kosten.** Keine Position hier hebt eine Festlegung
 > aus [Anforderungen.md](Anforderungen.md) oder dem Regelwerk im
-> [README](README.md) auf. Was unten unter „Nicht verhandelbar" steht, ist
+> [README](../README.md) auf. Was unten unter „Nicht verhandelbar" steht, ist
 > entschieden und wird nicht erneut aufgerollt.
 
 ## Stand
@@ -130,7 +130,7 @@ sonst über 30 cm Kabel zöge.
 Der ISOW7721**F**DFMR kostet 0,60 € weniger — und ist der einzige der
 beiden Typen, der überhaupt lagernd ist. Die Entscheidung hängt nicht am
 Preis, sondern am Default-Pegel bei abgeschalteter Insel; sie steht als TODO
-im [README](README.md).
+im [README](../README.md).
 
 ## 5 — ESP32-Modul, 0,52 €
 
