@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Schematic RFID Board")
-		(date "2026-12-12")
+		(date "2026-12-15")
 		(rev "V1.0")
 		(company "FREILab Freiburg e.V.")
 		(comment 1 "Marius Tetard")
@@ -58,7 +58,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/sw_piezo/sw_piezo/piezo-buzzer/catalog/piezoelectronic_buzzer_pst_en.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Buzzer/PST1240P02.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -136,6 +136,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "445-PST1240P02CT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://product.tdk.com/system/files/dam/doc/product/sw_piezo/sw_piezo/piezo-buzzer/catalog/piezoelectronic_buzzer_pst_en.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -314,7 +325,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -392,6 +403,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "732-885012206120CT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -555,7 +577,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.mouser.de/datasheet/3/508/1/UPY_GPHC_X7R_6_3V_TO_250V.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/CC0805KFX7R6BB106.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -633,6 +655,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "13-CC0805KFX7R6BB106CT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.mouser.de/datasheet/3/508/1/UPY_GPHC_X7R_6_3V_TO_250V.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -796,7 +829,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_general_en.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/TDK_mlcc_automotive_general_en.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -874,6 +907,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "445-12539-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_general_en.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1037,7 +1081,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.mouser.com/datasheet/3/76/1/GRM21BR61A226ME51_01A.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/GRM21BR61A226ME51K.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1115,6 +1159,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "490-16323-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.mouser.com/datasheet/3/76/1/GRM21BR61A226ME51_01A.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1274,7 +1329,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/flex/flexconnectors_100mm_sfw_s.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Connector/SFW14S-2STE1LF.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1352,6 +1407,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "609-1146-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/flex/flexconnectors_100mm_sfw_s.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1846,7 +1912,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.mouser.com/datasheet/3/1507/1/gct_flat_flex_cable.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Connector/10-14-A-0076-C-4-08-4-T.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1924,6 +1990,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "2073-10-14-A-0076-C-4-08-4-T-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.mouser.com/datasheet/3/1507/1/gct_flat_flex_cable.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2062,7 +2139,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.st.com/content/ccc/resource/technical/document/datasheet/d4/83/f4/ff/dc/cc/48/7f/CD00001323.pdf/files/CD00001323.pdf/jcr:content/translations/en.CD00001323.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Diode/STPS1L30A.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2140,6 +2217,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "497-6577-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.st.com/content/ccc/resource/technical/document/datasheet/d4/83/f4/ff/dc/cc/48/7f/CD00001323.pdf/files/CD00001323.pdf/jcr:content/translations/en.CD00001323.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2301,7 +2389,7 @@
 					(justify left top)
 				)
 			)
-			(property "Datasheet" "https://www.mouser.de/datasheet/3/1574/1/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/IC/ESP32-S3-WROOM-1-N16R8.pdf"
 				(at -14.224 0.508 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2380,6 +2468,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "5407-ESP32-S3-WROOM-1-N16R8CT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.mouser.de/datasheet/3/1574/1/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -3373,7 +3472,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/gpn/sn74ahct125"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/IC/SN74AHCT125DR.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -3451,6 +3550,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "296-4652-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.ti.com/lit/gpn/sn74ahct125"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -3861,7 +3971,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/gpn/tlv1117lv"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/IC/TLV1117LV33DCYR.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -3940,6 +4050,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "296-28778-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.ti.com/lit/gpn/tlv1117lv"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -4155,6 +4276,17 @@
 					)
 				)
 			)
+			(property "Datasheet URL" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "global power"
 				(at 0 0 0)
 				(show_name no)
@@ -4350,6 +4482,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -4565,6 +4708,17 @@
 					)
 				)
 			)
+			(property "Datasheet URL" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "global power"
 				(at 0 0 0)
 				(show_name no)
@@ -4770,6 +4924,17 @@
 					)
 				)
 			)
+			(property "Datasheet URL" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "global power"
 				(at 0 0 0)
 				(show_name no)
@@ -4860,7 +5025,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -4938,6 +5103,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "541-5136-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -5087,7 +5263,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -5165,6 +5341,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "541-3949-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -5313,7 +5500,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.we-online.com/catalog/datasheet/435151014824.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Switch/435151014824.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -5391,6 +5578,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "732-435151014824CT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/435151014824.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -7979,7 +8177,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/content/ccc/resource/technical/document/datasheet/d4/83/f4/ff/dc/cc/48/7f/CD00001323.pdf/files/CD00001323.pdf/jcr:content/translations/en.CD00001323.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Diode/STPS1L30A.pdf"
 			(at 175.26 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -8089,6 +8287,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.st.com/content/ccc/resource/technical/document/datasheet/d4/83/f4/ff/dc/cc/48/7f/CD00001323.pdf/files/CD00001323.pdf/jcr:content/translations/en.CD00001323.pdf"
+			(at 175.26 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5f22d5c0-fea4-42cc-93c5-cb19b004baa2")
 		)
@@ -8149,7 +8358,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 			(at 57.15 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8268,6 +8477,17 @@
 				(justify right)
 			)
 		)
+		(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(at 57.15 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "197a9411-0903-458f-a50f-0658276e917f")
 		)
@@ -8328,7 +8548,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/76/1/GRM21BR61A226ME51_01A.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/GRM21BR61A226ME51K.pdf"
 			(at 31.75 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8447,6 +8667,17 @@
 				(justify right)
 			)
 		)
+		(property "Datasheet URL" "https://www.mouser.com/datasheet/3/76/1/GRM21BR61A226ME51_01A.pdf"
+			(at 31.75 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "60b7c660-ce35-4f9b-94f6-f940b87a83a6")
 		)
@@ -8507,7 +8738,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/sw_piezo/sw_piezo/piezo-buzzer/catalog/piezoelectronic_buzzer_pst_en.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Buzzer/PST1240P02.pdf"
 			(at 210.82 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -8611,6 +8842,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://product.tdk.com/system/files/dam/doc/product/sw_piezo/sw_piezo/piezo-buzzer/catalog/piezoelectronic_buzzer_pst_en.pdf"
+			(at 210.82 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8763,6 +9005,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 233.68 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "82e92977-515c-454c-a481-d0659a07ec96")
 		)
@@ -8906,6 +9159,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 217.17 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "47cf2e97-0150-4770-802e-5cde958025ee")
 		)
@@ -8963,7 +9227,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.de/datasheet/3/508/1/UPY_GPHC_X7R_6_3V_TO_250V.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/CC0805KFX7R6BB106.pdf"
 			(at 175.26 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -9080,6 +9344,17 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Datasheet URL" "https://www.mouser.de/datasheet/3/508/1/UPY_GPHC_X7R_6_3V_TO_250V.pdf"
+			(at 175.26 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -9228,6 +9503,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 175.26 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9566e70e-a244-4d20-b887-7df8d7a81dbe")
 		)
@@ -9285,7 +9571,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/tlv1117lv"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/IC/TLV1117LV33DCYR.pdf"
 			(at 196.85 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9374,6 +9660,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.ti.com/lit/gpn/tlv1117lv"
+			(at 196.85 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ce55e51c-82a8-4f53-a382-a25a8921253f")
 		)
@@ -9435,7 +9732,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 			(at 154.94 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -9555,6 +9852,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 154.94 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1c373112-e42e-41f4-b052-760e33cd906c")
 		)
@@ -9613,7 +9921,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 			(at 139.7 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -9733,6 +10041,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 139.7 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f725d3f3-5637-4fa3-959d-29373c73e583")
 		)
@@ -9792,7 +10111,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/1507/1/gct_flat_flex_cable.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Connector/10-14-A-0076-C-4-08-4-T.pdf"
 			(at 160.02 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -9880,6 +10199,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.mouser.com/datasheet/3/1507/1/gct_flat_flex_cable.pdf"
+			(at 160.02 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "RFID_Board"
 				(path "/d506034a-00c4-4f3e-a3e1-9eb1bcd387d5"
@@ -9932,7 +10262,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 			(at 191.77 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -10052,6 +10382,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 191.77 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2be816f7-9213-4087-a295-3890c9bcb7c6")
 		)
@@ -10109,7 +10450,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 			(at 143.51 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -10229,6 +10570,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 143.51 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "fd7f23eb-8f85-4a23-926b-6a42aaf6438f")
 		)
@@ -10288,7 +10640,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 			(at 133.35 17.78 0)
 			(hide yes)
 			(show_name no)
@@ -10405,6 +10757,17 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(at 133.35 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -10548,6 +10911,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 110.49 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10698,6 +11072,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 57.15 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d2b7b27f-fa51-4eda-99c0-a99c596e42ec")
 		)
@@ -10835,6 +11220,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 124.46 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10985,6 +11381,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 223.52 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "41e71958-a8e4-4d12-979c-56cefb895b27")
 		)
@@ -11129,6 +11536,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 119.38 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "288b0268-ffee-4127-9dc0-6c4aef8b15b9")
 		)
@@ -11183,7 +11601,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/sn74ahct125"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/IC/SN74AHCT125DR.pdf"
 			(at 210.82 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -11265,6 +11683,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.ti.com/lit/gpn/sn74ahct125"
+			(at 210.82 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11364,7 +11793,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/sn74ahct125"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/IC/SN74AHCT125DR.pdf"
 			(at 110.49 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -11446,6 +11875,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.ti.com/lit/gpn/sn74ahct125"
+			(at 110.49 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11545,7 +11985,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/sn74ahct125"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/IC/SN74AHCT125DR.pdf"
 			(at 179.07 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -11627,6 +12067,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.ti.com/lit/gpn/sn74ahct125"
+			(at 179.07 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11727,7 +12178,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/sn74ahct125"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/IC/SN74AHCT125DR.pdf"
 			(at 251.46 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -11809,6 +12260,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.ti.com/lit/gpn/sn74ahct125"
+			(at 251.46 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11908,7 +12370,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/sn74ahct125"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/IC/SN74AHCT125DR.pdf"
 			(at 179.07 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -11990,6 +12452,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.ti.com/lit/gpn/sn74ahct125"
+			(at 179.07 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12093,7 +12566,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.de/datasheet/3/1574/1/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/IC/ESP32-S3-WROOM-1-N16R8.pdf"
 			(at 55.626 27.432 0)
 			(hide yes)
 			(show_name no)
@@ -12176,6 +12649,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.mouser.de/datasheet/3/1574/1/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf"
+			(at 69.85 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12384,7 +12868,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.de/datasheet/3/1574/1/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/IC/ESP32-S3-WROOM-1-N16R8.pdf"
 			(at 2.286 85.852 0)
 			(hide yes)
 			(show_name no)
@@ -12467,6 +12951,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.mouser.de/datasheet/3/1574/1/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf"
+			(at 16.51 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12675,7 +13170,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.de/datasheet/3/1574/1/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/IC/ESP32-S3-WROOM-1-N16R8.pdf"
 			(at 2.286 139.192 0)
 			(hide yes)
 			(show_name no)
@@ -12758,6 +13253,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.mouser.de/datasheet/3/1574/1/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf"
+			(at 16.51 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12965,7 +13471,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_general_en.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/TDK_mlcc_automotive_general_en.pdf"
 			(at 50.8 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -13084,6 +13590,17 @@
 				(justify right)
 			)
 		)
+		(property "Datasheet URL" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_general_en.pdf"
+			(at 50.8 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b390bcc3-3b48-4c84-8604-742000c95340")
 		)
@@ -13144,7 +13661,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 			(at 233.68 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -13261,6 +13778,17 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(at 233.68 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -13404,6 +13932,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 241.3 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13554,6 +14093,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 50.8 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "794cb7a3-b76a-46e9-ba5d-7c9a2953b7a3")
 		)
@@ -13692,6 +14242,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 44.45 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13842,6 +14403,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 68.58 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a326a354-cce8-4dfe-9e50-9271edbda80b")
 		)
@@ -13980,6 +14552,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 31.75 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14130,6 +14713,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 175.26 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f741538a-37cd-45a8-a54c-cf28dde65917")
 		)
@@ -14267,6 +14861,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 20.32 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14411,6 +15016,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 179.07 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14562,6 +15178,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 179.07 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "eb8abe6b-ade4-45de-b637-641f80f1c011")
 		)
@@ -14699,6 +15326,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 223.52 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14849,6 +15487,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 203.2 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3fceab3a-d6a4-4a94-ad60-ad091413a6a9")
 		)
@@ -14905,7 +15554,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 			(at 20.32 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -15025,6 +15674,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 20.32 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9d02627d-70e6-4ef7-a28f-c9272c488184")
 		)
@@ -15085,7 +15745,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/76/1/GRM21BR61A226ME51_01A.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/GRM21BR61A226ME51K.pdf"
 			(at 44.45 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -15202,6 +15862,17 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Datasheet URL" "https://www.mouser.com/datasheet/3/76/1/GRM21BR61A226ME51_01A.pdf"
+			(at 44.45 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -15345,6 +16016,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 233.68 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15495,6 +16177,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 175.26 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4218fbe9-9bfa-4e27-a95c-a498f9bb4600")
 		)
@@ -15639,6 +16332,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 133.35 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "86b26aeb-3458-4e17-8d9f-5530ad82cd63")
 		)
@@ -15696,7 +16400,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.de/datasheet/3/508/1/UPY_GPHC_X7R_6_3V_TO_250V.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/CC0805KFX7R6BB106.pdf"
 			(at 223.52 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -15815,6 +16519,17 @@
 				(justify right)
 			)
 		)
+		(property "Datasheet URL" "https://www.mouser.de/datasheet/3/508/1/UPY_GPHC_X7R_6_3V_TO_250V.pdf"
+			(at 223.52 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c141cecc-46cb-4c05-b01d-8e5457c274ce")
 		)
@@ -15875,7 +16590,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 			(at 119.38 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -15992,6 +16707,17 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(at 119.38 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -16135,6 +16861,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 180.34 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16285,6 +17022,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 212.09 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "425a5b35-3f45-40d3-ad44-c937b3c204ad")
 		)
@@ -16339,7 +17087,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 			(at 124.46 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -16459,6 +17207,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 124.46 21.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "30a9c84a-f527-4277-882a-873e707d2c93")
 		)
@@ -16519,7 +17278,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/flex/flexconnectors_100mm_sfw_s.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Connector/SFW14S-2STE1LF.pdf"
 			(at 186.69 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -16601,6 +17360,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://cdn.amphenol-cs.com/media/wysiwyg/files/documentation/datasheet/flex/flexconnectors_100mm_sfw_s.pdf"
+			(at 186.69 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16790,6 +17560,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 34.29 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6b553e38-e90f-43fd-97f6-2fe2251ba7a4")
 		)
@@ -16927,6 +17708,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 31.75 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17077,6 +17869,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 154.94 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "69e26d7b-75df-49c9-a492-45bf06f77390")
 		)
@@ -17132,7 +17935,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 			(at 191.77 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -17252,6 +18055,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 191.77 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "43306d11-5541-499d-9da8-4f2722536ee1")
 		)
@@ -17312,7 +18126,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/435151014824.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Switch/435151014824.pdf"
 			(at 34.29 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -17394,6 +18208,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/435151014824.pdf"
+			(at 34.29 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17559,6 +18384,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 179.07 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3edb04e6-63d9-40a3-8036-aba5c720dcca")
 		)
@@ -17697,6 +18533,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 39.37 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)

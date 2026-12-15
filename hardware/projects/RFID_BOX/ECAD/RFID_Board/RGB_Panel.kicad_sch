@@ -57,7 +57,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -135,6 +135,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "732-885012206120CT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -293,7 +304,7 @@
 					(justify left top)
 				)
 			)
-			(property "Datasheet" "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI20TAT(X)R(X)G(X)B_v1.0.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/LED/IN-PI20TATPRPGPB.pdf"
 				(at 24.13 -194.92 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -372,6 +383,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "1830-IN-PI20TATPRPGPBCT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI20TAT(X)R(X)G(X)B_v1.0.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -615,6 +637,17 @@
 					)
 				)
 			)
+			(property "Datasheet URL" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "global power"
 				(at 0 0 0)
 				(show_name no)
@@ -810,6 +843,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1416,7 +1460,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 			(at 140.97 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -1533,6 +1577,17 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(at 140.97 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -1676,6 +1731,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 171.45 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1826,6 +1892,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 110.49 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c31074db-cccc-49fb-b91e-f04c5ab352c6")
 		)
@@ -1883,7 +1960,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 			(at 201.93 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2002,6 +2079,17 @@
 				(justify right)
 			)
 		)
+		(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(at 201.93 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1564aad6-8c3a-4f30-b1ec-c158a23caa9c")
 		)
@@ -2062,7 +2150,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 			(at 140.97 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -2179,6 +2267,17 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(at 140.97 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -2328,6 +2427,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 201.93 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "36f396ce-0bcb-4c0f-a630-653ac21ce86a")
 		)
@@ -2385,7 +2495,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 			(at 110.49 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -2504,6 +2614,17 @@
 				(justify right)
 			)
 		)
+		(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(at 110.49 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0a18a151-3d45-4b6a-97eb-355c589f7a4e")
 		)
@@ -2564,7 +2685,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 			(at 110.49 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2681,6 +2802,17 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(at 110.49 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -2829,6 +2961,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 110.49 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0af5f60a-0352-450e-8e1d-ef6655084c25")
 		)
@@ -2886,7 +3029,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 			(at 201.93 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -3005,6 +3148,17 @@
 				(justify right)
 			)
 		)
+		(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(at 201.93 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "35dddba5-15d3-4dfa-9d99-ab7a00f2e442")
 		)
@@ -3064,7 +3218,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI20TAT(X)R(X)G(X)B_v1.0.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/LED/IN-PI20TATPRPGPB.pdf"
 			(at 228.6 276.2 0)
 			(hide yes)
 			(show_name no)
@@ -3165,6 +3319,17 @@
 				(justify left top)
 			)
 		)
+		(property "Datasheet URL" "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI20TAT(X)R(X)G(X)B_v1.0.pdf"
+			(at 204.47 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "7d8f1df8-3766-48f2-8d46-e1150a98cb76")
 		)
@@ -3230,7 +3395,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI20TAT(X)R(X)G(X)B_v1.0.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/LED/IN-PI20TATPRPGPB.pdf"
 			(at 137.16 310.49 0)
 			(hide yes)
 			(show_name no)
@@ -3329,6 +3494,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "Datasheet URL" "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI20TAT(X)R(X)G(X)B_v1.0.pdf"
+			(at 113.03 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "4"
@@ -3484,6 +3660,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 135.89 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c797c3ee-53eb-4626-bdb4-d48605e61ac9")
 		)
@@ -3622,6 +3809,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 171.45 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3772,6 +3970,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 227.33 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "77df9542-d502-4ee4-b452-dfe7a2595b21")
 		)
@@ -3916,6 +4125,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 140.97 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6066c741-c3de-4f92-bfd7-f5f674f2a56f")
 		)
@@ -3972,7 +4192,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI20TAT(X)R(X)G(X)B_v1.0.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/LED/IN-PI20TATPRPGPB.pdf"
 			(at 167.64 276.2 0)
 			(hide yes)
 			(show_name no)
@@ -4073,6 +4293,17 @@
 				(justify left top)
 			)
 		)
+		(property "Datasheet URL" "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI20TAT(X)R(X)G(X)B_v1.0.pdf"
+			(at 143.51 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "38653526-773d-4db4-a8ae-bb053c01e151")
 		)
@@ -4139,7 +4370,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 			(at 171.45 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4256,6 +4487,17 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(at 171.45 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -4405,6 +4647,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 201.93 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9a42a89f-008c-4bd1-a45a-a18c4c20ca9a")
 		)
@@ -4461,7 +4714,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI20TAT(X)R(X)G(X)B_v1.0.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/LED/IN-PI20TATPRPGPB.pdf"
 			(at 228.6 310.49 0)
 			(hide yes)
 			(show_name no)
@@ -4560,6 +4813,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "Datasheet URL" "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI20TAT(X)R(X)G(X)B_v1.0.pdf"
+			(at 204.47 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "4"
@@ -4715,6 +4979,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 196.85 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5d5e173b-d388-48d8-a536-0145013a6802")
 		)
@@ -4859,6 +5134,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 166.37 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "86d515b2-2d75-42d0-9d8f-c751e9a9dd21")
 		)
@@ -4916,7 +5202,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 			(at 171.45 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -5035,6 +5321,17 @@
 				(justify right)
 			)
 		)
+		(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(at 171.45 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "61a9d682-1fd6-4f56-9166-02984132110e")
 		)
@@ -5094,7 +5391,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI20TAT(X)R(X)G(X)B_v1.0.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/LED/IN-PI20TATPRPGPB.pdf"
 			(at 137.16 276.2 0)
 			(hide yes)
 			(show_name no)
@@ -5193,6 +5490,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "Datasheet URL" "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI20TAT(X)R(X)G(X)B_v1.0.pdf"
+			(at 113.03 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "4"
@@ -5348,6 +5656,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 110.49 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "57460d39-332e-460b-b4ac-c625767383a1")
 		)
@@ -5404,7 +5723,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI20TAT(X)R(X)G(X)B_v1.0.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/LED/IN-PI20TATPRPGPB.pdf"
 			(at 167.64 310.49 0)
 			(hide yes)
 			(show_name no)
@@ -5503,6 +5822,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "Datasheet URL" "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI20TAT(X)R(X)G(X)B_v1.0.pdf"
+			(at 143.51 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "4"
@@ -5658,6 +5988,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 140.97 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2ea46e03-8c6a-4102-bca0-80923b05a389")
 		)
@@ -5802,6 +6143,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 196.85 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8a946011-86b3-4b92-8d6f-cd7a7f5d7ef7")
 		)
@@ -5858,7 +6210,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI20TAT(X)R(X)G(X)B_v1.0.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/LED/IN-PI20TATPRPGPB.pdf"
 			(at 198.12 310.49 0)
 			(hide yes)
 			(show_name no)
@@ -5957,6 +6309,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "Datasheet URL" "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI20TAT(X)R(X)G(X)B_v1.0.pdf"
+			(at 173.99 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "4"
@@ -6112,6 +6475,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 135.89 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5c9333e6-3e1d-4a07-a583-9bda897dbd97")
 		)
@@ -6250,6 +6624,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 110.49 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6400,6 +6785,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 171.45 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8b488794-e11c-43c4-8775-f6d3d6a6661d")
 		)
@@ -6456,7 +6852,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI20TAT(X)R(X)G(X)B_v1.0.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/LED/IN-PI20TATPRPGPB.pdf"
 			(at 198.12 276.2 0)
 			(hide yes)
 			(show_name no)
@@ -6555,6 +6951,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "Datasheet URL" "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI20TAT(X)R(X)G(X)B_v1.0.pdf"
+			(at 173.99 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "4"
@@ -6710,6 +7117,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 201.93 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9914c312-e6b9-45af-bac8-0c50f15b281c")
 		)
@@ -6848,6 +7266,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 166.37 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6998,6 +7427,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 227.33 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "71607754-265f-4220-948e-9f98c77f955c")
 		)
@@ -7136,6 +7576,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 171.45 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7286,6 +7737,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 140.97 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "44c20fe5-996c-495e-a3dd-716546c555f4")
 		)
@@ -7430,6 +7892,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 140.97 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3bcd7626-19b9-49b5-af47-841d153c3898")
 		)
@@ -7568,6 +8041,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 201.93 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)

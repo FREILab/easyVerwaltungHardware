@@ -57,7 +57,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -135,6 +135,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "732-885012206120CT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -295,7 +306,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Connector/JST_ePH.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -373,6 +384,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "455-S6B-PH-SM4-TBCT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -673,7 +695,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eKR.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Connector/JST_eKR.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -751,6 +773,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "455-3470-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.jst-mfg.com/product/pdf/eng/eKR.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -884,7 +917,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/gpn/tpl7407l"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/IC/TPL7407LPWR.pdf"
 				(at 0 -25.654 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -962,6 +995,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "296-37285-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.ti.com/lit/gpn/tpl7407l"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1560,6 +1604,17 @@
 					)
 				)
 			)
+			(property "Datasheet URL" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "global power"
 				(at 0 0 0)
 				(show_name no)
@@ -1755,6 +1810,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1970,6 +2036,17 @@
 					)
 				)
 			)
+			(property "Datasheet URL" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "global power"
 				(at 0 0 0)
 				(show_name no)
@@ -2060,7 +2137,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2138,6 +2215,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "541-5136-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -3160,7 +3248,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 			(at 129.54 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -3280,6 +3368,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 129.54 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bbf0fde7-78f5-4291-bf4a-6c695288c6c7")
 		)
@@ -3338,7 +3437,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 			(at 119.38 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -3452,6 +3551,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 119.38 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3605,6 +3715,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 110.49 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0bb671e6-a4c3-4b97-8f1b-beb95e9c16d7")
 		)
@@ -3661,7 +3782,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/tpl7407l"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/IC/TPL7407LPWR.pdf"
 			(at 128.27 165.354 0)
 			(hide yes)
 			(show_name no)
@@ -3743,6 +3864,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.ti.com/lit/gpn/tpl7407l"
+			(at 128.27 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3938,6 +4070,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 185.42 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "65ee978f-4e6b-4064-9914-a79123f7b555")
 		)
@@ -4076,6 +4219,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 129.54 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4226,6 +4380,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 118.11 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "00e3287c-0972-4ef1-9463-61ae92636326")
 		)
@@ -4369,6 +4534,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 130.81 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cd9158f4-2bae-4e3a-9c1f-a249fd6b7c93")
 		)
@@ -4424,7 +4600,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 			(at 102.87 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -4544,6 +4720,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 102.87 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "10075d74-c6dc-4071-a4f9-078df054029b")
 		)
@@ -4604,7 +4791,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 			(at 129.54 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -4721,6 +4908,17 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(at 129.54 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -4864,6 +5062,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 185.42 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5014,6 +5223,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 130.81 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "92966d29-4207-4dc3-8223-5762595b0c83")
 		)
@@ -5152,6 +5372,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 185.42 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5302,6 +5533,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 193.04 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9edbd82e-a098-44ac-9f59-825faeacc7e1")
 		)
@@ -5359,7 +5601,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Connector/JST_ePH.pdf"
 			(at 193.04 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -5447,6 +5689,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+			(at 193.04 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "3a087119-031f-4e6e-9ff1-dcd259d2ce52")
 		)
@@ -5520,7 +5773,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 			(at 110.49 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -5640,6 +5893,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 110.49 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0ad27f51-a363-4f0a-8d03-64ee62299dae")
 		)
@@ -5698,7 +5962,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 			(at 130.81 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -5818,6 +6082,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 130.81 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3f46a47f-2b9c-476a-a3d7-fcf5c2e63599")
 		)
@@ -5878,7 +6153,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 			(at 114.3 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5997,6 +6272,17 @@
 				(justify right)
 			)
 		)
+		(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(at 114.3 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2137126c-7235-4f24-b10f-09a0dda25962")
 		)
@@ -6055,7 +6341,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 			(at 104.14 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6169,6 +6455,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 104.14 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6322,6 +6619,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 96.52 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "74296b77-ab68-49e2-8c8f-a515d7d734c5")
 		)
@@ -6466,6 +6774,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 128.27 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d144ab08-abb9-47df-9d5e-f85f5eadf615")
 		)
@@ -6603,6 +6922,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 129.54 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6753,6 +7083,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 114.3 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e75ded06-f5bc-4f4e-b392-ce2b5ee11f84")
 		)
@@ -6808,7 +7149,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 			(at 120.65 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -6922,6 +7263,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 120.65 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7075,6 +7427,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 185.42 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2c195a75-bacc-4f02-ad55-c5b06a941f45")
 		)
@@ -7132,7 +7495,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 			(at 130.81 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -7251,6 +7614,17 @@
 				(justify right)
 			)
 		)
+		(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(at 130.81 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "73de8a83-8fb3-4093-9912-c0e15436c574")
 		)
@@ -7311,7 +7685,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Connector/JST_ePH.pdf"
 			(at 193.04 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -7399,6 +7773,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
+			(at 193.04 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "f49914b6-347e-490d-84dd-5fdf403db4a3")
 		)
@@ -7474,7 +7859,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/eKR.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Connector/JST_eKR.pdf"
 			(at 205.74 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -7556,6 +7941,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.jst-mfg.com/product/pdf/eng/eKR.pdf"
+			(at 205.74 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7703,6 +8099,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 193.04 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c822185d-f386-484f-8c6c-7c58679530f9")
 		)
@@ -7841,6 +8248,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 102.87 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)

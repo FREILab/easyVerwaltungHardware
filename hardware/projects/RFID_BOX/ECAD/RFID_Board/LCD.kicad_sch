@@ -57,7 +57,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -135,6 +135,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "732-885012206120CT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -298,7 +309,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_general_en.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/TDK_mlcc_automotive_general_en.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -376,6 +387,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "445-12539-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_general_en.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -534,7 +556,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.mouser.com/datasheet/3/731/1/FH12_14S_0.5SH_55__CL0586_0533_0_55_2DDrawing_0000987484.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Connector/FH12-14S-0.5SH55.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -613,6 +635,17 @@
 			)
 			(property "Distributor 2 Order Number" "HFJ114CT-ND"
 				(at -1.016 0.254 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.mouser.com/datasheet/3/731/1/FH12_14S_0.5SH_55__CL0586_0533_0_55_2DDrawing_0000987484.pdf"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
 				(hide yes)
@@ -1062,6 +1095,17 @@
 					)
 				)
 			)
+			(property "Datasheet URL" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "global power"
 				(at 0 0 0)
 				(show_name no)
@@ -1257,6 +1301,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1472,6 +1527,17 @@
 					)
 				)
 			)
+			(property "Datasheet URL" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "global power"
 				(at 0 0 0)
 				(show_name no)
@@ -1562,7 +1628,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1640,6 +1706,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "541-5136-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1789,7 +1866,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_dcrcwe3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1867,6 +1944,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "541-43.0CCT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2016,7 +2104,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Transistor/2N7002NXAKR.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2094,6 +2182,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "1727-8643-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://assets.nexperia.com/documents/data-sheet/2N7002NXAK.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2944,6 +3043,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 175.26 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "72616853-e3d6-498b-9fb1-3346ca135af9")
 		)
@@ -3001,7 +3111,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Transistor/2N7002NXAKR.pdf"
 			(at 134.62 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -3094,6 +3204,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://assets.nexperia.com/documents/data-sheet/2N7002NXAK.pdf"
+			(at 134.62 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3250,6 +3371,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 118.11 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b2327944-a607-4813-ade4-2908c0a63690")
 		)
@@ -3393,6 +3525,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 186.69 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e76de680-73ac-4e23-b543-b6ca6c4eb6c7")
 		)
@@ -3448,7 +3591,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 			(at 125.73 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3562,6 +3705,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 125.73 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3715,6 +3869,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 175.26 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0f65b09c-c422-4d7a-ade9-50aa61283607")
 		)
@@ -3772,7 +3937,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_general_en.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/TDK_mlcc_automotive_general_en.pdf"
 			(at 118.11 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3889,6 +4054,17 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Datasheet URL" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_general_en.pdf"
+			(at 118.11 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -4037,6 +4213,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 186.69 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1ab3e4a1-59af-47d2-abbc-da6c5249f90b")
 		)
@@ -4094,7 +4281,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 			(at 186.69 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4211,6 +4398,17 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(at 186.69 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -4360,6 +4558,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 186.69 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a1c2416d-0abc-46d4-ae60-b57c956eae6d")
 		)
@@ -4415,7 +4624,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/731/1/FH12_14S_0.5SH_55__CL0586_0533_0_55_2DDrawing_0000987484.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Connector/FH12-14S-0.5SH55.pdf"
 			(at 143.51 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4536,6 +4745,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.mouser.com/datasheet/3/731/1/FH12_14S_0.5SH_55__CL0586_0533_0_55_2DDrawing_0000987484.pdf"
+			(at 143.51 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "aacbcf8c-429c-4770-9987-cb3e622de06e")
 		)
@@ -4626,7 +4846,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_dcrcwe3.pdf"
 			(at 129.54 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -4740,6 +4960,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 129.54 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4893,6 +5124,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 186.69 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "355beb04-d789-4bc9-888d-405661f4f714")
 		)
@@ -5031,6 +5273,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 137.16 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5181,6 +5434,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 125.73 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d221a3df-e41c-4763-b1f9-bf16921d69a2")
 		)
@@ -5325,6 +5589,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 118.11 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8e6c87f9-dfe5-4b41-8db6-fd2c0540c429")
 		)
@@ -5382,7 +5657,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_general_en.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/TDK_mlcc_automotive_general_en.pdf"
 			(at 186.69 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -5499,6 +5774,17 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Datasheet URL" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_general_en.pdf"
+			(at 186.69 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"

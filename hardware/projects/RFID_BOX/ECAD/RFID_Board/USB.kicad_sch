@@ -57,7 +57,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885342208024.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885342208024.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -135,6 +135,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "732-885342208024CT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.we-online.com/components/products/datasheet/885342208024.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -293,7 +304,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://gct.co/files/specs/usb4120-spec.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Connector/USB4120-03-C.pdf"
 				(at 3.81 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -371,6 +382,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "2073-USB4120-03-CCT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://gct.co/files/specs/usb4120-spec.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1000,7 +1022,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse-tvs-diode-tpsmf4l-datasheet?assetguid=e2e8d778-2620-4550-a19f-3e19d7fb4953"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Diode/TPSMF4L5.0A.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1078,6 +1100,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "F7522CT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.littelfuse.com/assetdocs/littelfuse-tvs-diode-tpsmf4l-datasheet?assetguid=e2e8d778-2620-4550-a19f-3e19d7fb4953"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1221,7 +1254,7 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2sc6y.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Diode/USBLC6-2SC6Y.pdf"
 				(at 1.27 -8.255 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1300,6 +1333,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "497-11882-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.st.com/resource/en/datasheet/usblc6-2sc6y.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1750,7 +1794,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.st.com/content/ccc/resource/technical/document/datasheet/d4/83/f4/ff/dc/cc/48/7f/CD00001323.pdf/files/CD00001323.pdf/jcr:content/translations/en.CD00001323.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Diode/STPS1L30A.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1828,6 +1872,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "497-6577-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.st.com/content/ccc/resource/technical/document/datasheet/d4/83/f4/ff/dc/cc/48/7f/CD00001323.pdf/files/CD00001323.pdf/jcr:content/translations/en.CD00001323.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2083,6 +2138,17 @@
 					)
 				)
 			)
+			(property "Datasheet URL" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "global power"
 				(at 0 0 0)
 				(show_name no)
@@ -2278,6 +2344,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2493,6 +2570,17 @@
 					)
 				)
 			)
+			(property "Datasheet URL" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "global power"
 				(at 0 0 0)
 				(show_name no)
@@ -2674,6 +2762,17 @@
 					)
 				)
 			)
+			(property "Datasheet URL" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "global power"
 				(at 0 0 0)
 				(show_name no)
@@ -2788,7 +2887,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_dcrcwe3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2866,6 +2965,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "541-1.00MFCT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -3015,7 +3125,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_dcrcwe3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -3093,6 +3203,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "541-5.10KHCT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -3877,7 +3998,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse-tvs-diode-tpsmf4l-datasheet?assetguid=e2e8d778-2620-4550-a19f-3e19d7fb4953"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Diode/TPSMF4L5.0A.pdf"
 			(at 146.05 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -3959,6 +4080,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.littelfuse.com/assetdocs/littelfuse-tvs-diode-tpsmf4l-datasheet?assetguid=e2e8d778-2620-4550-a19f-3e19d7fb4953"
+			(at 146.05 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4112,6 +4244,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 114.3 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ec3a2042-1a65-43a5-a1db-498ea9c6ce4a")
 		)
@@ -4256,6 +4399,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 185.42 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fd38bb21-4ddc-4991-a990-6b9cbdec5667")
 		)
@@ -4311,7 +4465,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/content/ccc/resource/technical/document/datasheet/d4/83/f4/ff/dc/cc/48/7f/CD00001323.pdf/files/CD00001323.pdf/jcr:content/translations/en.CD00001323.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Diode/STPS1L30A.pdf"
 			(at 132.08 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4415,6 +4569,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.st.com/content/ccc/resource/technical/document/datasheet/d4/83/f4/ff/dc/cc/48/7f/CD00001323.pdf/files/CD00001323.pdf/jcr:content/translations/en.CD00001323.pdf"
+			(at 132.08 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4568,6 +4733,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 142.24 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b596f5e6-46dc-4f6e-9e5e-79e6edcc3aa7")
 		)
@@ -4712,6 +4888,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 152.4 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9f08723c-bcbc-48e5-8404-a218d7b3d0df")
 		)
@@ -4767,7 +4954,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://gct.co/files/specs/usb4120-spec.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Connector/USB4120-03-C.pdf"
 			(at 181.61 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4849,6 +5036,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://gct.co/files/specs/usb4120-spec.pdf"
+			(at 185.42 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5035,6 +5233,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 160.02 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c3e56457-2b78-4c53-8cb9-b747650fbdff")
 		)
@@ -5179,6 +5388,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 203.2 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8469147b-4f78-4b88-acaf-de8e25a48173")
 		)
@@ -5234,7 +5454,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_dcrcwe3.pdf"
 			(at 203.2 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -5348,6 +5568,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 203.2 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5501,6 +5732,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 123.19 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "58753a25-78c3-4c99-b2b9-707604a0c585")
 		)
@@ -5560,7 +5802,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2sc6y.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Diode/USBLC6-2SC6Y.pdf"
 			(at 115.57 100.965 0)
 			(hide yes)
 			(show_name no)
@@ -5649,6 +5891,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.st.com/resource/en/datasheet/usblc6-2sc6y.pdf"
+			(at 114.3 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "afd11e24-96c2-4bc7-8d02-e6e86d0f9e0a")
 		)
@@ -5719,7 +5972,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_dcrcwe3.pdf"
 			(at 160.02 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -5833,6 +6086,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 160.02 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5986,6 +6250,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 146.05 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "65bf211d-bce2-412a-92d3-43148482307f")
 		)
@@ -6129,6 +6404,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 114.3 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8afcee41-eb6b-42ea-8d9f-1324805ffb76")
 		)
@@ -6186,7 +6472,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885342208024.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885342208024.pdf"
 			(at 193.04 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -6305,6 +6591,17 @@
 				(justify right)
 			)
 		)
+		(property "Datasheet URL" "https://www.we-online.com/components/products/datasheet/885342208024.pdf"
+			(at 193.04 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "dfcaf804-1883-41fb-9fbd-b91f1928a1e1")
 		)
@@ -6363,7 +6660,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_dcrcwe3.pdf"
 			(at 152.4 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -6477,6 +6774,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 152.4 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)

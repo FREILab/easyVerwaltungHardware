@@ -146,6 +146,17 @@
 					)
 				)
 			)
+			(property "Datasheet URL" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "antenna nfc 13.56MHz"
 				(at 0 0 0)
 				(show_name no)
@@ -256,7 +267,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A121FA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/GCM1885C2A121FA16J.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -334,6 +345,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "490-GCM1885C2A121FA16JCT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A121FA16-01A-EN_PDF_CERAMICCAPACITORSMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -497,7 +519,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012006052.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012006052.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -575,6 +597,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "732-7794-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.we-online.com/components/products/datasheet/885012006052.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -738,7 +771,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A102JA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/GCM1885C2A102JA16D.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -816,6 +849,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "490-4772-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A102JA16-01A-EN_PDF_CERAMICCAPACITORSMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -979,7 +1023,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A470FA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/GCM1885C2A470FA16D.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1057,6 +1101,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "490-16408-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A470FA16-01A-EN_PDF_CERAMICCAPACITORSMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1220,7 +1275,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1298,6 +1353,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "732-885012206120CT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1461,7 +1527,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM31CR71E106KA12-01CA-EN_PDF_CERAMICCAPACITORSMD"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/GRM31CR71E106KA12L.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1539,6 +1605,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "490-6518-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM31CR71E106KA12-01CA-EN_PDF_CERAMICCAPACITORSMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1702,7 +1779,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_general_en.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/TDK_mlcc_automotive_general_en.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1780,6 +1857,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "445-12539-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_general_en.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -1943,7 +2031,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM188Z71C225KE43-01A-EN_PDF_CERAMICCAPACITORSMD"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/GRM188Z71C225KE43J.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2021,6 +2109,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "490-GRM188Z71C225KE43JCT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM188Z71C225KE43-01A-EN_PDF_CERAMICCAPACITORSMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2184,7 +2283,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM188R71E474KA12-01A-EN_PDF_CERAMICCAPACITORSMD"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/GRM188R71E474KA12D.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2262,6 +2361,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "490-3291-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM188R71E474KA12-01A-EN_PDF_CERAMICCAPACITORSMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2424,7 +2534,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicResonatorCrystalUnit/SPEC_XRCGB27M120F3M10R0_PDF_CERAMICRESONATORCRYSTALUNIT?lastModifiedDatetime=20250707192026"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Crystal/XRCGB27M120F3M10R0.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2502,6 +2612,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "490-8578-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://pim.murata.com/asset/pim4/ceramicResonatorCrystalUnit/SPEC_XRCGB27M120F3M10R0_PDF_CERAMICRESONATORCRYSTALUNIT?lastModifiedDatetime=20250707192026"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2762,7 +2883,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.we-online.com/components/products/datasheet/742792040.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Ferrite/742792040.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -2840,6 +2961,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "732-1620-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.we-online.com/components/products/datasheet/742792040.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -3023,7 +3155,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.mouser.de/datasheet/3/118/1/CLRC663.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/IC/CLRC66303HNY.pdf"
 				(at 33.274 13.97 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -3103,6 +3235,17 @@
 			)
 			(property "Distributor 2 Order Number" "568-13408-1-ND"
 				(at 32.766 13.716 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.mouser.de/datasheet/3/118/1/CLRC663.pdf"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
 				(hide yes)
@@ -3819,7 +3962,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://pim.murata.com/asset/pim4/inductor/JELF243A-9159_PDF_INDUCTOR"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Inductor/LQW18CNR47J0HD.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -3897,6 +4040,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "490-LQW18CNR47J0HDCT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://pim.murata.com/asset/pim4/inductor/JELF243A-9159_PDF_INDUCTOR"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -4163,6 +4317,17 @@
 					)
 				)
 			)
+			(property "Datasheet URL" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "global power"
 				(at 0 0 0)
 				(show_name no)
@@ -4358,6 +4523,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -4573,6 +4749,17 @@
 					)
 				)
 			)
+			(property "Datasheet URL" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "global power"
 				(at 0 0 0)
 				(show_name no)
@@ -4663,7 +4850,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -4741,6 +4928,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "541-4013-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -4890,7 +5088,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -4968,6 +5166,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "541-5136-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -5117,7 +5326,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -5195,6 +5404,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "541-4046-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -5344,7 +5564,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -5422,6 +5642,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "541-3949-1-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -5571,7 +5802,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_dcrcwe3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -5649,6 +5880,17 @@
 				)
 			)
 			(property "Distributor 2 Order Number" "541-2.49FFCT-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -6091,7 +6333,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.mouser.de/datasheet/3/118/1/CLRC663.pdf"
+			(property "Datasheet" "${MYCSLIB}/Datasheets/IC/CLRC66303HNY.pdf"
 				(at 33.274 13.97 0)
 				(show_name no)
 				(do_not_autoplace yes)
@@ -6171,6 +6413,17 @@
 			)
 			(property "Distributor 2 Order Number" "568-13408-1-ND"
 				(at 32.766 13.716 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet URL" "https://www.mouser.de/datasheet/3/118/1/CLRC663.pdf"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace yes)
 				(hide yes)
@@ -8925,6 +9178,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 129.54 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "655a3129-4ce5-4a51-ba2d-c305b5dc7b17")
 		)
@@ -8980,7 +9244,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/742792040.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Ferrite/742792040.pdf"
 			(at 166.37 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -9100,6 +9364,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.we-online.com/components/products/datasheet/742792040.pdf"
+			(at 166.37 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "fb3d095c-e927-441d-a486-2b59ebde8eec")
 		)
@@ -9159,7 +9434,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.de/datasheet/3/118/1/CLRC663.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/IC/CLRC66303HNY.pdf"
 			(at 104.394 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -9242,6 +9517,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.mouser.de/datasheet/3/118/1/CLRC663.pdf"
+			(at 71.12 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9404,7 +9690,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.de/datasheet/3/118/1/CLRC663.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/IC/CLRC66303HNY.pdf"
 			(at 104.394 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -9487,6 +9773,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.mouser.de/datasheet/3/118/1/CLRC663.pdf"
+			(at 71.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9647,7 +9944,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A102JA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/GCM1885C2A102JA16D.pdf"
 			(at 140.97 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -9764,6 +10061,17 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Datasheet URL" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A102JA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+			(at 140.97 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -9913,6 +10221,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 119.38 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f17b5734-e53d-46ea-a512-c67bf3770c36")
 		)
@@ -9968,7 +10287,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A102JA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/GCM1885C2A102JA16D.pdf"
 			(at 140.97 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -10087,6 +10406,17 @@
 				(justify right)
 			)
 		)
+		(property "Datasheet URL" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A102JA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+			(at 140.97 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "446f36de-cf82-499e-9191-478ae03c3b34")
 		)
@@ -10147,7 +10477,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012006052.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012006052.pdf"
 			(at 46.99 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -10266,6 +10596,17 @@
 				(justify right)
 			)
 		)
+		(property "Datasheet URL" "https://www.we-online.com/components/products/datasheet/885012006052.pdf"
+			(at 46.99 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2a944dbd-8616-48f5-8788-3f1d7ad6ba9a")
 		)
@@ -10325,7 +10666,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 			(at 129.54 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -10445,6 +10786,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 129.54 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5656f0b5-f9c4-47e4-809c-c2b8044896cb")
 		)
@@ -10505,7 +10857,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A121FA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/GCM1885C2A121FA16J.pdf"
 			(at 180.34 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -10622,6 +10974,17 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Datasheet URL" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A121FA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+			(at 180.34 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -10765,6 +11128,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 149.86 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10915,6 +11289,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 125.73 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "069b81db-0ad8-4f25-a613-65f915bbb498")
 		)
@@ -10970,7 +11355,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 			(at 140.97 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -11087,6 +11472,17 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(at 140.97 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -11230,6 +11626,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 46.99 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11380,6 +11787,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 45.72 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "445f75a3-99ce-4af8-b6ca-b4785d7ea27d")
 		)
@@ -11435,7 +11853,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 			(at 46.99 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -11555,6 +11973,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 46.99 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "24375bfd-3cd5-447d-87ba-e1fdee8ecae9")
 		)
@@ -11615,7 +12044,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/885012006052.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012006052.pdf"
 			(at 46.99 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -11734,6 +12163,17 @@
 				(justify right)
 			)
 		)
+		(property "Datasheet URL" "https://www.we-online.com/components/products/datasheet/885012006052.pdf"
+			(at 46.99 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f523e88f-6bd4-4bce-be9f-08a73c32a55c")
 		)
@@ -11792,7 +12232,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_dcrcwe3.pdf"
 			(at 194.31 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -11912,6 +12352,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 194.31 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ab38357e-26c1-4b66-b37a-36f1e0adcc49")
 		)
@@ -11970,7 +12421,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/asset/pim4/inductor/JELF243A-9159_PDF_INDUCTOR"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Inductor/LQW18CNR47J0HD.pdf"
 			(at 143.51 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -12073,6 +12524,17 @@
 			(at 143.256 49.276 90)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://pim.murata.com/asset/pim4/inductor/JELF243A-9159_PDF_INDUCTOR"
+			(at 143.51 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12226,6 +12688,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 149.86 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2249cd54-fc9c-4dc5-940f-b5ef5692d24b")
 		)
@@ -12370,6 +12843,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 46.99 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dfa152ee-d768-489a-bb8e-247e8a0f181a")
 		)
@@ -12426,7 +12910,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 			(at 125.73 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -12543,6 +13027,17 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(at 125.73 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -12692,6 +13187,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 148.59 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cd8806c1-4e6d-48dd-943b-a96a30cdf0a4")
 		)
@@ -12748,7 +13254,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 			(at 139.7 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -12865,6 +13371,17 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(at 139.7 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -13008,6 +13525,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 46.99 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13158,6 +13686,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 177.8 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "69963a22-5a36-4732-b76e-4342283cc93c")
 		)
@@ -13215,7 +13754,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A121FA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/GCM1885C2A121FA16J.pdf"
 			(at 180.34 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -13334,6 +13873,17 @@
 				(justify right)
 			)
 		)
+		(property "Datasheet URL" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A121FA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+			(at 180.34 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d6ac0521-e0a1-41f7-af6c-7ba0b5b1d909")
 		)
@@ -13393,7 +13943,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM188R71E474KA12-01A-EN_PDF_CERAMICCAPACITORSMD"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/GRM188R71E474KA12D.pdf"
 			(at 129.54 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -13512,6 +14062,17 @@
 				(justify right)
 			)
 		)
+		(property "Datasheet URL" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM188R71E474KA12-01A-EN_PDF_CERAMICCAPACITORSMD"
+			(at 129.54 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bdf92533-a5c5-40b9-8396-90d5b28d2732")
 		)
@@ -13572,7 +14133,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A121FA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/GCM1885C2A121FA16J.pdf"
 			(at 152.4 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -13691,6 +14252,17 @@
 				(justify right)
 			)
 		)
+		(property "Datasheet URL" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A121FA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+			(at 152.4 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5f884a85-37f6-47ac-85cb-e6fc62206866")
 		)
@@ -13750,7 +14322,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM31CR71E106KA12-01CA-EN_PDF_CERAMICCAPACITORSMD"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/GRM31CR71E106KA12L.pdf"
 			(at 149.86 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -13867,6 +14439,17 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Datasheet URL" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM31CR71E106KA12-01CA-EN_PDF_CERAMICCAPACITORSMD"
+			(at 149.86 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -14016,6 +14599,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 124.46 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6e6b756d-8cab-4d20-9166-dea6b4f47c0f")
 		)
@@ -14071,7 +14665,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_dcrcwe3.pdf"
 			(at 194.31 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -14185,6 +14779,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+			(at 194.31 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14338,6 +14943,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 46.99 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9d5ec749-6910-43a8-8254-a4678561208e")
 		)
@@ -14393,7 +15009,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 			(at 46.99 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -14513,6 +15129,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 46.99 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "89c1efd5-d5e4-43db-8522-7c36b4c04bd9")
 		)
@@ -14570,7 +15197,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 			(at 53.34 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -14684,6 +15311,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 53.34 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14837,6 +15475,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 138.43 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5648042f-7609-4605-89d5-29e85bee0677")
 		)
@@ -14893,7 +15542,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM188R71E474KA12-01A-EN_PDF_CERAMICCAPACITORSMD"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/GRM188R71E474KA12D.pdf"
 			(at 124.46 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -15012,6 +15661,17 @@
 				(justify right)
 			)
 		)
+		(property "Datasheet URL" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM188R71E474KA12-01A-EN_PDF_CERAMICCAPACITORSMD"
+			(at 124.46 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b0d436c7-8b3f-4c2d-82dd-456d18b26d51")
 		)
@@ -15070,7 +15730,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicResonatorCrystalUnit/SPEC_XRCGB27M120F3M10R0_PDF_CERAMICRESONATORCRYSTALUNIT?lastModifiedDatetime=20250707192026"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Crystal/XRCGB27M120F3M10R0.pdf"
 			(at 46.99 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -15180,6 +15840,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://pim.murata.com/asset/pim4/ceramicResonatorCrystalUnit/SPEC_XRCGB27M120F3M10R0_PDF_CERAMICRESONATORCRYSTALUNIT?lastModifiedDatetime=20250707192026"
+			(at 46.99 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "c4261f77-2667-43b7-b014-212b9d56ba1d")
 		)
@@ -15245,7 +15916,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A121FA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/GCM1885C2A121FA16J.pdf"
 			(at 173.99 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -15358,6 +16029,17 @@
 			(at 175.26 57.658 90)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A121FA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+			(at 173.99 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15512,6 +16194,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 213.36 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bad79a88-5c76-4e0a-baa3-b76b082a501f")
 		)
@@ -15653,6 +16346,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" ""
+			(at 153.67 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15803,6 +16507,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 41.91 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2c102d8b-0859-4e6d-953d-777526c12f8a")
 		)
@@ -15947,6 +16662,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 138.43 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e71e791b-5d46-4647-9a8c-abaca88872cc")
 		)
@@ -16002,7 +16728,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 			(at 152.4 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -16122,6 +16848,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 152.4 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "00271f19-9d1a-4171-b8e4-7ca3fba4cfd0")
 		)
@@ -16180,7 +16917,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A470FA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/GCM1885C2A470FA16D.pdf"
 			(at 166.37 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -16299,6 +17036,17 @@
 				(justify right)
 			)
 		)
+		(property "Datasheet URL" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A470FA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+			(at 166.37 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3575dbc9-eb50-4ec5-8fb5-2e6617060642")
 		)
@@ -16357,7 +17105,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A470FA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/GCM1885C2A470FA16D.pdf"
 			(at 166.37 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -16476,6 +17224,17 @@
 				(justify right)
 			)
 		)
+		(property "Datasheet URL" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A470FA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+			(at 166.37 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "db881568-966a-4bdb-ab5a-e8fd19286881")
 		)
@@ -16534,7 +17293,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/742792040.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Ferrite/742792040.pdf"
 			(at 172.72 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -16654,6 +17413,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.we-online.com/components/products/datasheet/742792040.pdf"
+			(at 172.72 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b11cc8b7-6961-44ea-bc21-7ee6e33f21a3")
 		)
@@ -16713,7 +17483,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A121FA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/GCM1885C2A121FA16J.pdf"
 			(at 173.99 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -16832,6 +17602,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A121FA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+			(at 173.99 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "836df42b-4b96-4f16-a2de-b06535b0c8d4")
 		)
@@ -16890,7 +17671,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 			(at 152.4 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -17004,6 +17785,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 152.4 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17157,6 +17949,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 41.91 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f8c72510-cd07-4558-ad9d-538018decd52")
 		)
@@ -17211,7 +18014,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 			(at 53.34 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -17331,6 +18134,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 53.34 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e12e5b7d-8790-4757-be96-41587813bdf7")
 		)
@@ -17389,7 +18203,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Resistor/Vishay_crcwce3.pdf"
 			(at 129.54 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -17503,6 +18317,17 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://www.vishay.com/docs/28773/crcwce3.pdf"
+			(at 129.54 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17656,6 +18481,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 139.7 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "80401f19-7849-48ab-9ca0-6d729cc80303")
 		)
@@ -17712,7 +18548,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/885012206120.pdf"
 			(at 149.86 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -17831,6 +18667,17 @@
 				(justify right)
 			)
 		)
+		(property "Datasheet URL" "https://www.we-online.com/catalog/datasheet/885012206120.pdf"
+			(at 149.86 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "532adee8-ac25-4eb4-996f-edb87a45b781")
 		)
@@ -17890,7 +18737,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM188Z71C225KE43-01A-EN_PDF_CERAMICCAPACITORSMD"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/GRM188Z71C225KE43J.pdf"
 			(at 153.67 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -18009,6 +18856,17 @@
 				(justify right)
 			)
 		)
+		(property "Datasheet URL" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM188Z71C225KE43-01A-EN_PDF_CERAMICCAPACITORSMD"
+			(at 153.67 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b72b3a57-437e-4272-bad8-51d44b32a3ef")
 		)
@@ -18067,7 +18925,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/asset/pim4/inductor/JELF243A-9159_PDF_INDUCTOR"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Inductor/LQW18CNR47J0HD.pdf"
 			(at 143.51 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -18170,6 +19028,17 @@
 			(at 143.256 74.676 90)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet URL" "https://pim.murata.com/asset/pim4/inductor/JELF243A-9159_PDF_INDUCTOR"
+			(at 143.51 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18323,6 +19192,17 @@
 				)
 			)
 		)
+		(property "Datasheet URL" ""
+			(at 184.15 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "87a3c791-eeee-4632-9adb-34d09fb95d5a")
 		)
@@ -18379,7 +19259,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_general_en.pdf"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/TDK_mlcc_automotive_general_en.pdf"
 			(at 138.43 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -18498,6 +19378,17 @@
 				(justify right)
 			)
 		)
+		(property "Datasheet URL" "https://product.tdk.com/system/files/dam/doc/product/capacitor/ceramic/mlcc/catalog/mlcc_automotive_general_en.pdf"
+			(at 138.43 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c85916ee-b261-4aa6-b672-ae80a9dc9f43")
 		)
@@ -18558,7 +19449,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A121FA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+		(property "Datasheet" "${MYCSLIB}/Datasheets/Capacitor/GCM1885C2A121FA16J.pdf"
 			(at 152.4 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -18675,6 +19566,17 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(property "Datasheet URL" "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GCM1885C2A121FA16-01A-EN_PDF_CERAMICCAPACITORSMD"
+			(at 152.4 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
