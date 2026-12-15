@@ -295,13 +295,6 @@ Die vollständige Liste steht im Schaltplan und in
 
 ### Offen aus der Bauteilplanung
 
-- **I/O-Board 24V (`ECAD/IO_Board_24V/`):** Schaltplan fertig, Netzklassen
-  und Abstandsregeln in [Layoutregeln.md](Layoutregeln.md) 3.2, Restrisiken in
-  [FMEA.md](FMEA.md). Offen:
-  - E4: 100 mA oder 2,5 A Kontaktbelastung, Notaus auf dem I/O-Board oder auf
-    dem E-Stop Extension Board (siehe [Anforderungen.md](Anforderungen.md)).
-  - Isolation `G5Q` zwischen Spule und Kontakt im Omron-Datenblatt bestätigen.
-  - Layout: Board aus dem Schaltplan aktualisieren, Footprints nachziehen.
 - **Board-ID (`BOARD_ID`, GPIO 18):** Hardware fertig (AT21CS01 `IC300` bzw.
   `IC700`, Pull-up `R106` 1 kΩ auf dem RFID-Board). Offen in der Firmware:
   alle Ausgänge ohne gültige Board-ID sperren, Erstbeschreibung beim
