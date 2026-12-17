@@ -41,3 +41,4 @@ hardware/projects/RFID_BOX/ECAD/RFID_Board/antenna/*.svg
 # Python-Bytecode
 __pycache__/
 *.pyc
+/hardware/projects/RFID_BOX/ECAD/IO_Board_230V/IO_Board_230V-backups

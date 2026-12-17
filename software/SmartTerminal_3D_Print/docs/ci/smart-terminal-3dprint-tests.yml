@@ -1,0 +1,49 @@
+name: Smart Terminal 3D-Print — Tests (Stufe 1)
+
+# Offline-Tests: Unit, Vertrag gegen payment-service.md, Integration gegen Mock.
+# Kein Netzzugriff auf easyVerwaltung oder Drucker.
+
+on:
+  push:
+    paths:
+      - software/SmartTerminal_3D_Print/services/backend/**
+      - .github/workflows/smart-terminal-3dprint-tests.yml
+  pull_request:
+    paths:
+      - software/SmartTerminal_3D_Print/services/backend/**
+      - .github/workflows/smart-terminal-3dprint-tests.yml
+  workflow_dispatch:
+
+jobs:
+  backend-tests:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: software/SmartTerminal_3D_Print/services/backend
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"  # wie im Docker-Image
+          cache: pip
+          cache-dependency-path: software/SmartTerminal_3D_Print/services/backend/requirements-dev.txt
+
+      - name: Install
+        run: pip install -r requirements-dev.txt
+
+      - name: Tests
+        run: >
+          python -m pytest
+          --cov=src
+          --cov-report=term-missing
+          --junitxml=test-results.xml
+
+      - name: Coverage-Gate (payment, ev_guard, parser >= 90 %)
+        run: python -m coverage report --include="src/payment/easyverwaltung.py,src/ev_guard.py,src/jobs/parser.py" --fail-under=90
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: backend-test-results
+          path: software/SmartTerminal_3D_Print/services/backend/test-results.xml
