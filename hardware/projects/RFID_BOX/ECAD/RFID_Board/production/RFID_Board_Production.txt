@@ -1,0 +1,47 @@
+RFID_Board - Produktionsdaten JLCPCB
+
+Revision
+  Git-Tag               rfid-board/v1.0.2
+  Commit                15f0ff5
+  Schriftfeld KiCad     V1.0, 2026-12-15
+  Gerber                RFID_Board_JLCPCB.zip (im Board-Ordner, Stand des Tags)
+
+Termine
+  Bestellt              2026-12-15
+  Leiterplatte Start    nicht bekannt
+  Schablone Daten       2026-12-17
+  Schablone fertig      2026-12-19 (geplant)
+  Versendet             2026-12-20
+
+Leiterplatte
+  JLC-Auftrag           Y61
+  Menge / Preis         5 Stück, 41,94 EUR
+  Maße                  99 x 110 mm
+  Lagen                 4
+  Material              FR-4 TG135, 1,6 mm
+  Kupfer                außen 1 oz, innen 0,5 oz
+  Stackup               keine Vorgabe
+  Impedanzkontrolle     keine Vorgabe (No requirement)
+  Oberfläche            LeadFree HASL
+  Lötstopp / Druck      schwarz / weiß
+  Vias                  Plugged
+  Min. Via              0,3 mm Bohrung, 0,4/0,45 mm Durchmesser
+  Konturtoleranz        +-0,2 mm
+  Qualität              IPC Class 2
+  Elektrischer Test     Flying Probe, vollständig
+  JLC-Markierung        entfernt (Remove Mark)
+
+Schablone
+  JLC-Auftrag           SO12612160094
+  Menge / Preis         1 Stück, 5,82 EUR
+  Blechmaß              180 x 140 mm (laut Fertigungsdaten; Bestellseite: 380 x 280 mm)
+  Dicke                 0,12 mm
+  Ausführung            ohne Rahmen
+  Seiten                Top und Bottom auf einem Blech
+  Öffnungen Pads        403 (Top 97, Bottom 306)
+  Datei                 RFID_Board_Stencil_JLCPCB_0.12mm.dxf (Einheit mm)
+
+Abweichung zum Design
+  Die Stackup-Notiz im KiCad-Layout nennt JLC04161H-3313, FR-4 TG155 und
+  bestellte Impedanzkontrolle. Bestellt wurde TG135 ohne Stackup-Vorgabe
+  und ohne Impedanzkontrolle.

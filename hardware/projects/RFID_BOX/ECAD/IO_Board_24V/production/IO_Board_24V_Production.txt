@@ -1,0 +1,41 @@
+IO_Board_24V - Produktionsdaten JLCPCB
+
+Revision
+  Git-Tag               io-board-24v/v1.0.0
+  Commit                15f0ff5
+  Schriftfeld KiCad     V1.0, 2026-12-15
+  Gerber                IO_Board_24V_JLCPCB.zip (im Board-Ordner, Stand des Tags)
+
+Termine
+  Bestellt              2026-12-15
+  Leiterplatte Start    2026-12-16
+  Schablone Daten       2026-12-17
+  Schablone fertig      2026-12-19 (geplant)
+  Versendet             2026-12-20
+
+Leiterplatte
+  JLC-Auftrag           Y63
+  Menge / Preis         5 Stück, 4,93 EUR
+  Maße                  94 x 98,5 mm
+  Lagen                 2
+  Material              FR-4 TG135, 1,6 mm
+  Kupfer                außen 1 oz
+  Stackup               keine Vorgabe
+  Oberfläche            LeadFree HASL
+  Lötstopp / Druck      schwarz / weiß
+  Vias                  Tented
+  Min. Via              0,3 mm Bohrung, 0,4/0,45 mm Durchmesser
+  Konturtoleranz        +-0,2 mm
+  Qualität              IPC Class 2
+  Elektrischer Test     Flying Probe, vollständig
+  JLC-Markierung        entfernt (Remove Mark)
+
+Schablone
+  JLC-Auftrag           SO12612160101
+  Menge / Preis         1 Stück, 5,81 EUR
+  Blechmaß              150 x 150 mm (laut Fertigungsdaten; Bestellseite: 380 x 280 mm)
+  Dicke                 0,15 mm
+  Ausführung            ohne Rahmen
+  Seiten                nur Top
+  Öffnungen Pads        134
+  Datei                 IO_Board_24V_Stencil_JLCPCB_0.15mm.dxf (Einheit mm)
