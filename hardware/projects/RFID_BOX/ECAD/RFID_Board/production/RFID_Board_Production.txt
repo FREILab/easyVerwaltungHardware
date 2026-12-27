@@ -34,7 +34,7 @@ Leiterplatte
 Schablone
   JLC-Auftrag           SO12612160094
   Menge / Preis         1 Stück, 5,82 EUR
-  Blechmaß              180 x 140 mm (laut Fertigungsdaten; Bestellseite: 380 x 280 mm)
+  Blechmaß              180 x 140 mm (laut DXF)
   Dicke                 0,12 mm
   Ausführung            ohne Rahmen
   Seiten                Top und Bottom auf einem Blech
