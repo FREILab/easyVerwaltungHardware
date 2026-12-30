@@ -35,6 +35,10 @@ class Settings:
     easyverwaltung_url: str
     easyverwaltung_service_id: str
     easyverwaltung_service_token: str
+    easyverwaltung_payment_service_id: str
+    easyverwaltung_payment_service_token: str
+    easyverwaltung_account_number: str
+    easyverwaltung_cost_center_number: str
     printers_config_file: Path
     printers_config_url: str
     printers_poll_interval_seconds: int
@@ -75,6 +79,17 @@ def load_settings() -> Settings:
         easyverwaltung_url=os.getenv("EASYVERWALTUNG_URL", "").rstrip("/"),
         easyverwaltung_service_id=os.getenv("EASYVERWALTUNG_SERVICE_ID", "").strip(),
         easyverwaltung_service_token=os.getenv("EASYVERWALTUNG_SERVICE_TOKEN", "").strip(),
+        # Payment-Dienst (Typ Zahlungsdienst); ohne eigene Werte gilt der Maschinendienst oben
+        easyverwaltung_payment_service_id=(
+            os.getenv("EASYVERWALTUNG_PAYMENT_SERVICE_ID", "").strip()
+            or os.getenv("EASYVERWALTUNG_SERVICE_ID", "").strip()
+        ),
+        easyverwaltung_payment_service_token=(
+            os.getenv("EASYVERWALTUNG_PAYMENT_SERVICE_TOKEN", "").strip()
+            or os.getenv("EASYVERWALTUNG_SERVICE_TOKEN", "").strip()
+        ),
+        easyverwaltung_account_number=os.getenv("EASYVERWALTUNG_ACCOUNT_NUMBER", "").strip(),
+        easyverwaltung_cost_center_number=os.getenv("EASYVERWALTUNG_COST_CENTER_NUMBER", "").strip(),
         printers_config_file=Path(
             os.getenv("PRINTERS_CONFIG_FILE", "/config/printers.dev.json").strip()
             or "/config/printers.dev.json"

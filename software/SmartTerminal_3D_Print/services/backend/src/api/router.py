@@ -698,24 +698,10 @@ async def start_job(job_id: str, body: StartJobRequest, request: Request) -> dic
         await st.device_client.send_beeper("error")
         return {"started": False, "reason": "PRINTER_BUSY"}
 
-    # Step 2: Balance check & immediate charge (before slow upload so 300s auth never expires!)
+    # Step 2: Immediate charge (before slow upload so the 300 s authorization never expires).
+    # Guthaben und Minuslimit entscheidet allein der Payment-Provider (easyVerwaltung bzw. Mock);
+    # das Terminal prueft lokal nichts. Die Bestaetigung "ins Minus gehen" bleibt Sache der UI.
     allow_overdraft = bool(body.allowOverdraft and st.settings.allow_negative_balance)
-    if mode == "personal" and not is_cashbox_pilot and sess.balance_cents < job["priceCents"]:
-        projected = sess.balance_cents - job["priceCents"]
-        if not allow_overdraft:
-            return {
-                "started": False,
-                "reason": "INSUFFICIENT_BALANCE",
-                "balanceCents": sess.balance_cents,
-                "missingCents": job["priceCents"] - sess.balance_cents,
-            }
-        if st.settings.max_negative_balance_cents > 0 and projected < -st.settings.max_negative_balance_cents:
-            return {
-                "started": False,
-                "reason": "OVERDRAFT_LIMIT_EXCEEDED",
-                "balanceCents": sess.balance_cents,
-                "maxNegativeBalanceCents": st.settings.max_negative_balance_cents,
-            }
 
     payment_ref: str | None = None
     charged_cents = 0
@@ -754,14 +740,18 @@ async def start_job(job_id: str, body: StartJobRequest, request: Request) -> dic
         )
         if not charge_res.get("paid"):
             reason = charge_res.get("reason", "CHARGE_FAILED")
-            if reason == "INSUFFICIENT_BALANCE":
+            if reason in ("INSUFFICIENT_BALANCE", "NEGATIVE_BALANCE_NOT_ALLOWED"):
                 bal = int(charge_res.get("balance", {}).get("amount", sess.balance_cents))
                 sess.balance_cents = bal
+                if allow_overdraft or reason == "NEGATIVE_BALANCE_NOT_ALLOWED":
+                    # Auch mit Minus-Freigabe abgelehnt: Server laesst fuer dieses Konto kein (weiteres) Minus zu
+                    sess.overdraft_denied = True
                 return {
                     "started": False,
                     "reason": "INSUFFICIENT_BALANCE",
                     "balanceCents": bal,
                     "missingCents": max(0, job["priceCents"] - bal),
+                    "overdraftDenied": sess.overdraft_denied,
                 }
             return {"started": False, "reason": reason}
 
@@ -1230,8 +1220,8 @@ async def test_admin_connection(request: Request, code: str | None = None) -> di
     st = request.app.state
     ov = _load_admin_overrides(st.settings.data_dir)
     url = (ov.get("easyverwaltungUrl") or st.settings.easyverwaltung_url or "").strip().rstrip("/")
-    service_id = (ov.get("easyverwaltungServiceId") or st.settings.easyverwaltung_service_id or "").strip()
-    token = (ov.get("easyverwaltungServiceToken") or st.settings.easyverwaltung_service_token or "").strip()
+    service_id = (ov.get("easyverwaltungServiceId") or st.settings.easyverwaltung_payment_service_id or "").strip()
+    token = (ov.get("easyverwaltungServiceToken") or st.settings.easyverwaltung_payment_service_token or "").strip()
 
     if st.settings.payment_mode == "mock" and (not url or "localhost:8001" in url):
         return {"ok": True, "mode": "mock", "message": "Mock-Modus aktiv (OK)"}

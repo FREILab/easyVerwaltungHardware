@@ -715,6 +715,7 @@
       }
       if (res.reason === "INSUFFICIENT_BALANCE") {
         state.session.balanceCents = res.balanceCents;
+        state.session.overdraftDenied = Boolean(res.overdraftDenied);
         return openScreen("payment_confirm");
       }
       if (res.reason === "PIN_INVALID" || res.reason === "PIN_REQUIRED") {
@@ -1117,7 +1118,8 @@
       const after = sess.balanceCents - job.priceCents;
       const enough = after >= 0;
       const maxNeg = Number(state.features.maxNegativeBalanceCents || 0);
-      const canOverdraft = !enough && Boolean(state.features.allowNegativeBalance) && (maxNeg === 0 || after >= -maxNeg);
+      const overdraftDenied = Boolean(sess.overdraftDenied);
+      const canOverdraft = !enough && !overdraftDenied && Boolean(state.features.allowNegativeBalance) && (maxNeg === 0 || after >= -maxNeg);
 
       stage.innerHTML = `
         <div class="subscreen">
@@ -1160,7 +1162,7 @@
               ? `<button type="button" class="btn btn-primary" data-action="pay-personal">✓ JETZT ${verb} · ${fmtEur(job.priceCents)}</button>`
               : canOverdraft
                 ? `<button type="button" class="btn btn-orange" data-action="open-overdraft">⚠ Auf Minus ${verb.toLowerCase()} (${fmtEur(job.priceCents)})</button>`
-                : `<div class="panel err" style="font-size:3.5cqw;font-weight:800;text-align:center;">Guthaben reicht nicht (Limit −${fmtEur(maxNeg)}). Bitte aufladen.</div>`
+                : `<div class="panel err" style="font-size:3.5cqw;font-weight:800;text-align:center;">${overdraftDenied ? "Guthaben reicht nicht. Minus ist für dein Konto nicht möglich. Bitte aufladen." : `Guthaben reicht nicht (Limit −${fmtEur(maxNeg)}). Bitte aufladen.`}</div>`
           }
 
           ${!enough && state.features.topup ? `<button type="button" class="btn btn-blue" style="height:6.4cqh;" data-action="open-topup">+ Guthaben aufladen</button>` : ""}

@@ -8,9 +8,11 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 
 from api.router import router as api_router
+import ev_guard
 from config import load_settings
 from events import EventBus
 from jobs.store import JobStore
+from payment.easyverwaltung import EasyVerwaltungPaymentProvider
 from payment.service import CashboxPaymentProvider, MockPaymentProvider
 from printer.client import MockPrinterClient, PrusaLinkClient
 from printer.emulation import router as prusalink_router
@@ -139,10 +141,25 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]:
     )
     events = EventBus()
     printer_client = PrusaLinkClient() if settings.printer_mode == "live" else MockPrinterClient()
-    payment = (
-        CashboxPaymentProvider(settings.admin_bv_rfids)
-        if settings.payment_mode == "cashbox"
-        else MockPaymentProvider()
+    if settings.payment_mode == "live":
+        payment = EasyVerwaltungPaymentProvider(
+            settings.easyverwaltung_url,
+            settings.easyverwaltung_payment_service_id,
+            settings.easyverwaltung_payment_service_token,
+            terminal_id=settings.terminal_id,
+            account_number=settings.easyverwaltung_account_number,
+            cost_center_number=settings.easyverwaltung_cost_center_number,
+            machine_service_id=settings.easyverwaltung_service_id,
+            machine_service_token=settings.easyverwaltung_service_token,
+        )
+    elif settings.payment_mode == "cashbox":
+        payment = CashboxPaymentProvider(settings.admin_bv_rfids)
+    else:
+        payment = MockPaymentProvider()
+    logger.info(
+        "easyVerwaltung-Guardrail: EASYVERWALTUNG_READONLY=%s (erlaubt: %s)",
+        ev_guard.readonly_enabled(),
+        "alles" if not ev_guard.readonly_enabled() else ", ".join(sorted(ev_guard.READONLY_ALLOWED_PATHS)),
     )
     power_control = (
         EasyVerwaltungPowerControlService(

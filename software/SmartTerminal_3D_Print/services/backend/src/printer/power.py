@@ -6,6 +6,7 @@ from typing import Any
 
 import httpx
 
+import ev_guard
 from printer.registry import PrinterConfig
 
 logger = logging.getLogger("st3d.power")
@@ -76,6 +77,9 @@ class EasyVerwaltungPowerControlService(PowerControlService):
     async def _post(self, path: str, payload: dict[str, Any]) -> PowerActionResult:
         if not self._base_url or not self._service_token:
             return PowerActionResult(ok=False, reason="EASYVERWALTUNG_NOT_CONFIGURED")
+        if not ev_guard.is_allowed(path):
+            ev_guard.block("POST", path, payload)
+            return PowerActionResult(ok=True, reason="EASYVERWALTUNG_READONLY_DRY_RUN")
         url = f"{self._base_url}{path}"
         headers = {
             "X-Service-Token": self._service_token,

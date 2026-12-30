@@ -18,6 +18,8 @@ class TerminalSession:
     is_instructor: bool
     expires_at: float
     transactions: list[dict[str, Any]] = field(default_factory=list)
+    # Server hat eine Abbuchung ins Minus abgelehnt (z. B. Negativsaldo beim Mitglied abgeschaltet)
+    overdraft_denied: bool = False
 
     @property
     def is_expired(self) -> bool:
@@ -34,6 +36,7 @@ class TerminalSession:
             "isInstructor": self.is_instructor,
             "expiresInSeconds": max(0, int(round(self.expires_at - time.time()))),
             "transactions": self.transactions[:10],
+            "overdraftDenied": self.overdraft_denied,
         }
 
 
@@ -112,6 +115,7 @@ class MockPaymentProvider(PaymentProvider):
                 "last_name": "Wenig",
                 "pin": "1234",
                 "balance_cents": 15,
+                "allow_negative": False,  # Mitglied hat Negativsaldo abgeschaltet
                 "approved": True,
                 "is_instructor": False,
                 "transactions": [
@@ -248,7 +252,7 @@ class MockPaymentProvider(PaymentProvider):
         rec = self._users[auth["uid"]]
         projected = rec["balance_cents"] - amount_cents
         if projected < 0:
-            if not allow_overdraft:
+            if not allow_overdraft or not rec.get("allow_negative", True):
                 return {
                     "paid": False,
                     "paymentAuthorizationId": payment_authorization_id,
