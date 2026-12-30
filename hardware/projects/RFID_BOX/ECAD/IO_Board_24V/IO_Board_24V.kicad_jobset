@@ -391,6 +391,103 @@
         "color_theme": "",
         "background_color": ""
       }
+    },
+    {
+      "id": "9f725f07-3ee9-575c-8815-05a6341486e9",
+      "type": "pcb_export_gerbers",
+      "description": "Gerber MultiCB",
+      "settings": {
+        "description": "",
+        "output_dir": "",
+        "layers": [
+          "F.Cu",
+          "In1.Cu",
+          "In2.Cu",
+          "In3.Cu",
+          "In4.Cu",
+          "In5.Cu",
+          "In6.Cu",
+          "In7.Cu",
+          "In8.Cu",
+          "In9.Cu",
+          "In10.Cu",
+          "In11.Cu",
+          "In12.Cu",
+          "In13.Cu",
+          "In14.Cu",
+          "In15.Cu",
+          "In16.Cu",
+          "In17.Cu",
+          "In18.Cu",
+          "In19.Cu",
+          "In20.Cu",
+          "In21.Cu",
+          "In22.Cu",
+          "In23.Cu",
+          "In24.Cu",
+          "In25.Cu",
+          "In26.Cu",
+          "In27.Cu",
+          "In28.Cu",
+          "In29.Cu",
+          "In30.Cu",
+          "B.Cu",
+          "F.Paste",
+          "B.Paste",
+          "F.SilkS",
+          "B.SilkS",
+          "F.Mask",
+          "B.Mask",
+          "Edge.Cuts"
+        ],
+        "layers_to_include_on_all_layers": [],
+        "mirror": false,
+        "black_and_white": false,
+        "negative": false,
+        "plot_footprint_values": true,
+        "plot_ref_des": true,
+        "plot_drawing_sheet": false,
+        "plot_pad_numbers": false,
+        "sketch_pads_on_fab_layers": false,
+        "hide_dnp_footprints_on_fab_layers": false,
+        "sketch_dnp_footprints_on_fab_layers": true,
+        "crossout_dnp_footprints_on_fab_layers": true,
+        "subtract_solder_mask_from_silk": true,
+        "use_drill_origin": false,
+        "drill_shape": "none",
+        "drawing_sheet": "",
+        "check_zones": true,
+        "variant": "",
+        "use_protel_file_extension": true,
+        "use_x2_format": true,
+        "include_netlist_attributes": true,
+        "disable_aperture_macros": false,
+        "precision": 6,
+        "create_gerber_job_file": false
+      }
+    },
+    {
+      "id": "56a5f5eb-2e8b-5329-b706-647ebaab2ce3",
+      "type": "pcb_export_drill",
+      "description": "Bohrdaten MultiCB",
+      "settings": {
+        "description": "",
+        "output_dir": "",
+        "format": "excellon",
+        "drill_origin": "abs",
+        "units": "mm",
+        "zero_format": "decimal",
+        "excellon.mirror_y": false,
+        "excellon.minimal_header": false,
+        "excellon.combine_pth_npth": false,
+        "excellon.oval_drill_route": true,
+        "generate_map": false,
+        "generate_tenting": false,
+        "generate_report": false,
+        "map_format": "pdf",
+        "gerber_precision": 6,
+        "report_filename": ""
+      }
     }
   ],
   "meta": {
@@ -435,6 +532,19 @@
       ],
       "settings": {
         "output_path": "${KIPRJMOD}/${PROJECTNAME}_PCBWay.zip",
+        "format": "zip"
+      }
+    },
+    {
+      "id": "890f532f-40d0-50b9-b899-fbcaff772a81",
+      "type": "archive",
+      "description": "MultiCB",
+      "only": [
+        "9f725f07-3ee9-575c-8815-05a6341486e9",
+        "56a5f5eb-2e8b-5329-b706-647ebaab2ce3"
+      ],
+      "settings": {
+        "output_path": "${KIPRJMOD}/${PROJECTNAME}_MultiCB.zip",
         "format": "zip"
       }
     }
